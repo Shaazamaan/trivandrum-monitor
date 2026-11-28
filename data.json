@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bfe70000ee03:0",
+    "name": "Shree Devi Medicals",
+    "address": "",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-28 22:02:32.795745"
+  },
+  {
     "place_id": "0x3b05bba84b311093:0",
     "name": "Ammus Juice Shop",
     "address": "FXM4+P65",
@@ -8989,14 +8998,5 @@
     "phone": "+91 73561 67337",
     "website": null,
     "discovered_at": "2026-11-21 03:40:22.201530"
-  },
-  {
-    "place_id": "0x3b05bfa138020c83:0",
-    "name": "Kanchi by Kashmira",
-    "address": "MS TOWER, SBI BUILDING",
-    "category": "Store",
-    "phone": "+91 79943 63233",
-    "website": null,
-    "discovered_at": "2026-11-21 03:32:53.398389"
   }
 ]
