@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b1f377ecd3c9:0",
+    "name": "B2 Fitness",
+    "address": "Ramapuram Gym, Poovar Road",
+    "category": "Fitness center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-28 17:45:26.996053"
+  },
+  {
+    "place_id": "0x3b05af4c62425cbb:0",
+    "name": "Anandhu Hotel",
+    "address": "925H+V3G, Poovar - Vizhinjam Rd",
+    "category": "Kerala restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-28 17:45:25.690985"
+  },
+  {
+    "place_id": "0x3b05a904ba6da80b:0",
+    "name": "Ayush Ayurveda NHM PHC Poovar",
+    "address": "near to bhasuram fuels",
+    "category": "Government office",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-28 17:45:24.398255"
+  },
+  {
     "place_id": "0x3b05ef7a3bb1df4d:0",
     "name": "Techfinit Mobiles",
     "address": "Aishwarya building, Ayiroor junction, near IOB",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 00:12:57.591146"
-  },
-  {
-    "place_id": "0x3b05b92fdfbf0703:0",
-    "name": "Ulloor Karthikeyan",
-    "address": "GWPH+CXP",
-    "category": "Animal shelter",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 00:12:56.430692"
-  },
-  {
-    "place_id": "0x3b05b957e8ebb6b1:0",
-    "name": "VISWAS COMMUNITY FAIR PRICE MEDICAL SERVICES",
-    "address": "",
-    "category": "Business related",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 00:12:55.231011"
-  },
-  {
-    "place_id": "0x3b05bfc2adb2a4e7:0",
-    "name": "MasterMed Pharmaceutical Solutions",
-    "address": "G-Arcade, Puliyarthala",
-    "category": "Pharmaceutical company",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 00:12:53.907181"
   }
 ]
