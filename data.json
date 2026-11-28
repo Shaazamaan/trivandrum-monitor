@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c1b2fb467a33:0",
+    "name": "Kumar Bakery",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-28 17:59:44.939715"
+  },
+  {
+    "place_id": "0x3b05ab0038df272f:0",
+    "name": "Kottavila",
+    "address": "9532+6X5, Pavathiyanvila Aalampara Rd",
+    "category": "Mobile phone repair shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-28 17:59:43.417730"
+  },
+  {
     "place_id": "0x3b05af78899eca41:0",
     "name": "Aswini's Vasthrakala Boutique",
     "address": "Sreeremyam, Russelpuram Perumpazhuthoor Rd",
@@ -8980,23 +8998,5 @@
     "phone": "+91 70123 35452",
     "website": null,
     "discovered_at": "2026-11-21 00:27:13.036094"
-  },
-  {
-    "place_id": "0x3b05bfd9031012f9:0",
-    "name": "Mezban weddings and events",
-    "address": "mezban caterers and events, behind mezban restaurant",
-    "category": "Event management company",
-    "phone": "+91 98956 03288",
-    "website": null,
-    "discovered_at": "2026-11-21 00:27:11.790620"
-  },
-  {
-    "place_id": "0x3b05bec9669cc8eb:0",
-    "name": "Muttampuram pond",
-    "address": "GWX6+QQG",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 00:27:10.182650"
   }
 ]
