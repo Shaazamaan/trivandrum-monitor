@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bf8bca9a4b7b:0",
+    "name": "B A R A K A T ORGANIC",
+    "address": "",
+    "category": "Grocery store",
+    "phone": "+91 85475 61991",
+    "website": null,
+    "discovered_at": "2026-11-29 04:49:55.531798"
+  },
+  {
+    "place_id": "0x3b05bfaa7671d7a5:0",
+    "name": "Ajfan Dates and Nuts Kazhakkoottam",
+    "address": "HVG9+29H",
+    "category": "Dry fruit store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 04:49:53.953590"
+  },
+  {
     "place_id": "0x3b05e9721babc7d5:0",
     "name": "Jan Aushadhi Valiyakunnu",
     "address": "Closes 12 PM",
@@ -8980,23 +8998,5 @@
     "phone": "+91 99618 19137",
     "website": null,
     "discovered_at": "2026-11-21 14:17:04.290583"
-  },
-  {
-    "place_id": "0x3b05abb0033d9bd3:0",
-    "name": "Everest Opticals",
-    "address": "Chenkavilai, Junction",
-    "category": "Optician",
-    "phone": "+91 93804 13180",
-    "website": null,
-    "discovered_at": "2026-11-21 14:17:03.018815"
-  },
-  {
-    "place_id": "0x3b0455100396590d:0",
-    "name": "AID PHYSIOTHERAPY CENTRE",
-    "address": "near SBI Bank",
-    "category": "Physical therapy clinic",
-    "phone": "+91 75980 20624",
-    "website": null,
-    "discovered_at": "2026-11-21 14:17:01.746125"
   }
 ]
