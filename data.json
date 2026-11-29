@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05ef3ea5004ebb:0",
+    "name": "KL 81 Food Hub",
+    "address": "Varkala Kallambalam Rd",
+    "category": "South Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 16:23:29.965345"
+  },
+  {
+    "place_id": "0x3b05ef1acb10cb35:0",
+    "name": "Frosty'S Creamery Cafe",
+    "address": "Helipad, Varkala, Beach",
+    "category": "Ice cream shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 16:23:28.775297"
+  },
+  {
     "place_id": "0x3b05bbb1a80fa46b:0",
     "name": "Vibrant Tuition and evening study centre",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 18:15:48.320828"
-  },
-  {
-    "place_id": "0x3b05bb000608b6cf:0",
-    "name": "Homeland builders and Developers",
-    "address": "GX37+G35, Sisuvihar Rd",
-    "category": "Housing development",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 18:15:47.110171"
-  },
-  {
-    "place_id": "0x3b05bb14a13a6f1f:0",
-    "name": "SFS Fairmont",
-    "address": "FXW6+P2V, MP Appan Rd, opposite Anugraha pollution testing centre",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 18:15:45.820695"
   }
 ]
