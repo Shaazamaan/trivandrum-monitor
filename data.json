@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb75c9fb3169:0",
+    "name": "Chaikaari",
+    "address": "Marappalam Rd",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 05:04:09.454696"
+  },
+  {
     "place_id": "0x3b05bf8bca9a4b7b:0",
     "name": "B A R A K A T ORGANIC",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 14:17:05.544733"
-  },
-  {
-    "place_id": "0x3b05ab6633db520b:0",
-    "name": "Sanjeevani Medicals",
-    "address": "Ponvila Junction Ponvila, Junction",
-    "category": "Pharmacy",
-    "phone": "+91 99618 19137",
-    "website": null,
-    "discovered_at": "2026-11-21 14:17:04.290583"
   }
 ]
