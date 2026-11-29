@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ae88f8539e1f:0",
+    "name": "Subash Restaurant",
+    "address": "93XQ+CF8",
+    "category": "Fast food restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 19:03:13.518173"
+  },
+  {
     "place_id": "0x3b05e586127b20ad:0",
     "name": "Vishram Village",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 19:15:11.449143"
-  },
-  {
-    "place_id": "0x3b05b10009b73051:0",
-    "name": "New Muscut Bakery",
-    "address": "F3XR+QPM, Charupara, Near Viswadeepthi School, Charupar, Kattakada - Ottasekharamangalam Road",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 19:15:10.227277"
   }
 ]
