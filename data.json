@@ -1,5 +1,86 @@
 [
   {
+    "place_id": "0x3b05a55bb0e641ad:0",
+    "name": "Network mobile",
+    "address": "Opens 10 AM",
+    "category": "Closed",
+    "phone": "+91 81130 95731",
+    "website": null,
+    "discovered_at": "2026-11-29 03:31:27.872589"
+  },
+  {
+    "place_id": "0x3b05af73ddb412f1:0",
+    "name": "Karunya Medicals",
+    "address": "92WF+2GP, Uchakkada - Nellimoodu Rd",
+    "category": "Pharmacy",
+    "phone": "+91 93874 64113",
+    "website": null,
+    "discovered_at": "2026-11-29 03:31:26.624631"
+  },
+  {
+    "place_id": "0x3b05b921da04c55b:0",
+    "name": "Ahaba mens studio",
+    "address": "Vallikode junction",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 03:31:25.391165"
+  },
+  {
+    "place_id": "0x3b05b91c54f63b2b:0",
+    "name": "Ajitha's Orange Makeover lounge",
+    "address": "ksrtc complex, Surya Rd",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 03:31:24.181407"
+  },
+  {
+    "place_id": "0x3b05b8042023677b:0",
+    "name": "niyon gents beutyparlour",
+    "address": "salthram Jungtion",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 03:31:22.936852"
+  },
+  {
+    "place_id": "0x3b05c8434b30a221:0",
+    "name": "Thekkummoottil Store",
+    "address": "Thekkummoodu Junction",
+    "category": "Grocery store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 03:31:21.667863"
+  },
+  {
+    "place_id": "0x3b05b8043b8bc907:0",
+    "name": "Kichu Fashion Jewellery",
+    "address": "Kuppakonam Tower",
+    "category": "Jeweler",
+    "phone": "+91 94472 70578",
+    "website": null,
+    "discovered_at": "2026-11-29 03:31:20.384246"
+  },
+  {
+    "place_id": "0x3b05b8035ba54bab:0",
+    "name": "Variety FURNITURE & HOME SHOPPY",
+    "address": "J234+C29, near market",
+    "category": "Furniture store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 03:31:19.186311"
+  },
+  {
+    "place_id": "0x3b05b97b301d2fc9:0",
+    "name": "Anzari Furniture Thiruvananthapuram",
+    "address": "9 AM",
+    "category": "Opens soon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 03:31:17.914295"
+  },
+  {
     "place_id": "0x3b05bc025a55fd07:0",
     "name": "Navitha Store",
     "address": "GWGF+QW5, Ulloor - Akkulam Rd",
@@ -8917,86 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 14:02:05.357026"
-  },
-  {
-    "place_id": "0x3b05c9002af869c9:0",
-    "name": "Daily Grills cafe",
-    "address": "",
-    "category": "Arab restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 14:02:03.894492"
-  },
-  {
-    "place_id": "0x3b05bb92bfe2c901:0",
-    "name": "Petzoo",
-    "address": "GW6X+3CH",
-    "category": "Pet store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 13:16:41.669794"
-  },
-  {
-    "place_id": "0x3b05bb0006d787e3:0",
-    "name": "Pain Relief Physiotherapy Clinic",
-    "address": "Closes 8 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 13:16:40.332028"
-  },
-  {
-    "place_id": "0x3b05bb9c40f6f9ed:0",
-    "name": "Amma’s kitchen",
-    "address": "Closes 10 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 13:16:39.013146"
-  },
-  {
-    "place_id": "0x3b05bc650b0fad55:0",
-    "name": "PINKBERRY BEAUTY HUT",
-    "address": "Road, opposite St. Sebastian church",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 12:40:58.037690"
-  },
-  {
-    "place_id": "0x3b05a9cd90fb1e4b:0",
-    "name": "Royal Empire Resort",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 11:38:01.805079"
-  },
-  {
-    "place_id": "0x3b05a5fb21a84fc9:0",
-    "name": "Rock cafe",
-    "address": "9XPG+WMR, near searock hotel .light house beach",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 11:38:00.633227"
-  },
-  {
-    "place_id": "0x3b05a91df82bec5f:0",
-    "name": "Joseco Boating & Backwaters Poovar",
-    "address": "Bridge road",
-    "category": "Boat club",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 11:37:59.496892"
-  },
-  {
-    "place_id": "0x3b05a99d95c252fd:0",
-    "name": "Lara Lakeview Resort | Floating Restaurant & Boating",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 11:37:58.304786"
   }
 ]
