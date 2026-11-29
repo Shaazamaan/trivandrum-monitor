@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb002e30c4bd:0",
+    "name": "Dr Aswini's Ayurveda Clinic",
+    "address": "FXRG+X74, Nethaji Rd",
+    "category": "Association / Organization",
+    "phone": "+91 96336 05232",
+    "website": null,
+    "discovered_at": "2026-11-29 05:11:35.658267"
+  },
+  {
+    "place_id": "0x3b05bbe9cf7a1edb:0",
+    "name": "Aroma - By The Cliff",
+    "address": "",
+    "category": "Apartment building",
+    "phone": "+91 81290 10101",
+    "website": null,
+    "discovered_at": "2026-11-29 05:11:34.419872"
+  },
+  {
     "place_id": "0x3b05bb75c9fb3169:0",
     "name": "Chaikaari",
     "address": "Marappalam Rd",
@@ -8980,23 +8998,5 @@
     "phone": "+91 94456 88972",
     "website": null,
     "discovered_at": "2026-11-21 14:17:08.029448"
-  },
-  {
-    "place_id": "0x3b05e97a9baaed6b:0",
-    "name": "DS BAKERY",
-    "address": "Ds Bakery Parassala",
-    "category": "Bicycle Shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 14:17:06.772315"
-  },
-  {
-    "place_id": "0x3b05ad1630718715:0",
-    "name": "J J Medicals",
-    "address": "Door no. 23, Neyyattinkara, 413, sannidhi, Ponnamkulam",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 14:17:05.544733"
   }
 ]
