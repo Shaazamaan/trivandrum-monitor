@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b9c73da6948d:0",
+    "name": "Popeye's Gym",
+    "address": "First floor, Ovil Complex, First floor, KB New Agency, Vattappara , MC Road, Thiruvananthapuram-695028, MC Rd",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 11:45:55.734471"
+  },
+  {
+    "place_id": "0x3b05bb5b4bef59f7:0",
+    "name": "RAJADHANI FURNITURE PARUTHIKUZI",
+    "address": "FW4V+VJG, Paruthikuzhy Rd",
+    "category": "Furniture accessories supplier",
+    "phone": "+91 94966 50372",
+    "website": null,
+    "discovered_at": "2026-11-29 11:45:54.456490"
+  },
+  {
+    "place_id": "0x3b05b9cc1b14f365:0",
+    "name": "Poornima physio,PMRA 101,Madam covil lane",
+    "address": "GWQW+5FH, Pazhaya Mudipura Rd",
+    "category": "Physical therapy clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 11:45:53.193544"
+  },
+  {
     "place_id": "0x3b05bbf84bfe429f:0",
     "name": "EBENEZER DENTAL CARE",
     "address": "Ground Floor, V-Stab Apartments, Murinjapalam,, opposite GG Hospital",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 15:29:00.634882"
-  },
-  {
-    "place_id": "0x3b05bf9bca82635f:0",
-    "name": "Technopark Phase 3",
-    "address": "",
-    "category": "Business park",
-    "phone": "+91 87144 92955",
-    "website": null,
-    "discovered_at": "2026-11-21 15:28:59.448113"
-  },
-  {
-    "place_id": "0x3b05befb7bede4e7:0",
-    "name": "Carnival Technopark",
-    "address": "",
-    "category": "Business center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 15:28:58.265250"
-  },
-  {
-    "place_id": "0x3b05befa954e2bb7:0",
-    "name": "ICT Academy of Kerala",
-    "address": "",
-    "category": "Education center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 15:28:57.082360"
   }
 ]
