@@ -1,5 +1,77 @@
 [
   {
+    "place_id": "0x3b05bbbbef26cc4f:0",
+    "name": "Ganesh Tea Cafe",
+    "address": "FWXX+37V, General Hospital Rd",
+    "category": "Tea store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 23:21:15.023813"
+  },
+  {
+    "place_id": "0x3b05bb000896765f:0",
+    "name": "CAFE PAPAYA",
+    "address": "CAFE PAPAYA BUILDING",
+    "category": "Restaurant",
+    "phone": "+91 90372 45201",
+    "website": null,
+    "discovered_at": "2026-11-29 23:21:13.782310"
+  },
+  {
+    "place_id": "0x3b05bb1d5f85bd29:0",
+    "name": "Dosage Drug House",
+    "address": "TC - 21, 54/3132-1, Pump House Street",
+    "category": "Pharmacy",
+    "phone": "+91 62829 49144",
+    "website": null,
+    "discovered_at": "2026-11-29 23:21:12.590862"
+  },
+  {
+    "place_id": "0x3b05bbde1dfb16fb:0",
+    "name": "T E M Ayurveda Clinic",
+    "address": "GX25+GHP",
+    "category": "Hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 23:21:11.360751"
+  },
+  {
+    "place_id": "0x3b05bb00396025f5:0",
+    "name": "Sports ayurveda medical unit",
+    "address": "Central Stadium, Junction",
+    "category": "Medical Center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 23:21:10.223471"
+  },
+  {
+    "place_id": "0x3b05bbbb8639ba2d:0",
+    "name": "Thiruvathira Ayurveda Medicals",
+    "address": "69, GPO Ln",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 23:21:08.980687"
+  },
+  {
+    "place_id": "0x3b05bb22a5a65d13:0",
+    "name": "VA couture",
+    "address": "Chanakya Nirman PVT LTD",
+    "category": "Construction company",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 23:21:07.782684"
+  },
+  {
+    "place_id": "0x3b05bb30a55cf923:0",
+    "name": "Educators institute of management",
+    "address": "",
+    "category": "Coaching center",
+    "phone": "+91 62822 66137",
+    "website": null,
+    "discovered_at": "2026-11-29 23:21:06.631914"
+  },
+  {
     "place_id": "0x3b05bff08503489b:0",
     "name": "HOME DE'CORE",
     "address": "Market Road",
@@ -8926,77 +8998,5 @@
     "phone": "+91 95444 41844",
     "website": null,
     "discovered_at": "2026-11-21 20:12:57.755650"
-  },
-  {
-    "place_id": "0x3b05cdaa51c7e4ab:0",
-    "name": "Triveni Kallar",
-    "address": "Mottamudu rode Kallar",
-    "category": "Tourist attraction",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:56.475071"
-  },
-  {
-    "place_id": "0x3b05b999c5c1f7df:0",
-    "name": "Kuttiyani mrigaashupatri",
-    "address": "HWWM+CWC, Vattappara Kuttiyani Pothencode Rd",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:55.271945"
-  },
-  {
-    "place_id": "0x3b05af0197b04a55:0",
-    "name": "Government veterinary dispensary",
-    "address": "C3M2+8QC, Vizhinjam - Balaramapuram - Kattakkada Rd",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:54.030056"
-  },
-  {
-    "place_id": "0x3b05af592b253f0d:0",
-    "name": "Veterinary hospital",
-    "address": "C3M2+9Q3, Vizhinjam - Balaramapuram - Kattakkada Rd",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:52.796895"
-  },
-  {
-    "place_id": "0x3b05b9002a2cdbe7:0",
-    "name": "RENAD eye clinic and opticals",
-    "address": "HX6J+77C, SH 2",
-    "category": "Optical products manufacturer",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:51.467770"
-  },
-  {
-    "place_id": "0x3b05abc54bf52c21:0",
-    "name": "Medic Homeo & Physiotherapy Centre",
-    "address": "8464+WGM",
-    "category": "Physical therapy clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:50.192989"
-  },
-  {
-    "place_id": "0x3b05d077bc956265:0",
-    "name": "FRESHDENT MULTISPECIALITY DENTAL CLINIC",
-    "address": "FRESHDENT MULTISPECIALITY DENTAL CLINIC",
-    "category": "Dental clinic",
-    "phone": "+91 97446 64468",
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:48.983268"
-  },
-  {
-    "place_id": "0x3b05cfc9b24301b7:0",
-    "name": "JANAMAITHRI HOSPITALS PALODE",
-    "address": "",
-    "category": "Hospital",
-    "phone": "+91 90720 51001",
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:47.755979"
   }
 ]
