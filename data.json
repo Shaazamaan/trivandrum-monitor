@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bfa8f43e4a4b:0",
+    "name": "Sneha Medicals",
+    "address": "NH-47, near Bank of Baroda, opp. Bharath cycles",
+    "category": "Pharmacy",
+    "phone": "+91 94970 13101",
+    "website": null,
+    "discovered_at": "2026-11-29 22:52:17.261313"
+  },
+  {
+    "place_id": "0x3b05bf1dfa3d471b:0",
+    "name": "Physiotherapy",
+    "address": "HV76+G29, Junction",
+    "category": "Physical therapist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 22:52:16.020292"
+  },
+  {
+    "place_id": "0x3b05e900281ac515:0",
+    "name": "NUTRI ICE KALLAMBALAM",
+    "address": "No 2 Nutri Lane, Trivandrum Road, near Akshya Centre",
+    "category": "Ice cream shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 22:52:14.752850"
+  },
+  {
     "place_id": "0x3b05b9f2673ca065:0",
     "name": "SN FRUITS & VEGETABLES",
     "address": "GXPR+H5X",
@@ -8971,32 +8998,5 @@
     "phone": "+91 85900 93934",
     "website": null,
     "discovered_at": "2026-11-21 20:12:46.523139"
-  },
-  {
-    "place_id": "0x3b05bb16ed601eb3:0",
-    "name": "Womens Fit Ladies Gym zumba centre",
-    "address": "K Towers, O. S. A",
-    "category": "Fitness center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:45.235819"
-  },
-  {
-    "place_id": "0x3b05bb190396e877:0",
-    "name": "Purple Lounge Spa And Beauty Clinic",
-    "address": "Edatharayil Near Vettamukku Park, PO",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:44.015111"
-  },
-  {
-    "place_id": "0x3b05c327265f7aab:0",
-    "name": "KILIMANOOR I MOBILE GALLERY",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 19:57:49.470563"
   }
 ]
