@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b96b3e74e95d:0",
+    "name": "Karthikeya Mobiles",
+    "address": "GWWW+74R",
+    "category": "Cell phone store",
+    "phone": "+91 98474 55521",
+    "website": null,
+    "discovered_at": "2026-11-29 04:00:02.129110"
+  },
+  {
+    "place_id": "0x3b05bbe27ca29715:0",
+    "name": "Griham Interiors",
+    "address": "Griham Interiors, 21/4181, kuruvikkadu, kunnampara",
+    "category": "Interior designer",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 04:00:00.779250"
+  },
+  {
     "place_id": "0x3b05abad15ea98d9:0",
     "name": "Akshara Mobiles",
     "address": "St.Antony's church Building, Kaliakkavilai - Moovottukonam Rd",
@@ -8980,23 +8998,5 @@
     "phone": "+91 70123 60233",
     "website": null,
     "discovered_at": "2026-11-21 14:16:54.126481"
-  },
-  {
-    "place_id": "0x3b05b1740ef0687d:0",
-    "name": "CHANDRODAYAM FURNITURE GALLERY",
-    "address": "F3RM+RP3, Kottampally-Thoongampara Rd",
-    "category": "Furniture store",
-    "phone": "+91 90378 08127",
-    "website": null,
-    "discovered_at": "2026-11-21 14:16:52.831296"
-  },
-  {
-    "place_id": "0x3b05b1b4f6dba691:0",
-    "name": "VV Hospital",
-    "address": "VV Hospital Chemprakonam, Chemprakonam Rd",
-    "category": "Hospital",
-    "phone": "+91 87119 22006",
-    "website": null,
-    "discovered_at": "2026-11-21 14:16:51.569932"
   }
 ]
