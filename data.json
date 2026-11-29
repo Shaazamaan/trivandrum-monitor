@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb59e3352ced:0",
+    "name": "Neethi Medical Lab",
+    "address": "near Andiyiralkam Junction, opp. Pushpa Sweets",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 10:17:47.729898"
+  },
+  {
+    "place_id": "0x3b05cbd10ceebe55:0",
+    "name": "TRAVEL AGENCY AND STATIONARY",
+    "address": "Vithura anappara p.o Ponmudi, rode",
+    "category": "Travel agency",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 10:17:46.420996"
+  },
+  {
     "place_id": "0x3b05bb865859e127:0",
     "name": "VAIDYAR'S AYURVEDA PHARMACY",
     "address": "GX4Q+P3F, Kattachal Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 15:28:49.453624"
-  },
-  {
-    "place_id": "0x3b05bdc5916e70db:0",
-    "name": "SM Pet Care Grooming studio",
-    "address": "Near, Technopark Phase III Main Rd",
-    "category": "Pet store",
-    "phone": "+91 75949 00333",
-    "website": null,
-    "discovered_at": "2026-11-21 15:28:48.245175"
-  },
-  {
-    "place_id": "0x3b05bef96defffff:0",
-    "name": "Technopark Hospital",
-    "address": "",
-    "category": "Hospital",
-    "phone": "+91 77369 00410",
-    "website": null,
-    "discovered_at": "2026-11-21 15:28:46.945001"
   }
 ]
