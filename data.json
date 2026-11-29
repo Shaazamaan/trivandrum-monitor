@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb268968e1a7:0",
+    "name": "Karunya Ayurvedics",
+    "address": "FWRW+9PM Ayurveda College, Danny Remya, Theater Rd",
+    "category": "Pharmacy",
+    "phone": "+91 85477 22144",
+    "website": null,
+    "discovered_at": "2026-11-29 13:06:21.755821"
+  },
+  {
+    "place_id": "0x3b05bb006f2d4a03:0",
+    "name": "Sparkle dental clinic",
+    "address": "",
+    "category": "Dental clinic",
+    "phone": "+91 88482 21500",
+    "website": null,
+    "discovered_at": "2026-11-29 13:06:20.497450"
+  },
+  {
     "place_id": "0x3b05bf8cfe8b0a99:0",
     "name": "Dr.Geetha Home clinic",
     "address": "HRHX+H2W",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 18:15:41.094244"
-  },
-  {
-    "place_id": "0x6af7dd8bf69ea695:0",
-    "name": "Casa Early Learning Centre",
-    "address": "M-3, M Street, near Vivekananda Yoga Center",
-    "category": "Kindergarten",
-    "phone": "+91 97460 78244",
-    "website": null,
-    "discovered_at": "2026-11-21 18:15:39.772589"
-  },
-  {
-    "place_id": "0x3b05bf08c88957d3:0",
-    "name": "Neethi Drug Store",
-    "address": "PO",
-    "category": "Medical supply store",
-    "phone": "+91 95393 90041",
-    "website": null,
-    "discovered_at": "2026-11-21 17:54:12.037869"
   }
 ]
