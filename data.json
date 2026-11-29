@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bf8cfe8b0a99:0",
+    "name": "Dr.Geetha Home clinic",
+    "address": "HRHX+H2W",
+    "category": "Occupational medical physician",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 12:59:31.417309"
+  },
+  {
     "place_id": "0x3b05afc8b0ab9ee7:0",
     "name": "Palazhy Bakers",
     "address": "Kattakkada Kottoor Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 95393 90041",
     "website": null,
     "discovered_at": "2026-11-21 17:54:12.037869"
-  },
-  {
-    "place_id": "0x3b05a51e509225ff:0",
-    "name": "Government Veterinary Hospital",
-    "address": "CXGW+PMX",
-    "category": "Veterinary pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 17:39:40.253116"
   }
 ]
