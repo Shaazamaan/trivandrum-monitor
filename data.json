@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9f2673ca065:0",
+    "name": "SN FRUITS & VEGETABLES",
+    "address": "GXPR+H5X",
+    "category": "Grocery store",
+    "phone": "+91 94004 14856",
+    "website": null,
+    "discovered_at": "2026-11-29 22:02:24.197174"
+  },
+  {
     "place_id": "0x3b05c1f868d5ebaf:0",
     "name": "Toronto costure",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 19:57:49.470563"
-  },
-  {
-    "place_id": "0x3b05c325e16c386f:0",
-    "name": "Surya Mobiles Palace",
-    "address": "QV9H+Q69, Near Private Bus Stand",
-    "category": "Cell phone store",
-    "phone": "+91 99950 39046",
-    "website": null,
-    "discovered_at": "2026-11-21 19:57:48.241284"
   }
 ]
