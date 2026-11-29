@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb753ae71b45:0",
+    "name": "Haya Dental Clinic",
+    "address": "first floor, Hayat tower, near SBI bank",
+    "category": "Dental clinic",
+    "phone": "+91 77365 66526",
+    "website": null,
+    "discovered_at": "2026-11-29 05:33:17.768263"
+  },
+  {
     "place_id": "0x3b05b976ea234f2b:0",
     "name": "V.Krishnakumar",
     "address": "opposite BSNL TEL EXCHANGE",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 14:17:11.744732"
-  },
-  {
-    "place_id": "0x3b05abcf6644ef79:0",
-    "name": "Fixo FabricsLand",
-    "address": "Kalikavila Road",
-    "category": "Clothing store",
-    "phone": "+91 95670 56928",
-    "website": null,
-    "discovered_at": "2026-11-21 14:17:10.503486"
   }
 ]
