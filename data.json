@@ -1,5 +1,77 @@
 [
   {
+    "place_id": "0x3b05afc8b0ab9ee7:0",
+    "name": "Palazhy Bakers",
+    "address": "Kattakkada Kottoor Rd",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 12:44:17.472632"
+  },
+  {
+    "place_id": "0x3b05c39aa01b063b:0",
+    "name": "Arya vaidya pharmacy (coimbatore)",
+    "address": "",
+    "category": "Pharmacy",
+    "phone": "+91 94461 66340",
+    "website": null,
+    "discovered_at": "2026-11-29 12:44:16.152402"
+  },
+  {
+    "place_id": "0x3b05c7006130a28b:0",
+    "name": "Aswas Community Pharmacy",
+    "address": "Closes 11 PM",
+    "category": "Open",
+    "phone": "+91 70258 66996",
+    "website": null,
+    "discovered_at": "2026-11-29 12:44:14.940155"
+  },
+  {
+    "place_id": "0x3b05bbbaebf07013:0",
+    "name": "Transformers Fitness Studio Online - Ladies only",
+    "address": "aramada, p.o, Anaedavazhy, 1650, Parapotta Rd",
+    "category": "Fitness center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 12:44:13.709728"
+  },
+  {
+    "place_id": "0x3b05bbf4ede00819:0",
+    "name": "RINIYA salon & makeover studio",
+    "address": "Closes 7:30 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 12:44:12.509676"
+  },
+  {
+    "place_id": "0x3b05af61adc8f309:0",
+    "name": "THIRUVATHIRA FURNITURE",
+    "address": "C2GR+P4G, Trivandrum - Nagercoil Hwy",
+    "category": "Furniture store",
+    "phone": "+91 99467 48009",
+    "website": null,
+    "discovered_at": "2026-11-29 12:44:10.675227"
+  },
+  {
+    "place_id": "0x3b05bbe6bf09aa91:0",
+    "name": "Phoenix Mobile Hub",
+    "address": "Phoenix Mobile Hub Vidhara Tower",
+    "category": "Mobile phone repair shop",
+    "phone": "+91 80752 21199",
+    "website": null,
+    "discovered_at": "2026-11-29 12:44:09.517467"
+  },
+  {
+    "place_id": "0x3b05ba6bb07f2e77:0",
+    "name": "Dr. Susheelan's Clinic",
+    "address": "GX2R+P9V",
+    "category": "Medical clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 12:44:08.312395"
+  },
+  {
     "place_id": "0x3b05bb11e604913b:0",
     "name": "Cuckoos Beauty Parlour & Stitching Centre",
     "address": "Closes 8 PM",
@@ -8926,77 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 17:39:40.253116"
-  },
-  {
-    "place_id": "0x3b05ba6b7e5c2519:0",
-    "name": "Community pharmacy",
-    "address": "GX3V+65G",
-    "category": "Pharmacy",
-    "phone": "+91 98955 00662",
-    "website": null,
-    "discovered_at": "2026-11-21 17:17:50.579545"
-  },
-  {
-    "place_id": "0x3b05bff5afb136f9:0",
-    "name": "Margin free Market",
-    "address": "11 PM",
-    "category": "Closes soon",
-    "phone": "+91 95393 76484",
-    "website": null,
-    "discovered_at": "2026-11-21 16:56:15.106126"
-  },
-  {
-    "place_id": "0x3b05b93aa5d6a79b:0",
-    "name": "Siva Furniture",
-    "address": "opposite Center For Development Studies",
-    "category": "Furniture maker",
-    "phone": "+91 93491 79002",
-    "website": null,
-    "discovered_at": "2026-11-21 16:04:59.668125"
-  },
-  {
-    "place_id": "0x3b05bbca6557b4c9:0",
-    "name": "SI Property Vrindavan Terrace",
-    "address": "GX46+374",
-    "category": "Apartment complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 15:50:59.875425"
-  },
-  {
-    "place_id": "0x3b05b941aa735cd9:0",
-    "name": "Vidya Bloom Tuition Centre - Ambalamukku",
-    "address": "ARA 32, Kuravankonam - Maruthoor Road Near Alpha Car Wash & Tostem, Ambalamukku",
-    "category": "Studying center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 15:43:40.942346"
-  },
-  {
-    "place_id": "0x3b05b9640a0878cd:0",
-    "name": "Bro Barber Unisex salon & spa",
-    "address": "Kuravankonam, Junction",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 15:43:39.754811"
-  },
-  {
-    "place_id": "0x3b05bb0049bbca33:0",
-    "name": "TRIVANDRUM BITES",
-    "address": "GW8P+3H7, PRA/146A, Gowreesha Pattom Rd",
-    "category": "Coffee shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 15:36:29.345566"
-  },
-  {
-    "place_id": "0x3b05bba538017d2b:0",
-    "name": "India Hospital",
-    "address": "",
-    "category": "General hospital",
-    "phone": "+91 93878 04668",
-    "website": null,
-    "discovered_at": "2026-11-21 15:29:03.140180"
   }
 ]
