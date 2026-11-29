@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b9594acd9873:0",
+    "name": "Sun Sapphire",
+    "address": "Kesavadasapuram Jct",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 18:40:41.019067"
+  },
+  {
+    "place_id": "0x3b05b90013ba1ea5:0",
+    "name": "Renjith house",
+    "address": "22, Ulloor - Akkulam Rd",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 18:40:38.192033"
+  },
+  {
+    "place_id": "0x3b05bff14d647a45:0",
+    "name": "Nandanam,Ulloorkonam Junction",
+    "address": "TC 2/2518/1, Kalathil Pattuvilakom, Ulloorkonam Thundathil P O",
+    "category": "Housing society",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 18:40:36.996828"
+  },
+  {
     "place_id": "0x3b05bf00516024dd:0",
     "name": "Sreejyothi Motor Driving School",
     "address": "HV6H+3PW",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 18:30:16.900773"
-  },
-  {
-    "place_id": "0x3b05bbe8593b393d:0",
-    "name": "Eastfort night auto service",
-    "address": "beside East fort",
-    "category": "Auto rickshaw stand",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 18:30:15.662106"
-  },
-  {
-    "place_id": "0x3b05ba4b6873e07f:0",
-    "name": "Beacon Green Square",
-    "address": "",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 18:15:50.744632"
-  },
-  {
-    "place_id": "0x3b05bb007d1a4bd9:0",
-    "name": "CASA Madhavam",
-    "address": "FXW8+W8V",
-    "category": "Furnished apartment building",
-    "phone": "+91 91660 84767",
-    "website": null,
-    "discovered_at": "2026-11-21 18:15:49.572835"
   }
 ]
