@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05a5987cfd80fb:0",
+    "name": "Cake heaven vizhinjam",
+    "address": "Township colony, Vizhinjam Harbour Rd",
+    "category": "Cake shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 19:10:55.679278"
+  },
+  {
     "place_id": "0x3b05ae88f8539e1f:0",
     "name": "Subash Restaurant",
     "address": "93XQ+CF8",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 19:15:14.325847"
-  },
-  {
-    "place_id": "0x3b05b11928fb8bcb:0",
-    "name": "Rose petals boutique",
-    "address": "662, Thiruvananthapuram - Neyyar Dam Rd, near Juma Masjid",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 19:15:11.449143"
   }
 ]
