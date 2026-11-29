@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05a5d38f665817:0",
+    "name": "AMK Supermarket",
+    "address": "Government Hospital Road",
+    "category": "Grocery store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 14:11:59.159828"
+  },
+  {
+    "place_id": "0x3b05a596e8866409:0",
+    "name": "Little Triveni Super Store",
+    "address": "9XMR+JH7",
+    "category": "Supermarket",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 14:11:57.909689"
+  },
+  {
     "place_id": "0x3b05ef06288dfa15:0",
     "name": "Olive Greenblooms events varkala edava",
     "address": "Parayil Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 18:15:44.633475"
-  },
-  {
-    "place_id": "0x3b05bbeaa7c75d03:0",
-    "name": "Breathing Geometry Pvt Ltd",
-    "address": "",
-    "category": "Interior designer",
-    "phone": "+91 97461 06525",
-    "website": null,
-    "discovered_at": "2026-11-21 18:15:43.409594"
-  },
-  {
-    "place_id": "0x3b05ba2c31135921:0",
-    "name": "Powerlink Builders",
-    "address": "G3, Aiswarya",
-    "category": "Home builder",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 18:15:42.262976"
   }
 ]
