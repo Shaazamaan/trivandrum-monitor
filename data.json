@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bef6d78fe913:0",
+    "name": "The Brickhouse Oven",
+    "address": "",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 02:18:56.502899"
+  },
+  {
+    "place_id": "0x3b05bfe14cb66055:0",
+    "name": "Juice o clock",
+    "address": "Technopark Trivandrum",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 02:18:55.264519"
+  },
+  {
+    "place_id": "0x3b05bff59225c5ef:0",
+    "name": "Juice Hut",
+    "address": "HV8F+7VR, road",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 02:18:53.934118"
+  },
+  {
     "place_id": "0x3b05bb6a3f8734e7:0",
     "name": "GX Ora fitness centre",
     "address": "B canti mall",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 11:07:15.529932"
-  },
-  {
-    "place_id": "0x3b05cffc04076be7:0",
-    "name": "Brook N Boulders - Resort",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 10:17:43.807095"
-  },
-  {
-    "place_id": "0x3b05cbfcdaaaaaab:0",
-    "name": "Duke's Forest Lodge",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 10:17:42.602772"
-  },
-  {
-    "place_id": "0x3b05cd87ea302949:0",
-    "name": "The Now, a Kanikkudi nature stay",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 10:17:41.301144"
   }
 ]
