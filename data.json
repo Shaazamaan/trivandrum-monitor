@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb11e604913b:0",
+    "name": "Cuckoos Beauty Parlour & Stitching Centre",
+    "address": "Closes 8 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 12:21:12.244232"
+  },
+  {
     "place_id": "0x3b05ab75da9e481d:0",
     "name": "Anamika Diagnostic Centre Charottukonam",
     "address": "6 PM",
@@ -8989,14 +8998,5 @@
     "phone": "+91 93878 04668",
     "website": null,
     "discovered_at": "2026-11-21 15:29:03.140180"
-  },
-  {
-    "place_id": "0x3b05bf0042de8d89:0",
-    "name": "Technopark phase 1",
-    "address": "Technopark Phase 1",
-    "category": "Technology park",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 15:29:01.929217"
   }
 ]
