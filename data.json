@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ef2a066627b9:0",
+    "name": "Milma Milk Shop",
+    "address": "PPMH+79G",
+    "category": "Grocery store",
+    "phone": "+91 98956 65589",
+    "website": null,
+    "discovered_at": "2026-11-29 23:51:54.078174"
+  },
+  {
     "place_id": "0x3b05bbbbef26cc4f:0",
     "name": "Ganesh Tea Cafe",
     "address": "FWXX+37V, General Hospital Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 88911 65931",
     "website": null,
     "discovered_at": "2026-11-21 20:12:59.006716"
-  },
-  {
-    "place_id": "0x3b05c93c8b58d365:0",
-    "name": "Focus collections",
-    "address": "Trivandrum, Thiruvananthapuram - Ponmudi Rd",
-    "category": "Clothing store",
-    "phone": "+91 95444 41844",
-    "website": null,
-    "discovered_at": "2026-11-21 20:12:57.755650"
   }
 ]
