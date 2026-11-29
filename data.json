@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb5281234a2f:0",
+    "name": "I.M.E Engineering Academy",
+    "address": "",
+    "category": "College",
+    "phone": "+91 85907 02090",
+    "website": null,
+    "discovered_at": "2026-11-29 03:38:36.608314"
+  },
+  {
+    "place_id": "0x3b05b11a4e17b177:0",
+    "name": "Rx Pharma and surgicals",
+    "address": "12 /177 A Ground floor, Pravachambalam - Ooruttambalam Rd",
+    "category": "Medical supply store",
+    "phone": "+91 91274 48745",
+    "website": null,
+    "discovered_at": "2026-11-29 03:38:35.344021"
+  },
+  {
     "place_id": "0x3b05a55bb0e641ad:0",
     "name": "Network mobile",
     "address": "Opens 10 AM",
@@ -8980,23 +8998,5 @@
     "phone": "+91 79022 01116",
     "website": null,
     "discovered_at": "2026-11-21 14:16:49.011508"
-  },
-  {
-    "place_id": "0x3b05a5bdbff69c8f:0",
-    "name": "Rajan bakery",
-    "address": "",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 14:02:06.643084"
-  },
-  {
-    "place_id": "0x3b05c9000d79454d:0",
-    "name": "Hotel Aadi",
-    "address": "J2CC+7R7, Nedumangad Karipoor Rd, near Karipoor",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 14:02:05.357026"
   }
 ]
