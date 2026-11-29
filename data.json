@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbca605e5ce3:0",
+    "name": "Prometric Test Center",
+    "address": "",
+    "category": "Educational testing service",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-29 10:54:35.686368"
+  },
+  {
+    "place_id": "0x3b05bb4b216ebab3:0",
+    "name": "Dakshina Learnings Civil Service Academy",
+    "address": "opp. govt womens college",
+    "category": "Coaching center",
+    "phone": "+91 79949 92291",
+    "website": null,
+    "discovered_at": "2026-11-29 10:54:34.409507"
+  },
+  {
     "place_id": "0x3b05bb4dca06e939:0",
     "name": "Astra Jockey",
     "address": "School, near Azad Bakers, opposite to Cotton Hill Road",
@@ -8980,23 +8998,5 @@
     "phone": "+91 91884 33075",
     "website": null,
     "discovered_at": "2026-11-21 15:28:53.369066"
-  },
-  {
-    "place_id": "0x3b05bfcb07dd42bd:0",
-    "name": "Apple Service Center Trivandrum - Macpple Apple Store",
-    "address": "Chirayil Building Mukkolacakal Jn Kazhakuttom P.O, Near, Technopark Phase III Main Rd",
-    "category": "Cell phone store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 15:28:51.876303"
-  },
-  {
-    "place_id": "0x3b05bb006bfca1bd:0",
-    "name": "Ababeel fashion",
-    "address": "Closes 10:30 PM",
-    "category": "Open",
-    "phone": "+91 98959 84721",
-    "website": null,
-    "discovered_at": "2026-11-21 15:28:50.675084"
   }
 ]
