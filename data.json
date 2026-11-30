@@ -1,5 +1,68 @@
 [
   {
+    "place_id": "0x3b05eb8b5c5a8f47:0",
+    "name": "Zain Chappathikada",
+    "address": "SH 47",
+    "category": "Food court",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 13:07:15.801145"
+  },
+  {
+    "place_id": "0x3b05e9eb72774449:0",
+    "name": "Baskin Robbins",
+    "address": "Bright Hotel Ventures, TB Junction",
+    "category": "Ice cream shop",
+    "phone": "+91 81299 94858",
+    "website": null,
+    "discovered_at": "2026-11-30 13:07:14.463544"
+  },
+  {
+    "place_id": "0x3b05eb0053954771:0",
+    "name": "Baithul shawarma",
+    "address": "MRRC+5WP, NH 66",
+    "category": "Shawarma restaurant",
+    "phone": "+91 75103 30330",
+    "website": null,
+    "discovered_at": "2026-11-30 13:07:13.116617"
+  },
+  {
+    "place_id": "0x3b05ebe28397bb59:0",
+    "name": "ASOKA TEA SHOP",
+    "address": "No 10 Vishnu Lane Opposite Cake World Moonnumukku Junction Attingal Attingal, Road",
+    "category": "Restaurant",
+    "phone": "+91 94954 05199",
+    "website": null,
+    "discovered_at": "2026-11-30 13:07:11.732497"
+  },
+  {
+    "place_id": "0x3b05e97dfae1cbc7:0",
+    "name": "KUDUMBASREE CAFE CORNER",
+    "address": "SHOP NO 1, CAFE CORNER, VENJARAMOODU ROAD, inside GOVT HOSPITAL",
+    "category": "Restaurant",
+    "phone": "+91 81398 18321",
+    "website": null,
+    "discovered_at": "2026-11-30 13:07:10.430353"
+  },
+  {
+    "place_id": "0x3b05e9f8165d113d:0",
+    "name": "JAFAR THATTUKADA",
+    "address": "LAKSHAMVEEDU THOTTIKALLU",
+    "category": "Coffee shop",
+    "phone": "+91 96052 32644",
+    "website": null,
+    "discovered_at": "2026-11-30 13:07:09.178886"
+  },
+  {
+    "place_id": "0x3b05eb2040c51261:0",
+    "name": "Asoka Tea Stall",
+    "address": "No 2 Asoka Lane Near Moonnumukku Juction Attingal Attingal, Road",
+    "category": "Cafe",
+    "phone": "+91 88481 08984",
+    "website": null,
+    "discovered_at": "2026-11-30 13:07:07.872719"
+  },
+  {
     "place_id": "0x3b05b923211fbc1b:0",
     "name": "NS events",
     "address": "Nalanchira - Chenchery Rd",
@@ -8935,68 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 23:59:35.170479"
-  },
-  {
-    "place_id": "0x3b05af006c6949e7:0",
-    "name": "Barkath Manzil Vazhuthoor Neyyattinkara",
-    "address": "C36P+239",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:59:33.901118"
-  },
-  {
-    "place_id": "0x3b05af57ce455e6d:0",
-    "name": "Elankam palace",
-    "address": "C37P+65H",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:59:32.512778"
-  },
-  {
-    "place_id": "0x3b05af0021cc0b55:0",
-    "name": "Panavila Road Krishnapuram Neyyattinkara",
-    "address": "93VV+J8G",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:59:31.278481"
-  },
-  {
-    "place_id": "0x3b05af88df808c4b:0",
-    "name": "Aneesh Kumar, Kavuvila Manaloor, Neyyattinkara",
-    "address": "93XH+5PH, Mau bhavan, Kavuvila",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:59:30.068571"
-  },
-  {
-    "place_id": "0x3b05af0023b50305:0",
-    "name": "Neyyattinkara alummoodu",
-    "address": "93XP+C96, Nilamel Rd",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:59:28.743345"
-  },
-  {
-    "place_id": "0x3b05af0057eb58cb:0",
-    "name": "D L Nivas, Kadavattaram, Neyyattinkara",
-    "address": "93RQ+H7H",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:59:27.374929"
-  },
-  {
-    "place_id": "0x3b05af0017049a9f:0",
-    "name": "My Home,Grace Hill , Thozhukkal, Neyyattinkara, Trivandrum",
-    "address": "C39M+CFQ",
-    "category": "Housing development",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:59:26.080946"
   }
 ]
