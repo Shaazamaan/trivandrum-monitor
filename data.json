@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b9556ca9e791:0",
+    "name": "Cloth 2 Dress",
+    "address": "GWG9+8V3, Ulloor - Akkulam Rd",
+    "category": "Clothing store",
+    "phone": "+91 82818 60665",
+    "website": null,
+    "discovered_at": "2026-11-30 17:47:10.063529"
+  },
+  {
+    "place_id": "0x3b05bb71c3c42633:0",
+    "name": "Attakulangara kethel chicken Rahmaniya Restaurant",
+    "address": "",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 17:47:08.797507"
+  },
+  {
+    "place_id": "0x3b05bb7c1cf4b7e9:0",
+    "name": "SP Well Fort",
+    "address": "",
+    "category": "Private hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 17:47:07.535803"
+  },
+  {
     "place_id": "0x3b05bb00263b9735:0",
     "name": "Kowdiar",
     "address": "BNRA 122A STREET C 8",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 02:44:58.075904"
-  },
-  {
-    "place_id": "0x3b05b7e5a99917ef:0",
-    "name": "ARUN KURISHINKAL",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 02:44:56.834370"
-  },
-  {
-    "place_id": "0x3b05b574bdf2eb27:0",
-    "name": "VAVAS BAKERY FRUITS AND JUICE",
-    "address": "VAVAS SHOP, PACHAYATH OFFICE ROADE, near RATION SHOP",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 02:44:55.559168"
-  },
-  {
-    "place_id": "0x3b05b7007c35482f:0",
-    "name": "Poovachal Tea Shop & Bakery",
-    "address": "G3PP+QM4",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 02:44:54.214959"
   }
 ]
