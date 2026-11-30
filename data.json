@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bb6249260b4d:0",
+    "name": "K M Documentation & Typing Centre",
+    "address": "Kovalam Rd, near UAE Consulate",
+    "category": "Travel agency",
+    "phone": "+91 85907 67163",
+    "website": null,
+    "discovered_at": "2026-11-30 05:46:28.431629"
+  },
+  {
+    "place_id": "0x3b05bbd81e450181:0",
+    "name": "Ellis and Jorim Architects",
+    "address": "CSS HALL LINE",
+    "category": "Architect",
+    "phone": "+91 98952 33771",
+    "website": null,
+    "discovered_at": "2026-11-30 05:46:27.242694"
+  },
+  {
+    "place_id": "0x3b05bb87f8dc4feb:0",
+    "name": "Anaswara Beauty saloon",
+    "address": "poyyani",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 05:46:26.064327"
+  },
+  {
+    "place_id": "0x3b05bb1150000007:0",
+    "name": "M S Sarkar Dispensary",
+    "address": "Kamaleshwaram",
+    "category": "Alternative medicine practitioner",
+    "phone": "+91 98463 16661",
+    "website": null,
+    "discovered_at": "2026-11-30 05:46:24.721106"
+  },
+  {
     "place_id": "0x3b05c0974ad6ef01:0",
     "name": "Beauty Heaven",
     "address": "JVCQ+HQ3, Karoor",
@@ -8962,41 +8998,5 @@
     "phone": "+91 99460 21134",
     "website": null,
     "discovered_at": "2026-11-21 23:00:27.492591"
-  },
-  {
-    "place_id": "0x3b05befbc86fd4f5:0",
-    "name": "Fab Lab Kerala - Trivandrum (LAB)",
-    "address": "KSUM, Ground Floor, IIITM-K Building, Technopark Rd",
-    "category": "Research and product development",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:00:26.258587"
-  },
-  {
-    "place_id": "0x3b05bd5bc706f261:0",
-    "name": "Physical Medicine and Rehabilitation (PMR) Department of KIMS Hospital",
-    "address": "",
-    "category": "Hospital department",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:00:24.971150"
-  },
-  {
-    "place_id": "0x3b05bb9c0e5ee79b:0",
-    "name": "Dr. Unnikrishnan Ramachandran, Pain and Rehabilitation Physician",
-    "address": "",
-    "category": "Medical Center",
-    "phone": "+91 75103 22098",
-    "website": null,
-    "discovered_at": "2026-11-21 23:00:23.692775"
-  },
-  {
-    "place_id": "0x3b05b9b76ae774f3:0",
-    "name": "Grand Casa Developers",
-    "address": "Grand Casa Address",
-    "category": "Home builder",
-    "phone": "+91 90205 50400",
-    "website": null,
-    "discovered_at": "2026-11-21 22:38:17.740888"
   }
 ]
