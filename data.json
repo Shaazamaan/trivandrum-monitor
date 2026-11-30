@@ -1,5 +1,50 @@
 [
   {
+    "place_id": "0x3b05bb00263b9735:0",
+    "name": "Kowdiar",
+    "address": "BNRA 122A STREET C 8",
+    "category": "Housing development",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 17:31:21.476090"
+  },
+  {
+    "place_id": "0x3b05bb0017c8294f:0",
+    "name": "Pr.Raju Kawdiar",
+    "address": "SCNRA I - 109, Pipeline Rd",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 17:31:20.307166"
+  },
+  {
+    "place_id": "0x3b05bb22a4f2b425:0",
+    "name": "Personal training",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 17:31:19.036496"
+  },
+  {
+    "place_id": "0x3b05bbd4957b7e83:0",
+    "name": "Heritage Skin and Hair Care",
+    "address": "Sai Kripa, NNRA 20, Museum - Nanthencode Rd, near Crest photography",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 17:31:17.656687"
+  },
+  {
+    "place_id": "0x3b05b9ab04651733:0",
+    "name": "The Chinese Box",
+    "address": "",
+    "category": "Chinese restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 17:31:16.297529"
+  },
+  {
     "place_id": "0x3b05bb0051d73793:0",
     "name": "De Malabar Kitchen",
     "address": "40A",
@@ -8953,50 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 02:44:54.214959"
-  },
-  {
-    "place_id": "0x3b05b16a93764e7f:0",
-    "name": "SKV FRUIT STALL & FRESH JUICE",
-    "address": "G34J+WGV",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 02:44:52.949338"
-  },
-  {
-    "place_id": "0x3b05b3f54c68f721:0",
-    "name": "Lekshmi Medicals",
-    "address": "SH 45",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 02:44:51.699151"
-  },
-  {
-    "place_id": "0x3b05b0feaf6ffc9b:0",
-    "name": "SOORYA MEDICALS",
-    "address": "F3R2+9GF, Thiruvananthapuram - Neyyar Dam Rd",
-    "category": "Pharmacy",
-    "phone": "+91 94952 40285",
-    "website": null,
-    "discovered_at": "2026-11-22 02:44:50.337077"
-  },
-  {
-    "place_id": "0x3b05afaaf99f4a9f:0",
-    "name": "RAIHANATH K P",
-    "address": "Nims Hospital, Parking Spot, Coffeshop Nims Hospital",
-    "category": "Coffee shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 02:22:57.632430"
-  },
-  {
-    "place_id": "0x3b05ef5eae2c217f:0",
-    "name": "Ride & Glides",
-    "address": "Varkala Helipad Road",
-    "category": "Travel agency",
-    "phone": "+91 99950 72751",
-    "website": null,
-    "discovered_at": "2026-11-22 02:14:27.394822"
   }
 ]
