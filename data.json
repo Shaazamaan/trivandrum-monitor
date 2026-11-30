@@ -1,5 +1,50 @@
 [
   {
+    "place_id": "0x3b05bba4b46edc0d:0",
+    "name": "VV Health Club",
+    "address": "",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 01:10:13.222919"
+  },
+  {
+    "place_id": "0x3b05b99e8874eb8b:0",
+    "name": "Physiotherapy Treatment",
+    "address": "Sivodayam East",
+    "category": "Physical therapist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 01:10:12.003838"
+  },
+  {
+    "place_id": "0x3b05c1001179a741:0",
+    "name": "Valiyakattakkal",
+    "address": "MWH5+PC5",
+    "category": "Housing society",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 01:10:10.683349"
+  },
+  {
+    "place_id": "0x3b05c1cd359f51eb:0",
+    "name": "Snehatheeram",
+    "address": "MWH5+7R9",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 01:10:09.423318"
+  },
+  {
+    "place_id": "0x3b05c1823aba4bd3:0",
+    "name": "Devi Store",
+    "address": "Devi Store Valiya Kattakkal, Kattakkal Venjaramoodu, Road",
+    "category": "General store",
+    "phone": "+91 86063 12102",
+    "website": null,
+    "discovered_at": "2026-11-30 01:10:08.117084"
+  },
+  {
     "place_id": "0x3b05c1226161c5eb:0",
     "name": "St John's Hospital Casualty",
     "address": "",
@@ -8953,50 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 22:30:42.287939"
-  },
-  {
-    "place_id": "0x3b05bb1298bb54f1:0",
-    "name": "Hortico Greens",
-    "address": "MLA Road, Mayooram’, BNRA – 39 A, Balavan Nagar, Drainage Road",
-    "category": "Organic food store",
-    "phone": "+91 94471 92989",
-    "website": null,
-    "discovered_at": "2026-11-21 22:16:23.676471"
-  },
-  {
-    "place_id": "0x3b05b9272f4358f7:0",
-    "name": "Study centre, Nedumbram lane Peroorkada po Thiruvananthapuram",
-    "address": "VIKRAM, NRA-E23, NEDUMPRAM LANE, PO",
-    "category": "Tutoring service",
-    "phone": "+91 62382 46184",
-    "website": null,
-    "discovered_at": "2026-11-21 22:09:31.550727"
-  },
-  {
-    "place_id": "0x3b05ab0047ea160d:0",
-    "name": "Travancore Lab & X-Ray",
-    "address": "8459+W25, Parassala - Kollemcode - Poovar - Kovalam Rd",
-    "category": "Laboratory",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 21:48:08.732676"
-  },
-  {
-    "place_id": "0x3b05bf5b9c1208dd:0",
-    "name": "Lake & The Wyb",
-    "address": "Ulloor - Akkulam Rd, near to HP petrol Pump",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 21:04:00.315939"
-  },
-  {
-    "place_id": "0x3b05bb7c808c66e1:0",
-    "name": "Govt ayurveda college hospital New block payward",
-    "address": "",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 20:56:41.930052"
   }
 ]
