@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05af2d684cc3dd:0",
+    "name": "Physiocare",
+    "address": "PHYSIO CARE PHYSIOTHERAPY CENTRE, MM Building",
+    "category": "Physical therapist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 23:16:10.069233"
+  },
+  {
     "place_id": "0x3b05bb0e12e7596f:0",
     "name": "Triple i Commerce Academy",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 02:59:15.173259"
-  },
-  {
-    "place_id": "0x3b05bb005d548d27:0",
-    "name": "Elev8 GYM by Vibjuti",
-    "address": "",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 02:59:14.006390"
   }
 ]
