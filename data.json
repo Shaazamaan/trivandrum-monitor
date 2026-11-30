@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbdc194edcaf:0",
+    "name": "M-Eight Homes",
+    "address": "2nd Floor, M-EIGHT Homes",
+    "category": "Apartment building",
+    "phone": "+91 93493 14372",
+    "website": null,
+    "discovered_at": "2026-11-30 16:18:28.443073"
+  },
+  {
+    "place_id": "0x3b05bb690eb86089:0",
+    "name": "The Dental Material Shop",
+    "address": "Hanumat Agencies PVT LTD, TC 10/1907",
+    "category": "Dental supply store",
+    "phone": "+91 89431 09396",
+    "website": null,
+    "discovered_at": "2026-11-30 16:18:27.104351"
+  },
+  {
     "place_id": "0x3b05af00737f9797:0",
     "name": "Bethsaida Praveen’s home",
     "address": "C3FC+9CJ, Punnakkadu - Neyyattinkara Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 01:45:31.823404"
-  },
-  {
-    "place_id": "0x3b05b97a26703e3b:0",
-    "name": "Bharat Bhaavika Foundation",
-    "address": "TC23/1359/2",
-    "category": "Non-profit organization",
-    "phone": "+91 87146 08603",
-    "website": null,
-    "discovered_at": "2026-11-22 01:45:30.638171"
-  },
-  {
-    "place_id": "0x3b05b9fcade90e8b:0",
-    "name": "Leens designs boutique",
-    "address": "F6, Sreevilas Ln",
-    "category": "Clothing store",
-    "phone": "+91 99952 69601",
-    "website": null,
-    "discovered_at": "2026-11-22 01:38:14.748203"
   }
 ]
