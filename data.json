@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05af00737f9797:0",
+    "name": "Bethsaida Praveen’s home",
+    "address": "C3FC+9CJ, Punnakkadu - Neyyattinkara Rd",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 15:41:44.336141"
+  },
+  {
+    "place_id": "0x3b05bbe2fa32783b:0",
+    "name": "Santhwanam Medicare",
+    "address": "TB Junction-Hospital Jct Rd",
+    "category": "Medical supply store",
+    "phone": "+91 94977 87277",
+    "website": null,
+    "discovered_at": "2026-11-30 15:41:42.999143"
+  },
+  {
     "place_id": "0x3b05c128d628821b:0",
     "name": "Sree Murali Medicals",
     "address": "Sree Murali Medicals, Valiyakunnu Attingal, Po",
@@ -8980,23 +8998,5 @@
     "phone": "+91 99952 69601",
     "website": null,
     "discovered_at": "2026-11-22 01:38:14.748203"
-  },
-  {
-    "place_id": "0x3b05bbde9fcd8b21:0",
-    "name": "MENON BAKERY",
-    "address": "GWCW+25F",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 01:38:13.463730"
-  },
-  {
-    "place_id": "0x3b05c1178135a52f:0",
-    "name": "J.Bells smart phone service center",
-    "address": "",
-    "category": "Mobile phone repair shop",
-    "phone": "+91 73563 65686",
-    "website": null,
-    "discovered_at": "2026-11-22 00:55:38.389136"
   }
 ]
