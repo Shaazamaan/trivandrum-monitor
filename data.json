@@ -1,5 +1,68 @@
 [
   {
+    "place_id": "0x3b05bbf6f96a7715:0",
+    "name": "KSPACE(Kerala Spacepark)",
+    "address": "LIC Building, First Floor, Divisional office Jeevan Prakash, Pazhaya Road",
+    "category": "Government office",
+    "phone": "+91 73064 33165",
+    "website": null,
+    "discovered_at": "2026-11-30 01:39:19.808811"
+  },
+  {
+    "place_id": "0x3b05bb799987e71d:0",
+    "name": "Midaspire Reading Room",
+    "address": "",
+    "category": "Library",
+    "phone": "+91 77360 70092",
+    "website": null,
+    "discovered_at": "2026-11-30 01:39:17.851331"
+  },
+  {
+    "place_id": "0x3b05bbea50868037:0",
+    "name": "Global Reading Room",
+    "address": "Global Reading Room, SS Kovil Rd, opposite Lakshya centre",
+    "category": "Educational institution",
+    "phone": "+91 94469 52656",
+    "website": null,
+    "discovered_at": "2026-11-30 01:39:16.616303"
+  },
+  {
+    "place_id": "0x3b05bb77de4970ab:0",
+    "name": "Thampnoor",
+    "address": "J M Residency",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 01:39:15.337743"
+  },
+  {
+    "place_id": "0x3b05bbc030953333:0",
+    "name": "Cordial Estate",
+    "address": "KVRA-176",
+    "category": "Apartment complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 01:39:14.099042"
+  },
+  {
+    "place_id": "0x3b05bba45a57c45d:0",
+    "name": "CAREER GUIDANCE BUREAU",
+    "address": "",
+    "category": "Test preparation center",
+    "phone": "+91 85903 33999",
+    "website": null,
+    "discovered_at": "2026-11-30 01:39:10.583147"
+  },
+  {
+    "place_id": "0x3b05bba48ac5a8eb:0",
+    "name": "Brilliance College",
+    "address": "",
+    "category": "Banking entrance coaching center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 01:39:09.363470"
+  },
+  {
     "place_id": "0x3b05bba4b46edc0d:0",
     "name": "VV Health Club",
     "address": "",
@@ -8935,68 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 22:38:06.947773"
-  },
-  {
-    "place_id": "0x3b05c32a0977fabb:0",
-    "name": "Dileep cottage, Panayaram, Venjaramoodu P.O",
-    "address": "PW57+PW5, Vamanapuram Aramthanam Road",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 22:38:05.726761"
-  },
-  {
-    "place_id": "0x3b05c10f3de46649:0",
-    "name": "Arunraj, Thripthi Bhavavanam,VENJARAMOODU",
-    "address": "MWH4+CRC",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 22:38:04.501053"
-  },
-  {
-    "place_id": "0x3b05c10049fc084b:0",
-    "name": "Sabarmati, venjaramoodu",
-    "address": "MWF6+G4X, Sabarmati Ln",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 22:38:03.160259"
-  },
-  {
-    "place_id": "0x3b05c1001c37a0f9:0",
-    "name": "Bibin Nivas Venjaramoodu",
-    "address": "Bibin Nivas",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 22:38:01.915682"
-  },
-  {
-    "place_id": "0x3b05c148e4f563c3:0",
-    "name": "SOFTECH IT KERALA VENJARAMOODU",
-    "address": "iT Kerala Computer Education, Attingal Rd",
-    "category": "Institute of technology",
-    "phone": "+91 97456 81383",
-    "website": null,
-    "discovered_at": "2026-11-21 22:38:00.636859"
-  },
-  {
-    "place_id": "0x3b05c148d284499b:0",
-    "name": "Venjaramoodu Cooperative Rubber Marketing Society",
-    "address": "CO-OPERATIVE SOCIETY, Venjaramoodu - Aaliyadu Rd",
-    "category": "Shopping mall",
-    "phone": "+91 79075 15617",
-    "website": null,
-    "discovered_at": "2026-11-21 22:37:59.470069"
-  },
-  {
-    "place_id": "0x3b05c3e4938599bd:0",
-    "name": "Alpha Dental Clinic",
-    "address": "PW33+2WG, Kazhakoottam - Kilimanoor Rd",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 22:30:42.287939"
   }
 ]
