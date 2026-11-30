@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c19b8e83ba6f:0",
+    "name": "CAFE 'IN",
+    "address": "2nd floor, ABC Building",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 14:18:40.086373"
+  },
+  {
     "place_id": "0x3b05c1a4bfb2068d:0",
     "name": "Caffyco",
     "address": "Closes 12 AM",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 23:59:39.116456"
-  },
-  {
-    "place_id": "0x3b05b9cb0c30a149:0",
-    "name": "Medayil Surgicals",
-    "address": "",
-    "category": "Surgical supply store",
-    "phone": "+91 96566 24265",
-    "website": null,
-    "discovered_at": "2026-11-21 23:59:37.802955"
   }
 ]
