@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e9b94679e9c5:0",
+    "name": "Dreams fast food",
+    "address": "QQ9Q+C7W",
+    "category": "Coffee shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 14:34:03.086113"
+  },
+  {
     "place_id": "0x3b05c19b8e83ba6f:0",
     "name": "CAFE 'IN",
     "address": "2nd floor, ABC Building",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 00:14:20.974409"
-  },
-  {
-    "place_id": "0x3b05b9cf7f7b4751:0",
-    "name": "Variety juice",
-    "address": "Hospital Rd",
-    "category": "Hotel",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:59:39.116456"
   }
 ]
