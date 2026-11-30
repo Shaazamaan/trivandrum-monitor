@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b7f6d11d3461:0",
+    "name": "UNION ALUMINIUM FABRICATION AND INTERIOR WORKS(7025800844)",
+    "address": "",
+    "category": "Interior Decorator",
+    "phone": "7025800844",
+    "website": null,
+    "discovered_at": "2026-11-30 02:53:06.551612"
+  },
+  {
+    "place_id": "0x3b05b16a60bcbe15:0",
+    "name": "Fashion Hair Dressers",
+    "address": "G34M+V3G, Opposite SV Building",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 02:53:03.902872"
+  },
+  {
     "place_id": "0x3b05bbf6f96a7715:0",
     "name": "KSPACE(Kerala Spacepark)",
     "address": "LIC Building, First Floor, Divisional office Jeevan Prakash, Pazhaya Road",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 22:38:09.410988"
-  },
-  {
-    "place_id": "0x3b05c7c5c9c72bc5:0",
-    "name": "Kunnil casa",
-    "address": "MWH9+MCF, Venjaramoodu - Aaliyadu Rd",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 22:38:08.097120"
-  },
-  {
-    "place_id": "0x3b05c70044613875:0",
-    "name": "Palam,pullampara, venjaramoodu",
-    "address": "MWFW+3V4, Aayakkad Mubeena Manzil Rd",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 22:38:06.947773"
   }
 ]
