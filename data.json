@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bb004ee628f1:0",
+    "name": "Choco day",
+    "address": "1, VHSS for girls, opp. karthika Thirunal Govt",
+    "category": "Ice cream shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 10:46:19.843152"
+  },
+  {
+    "place_id": "0x3b05bbb0479b0d11:0",
+    "name": "The Manila Cafe",
+    "address": "",
+    "category": "Filipino restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 10:46:18.671270"
+  },
+  {
+    "place_id": "0x3b05b9b31e21aaed:0",
+    "name": "EMARA FAMILY SALON",
+    "address": "First Floor, Raku building, opp. Moni Builders",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 10:46:17.409566"
+  },
+  {
+    "place_id": "0x3b05ba6bc8495407:0",
+    "name": "Neethi Medical Store",
+    "address": "Amma Arcade, Thiruvananthapuram - Neyyar Dam Rd",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 10:46:16.188132"
+  },
+  {
     "place_id": "0x3b05ab284f82a217:0",
     "name": "KV builders Thiruvananthapuram Neyyattinkara",
     "address": "Puthuval puthen veedu, KANJIRAM kadu",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 23:00:50.929607"
-  },
-  {
-    "place_id": "0x3b05bba5c8228479:0",
-    "name": "Travancore Opticals",
-    "address": "FXQ2+P59, SS Kovil Rd, Near Ayyappan Kovil",
-    "category": "Optician",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:00:49.691641"
-  },
-  {
-    "place_id": "0x3b05bba42585969d:0",
-    "name": "Nagarjuna Ayurveda Aushadasala",
-    "address": "FWQX+9M2, Manjalikulam Rd",
-    "category": "Alternative medicine practitioner",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:00:48.462143"
-  },
-  {
-    "place_id": "0x3b05bbbfbda521eb:0",
-    "name": "Ashtavaidyan Thaikkattu Mooss Ayurveda Clinic",
-    "address": "GW2V+W7P, THAMBURANMUKK, General Hospital Rd",
-    "category": "Business related",
-    "phone": "+91 99468 37599",
-    "website": null,
-    "discovered_at": "2026-11-21 23:00:47.222670"
-  },
-  {
-    "place_id": "0x3b05bb2130fea529:0",
-    "name": "Capital Care ENT and Dental Doctors",
-    "address": "Tc 94/1073, Thampuran Mukku, PO",
-    "category": "Medical clinic",
-    "phone": "+91 98952 62046",
-    "website": null,
-    "discovered_at": "2026-11-21 23:00:45.974698"
   }
 ]
