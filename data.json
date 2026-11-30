@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c01527e11447:0",
+    "name": "Agasthya Pharmaceutical",
+    "address": "JRGX+Q87",
+    "category": "Pharmaceutical company",
+    "phone": "+91 93496 75705",
+    "website": null,
+    "discovered_at": "2026-11-30 08:49:25.235533"
+  },
+  {
+    "place_id": "0x3b05c1f351fddc9b:0",
+    "name": "Alverstone Drug House Pvt Ltd",
+    "address": "Alverstone Drug House Bio 360, Kerala Life Sciences Industries Park",
+    "category": "Pharmaceutical company",
+    "phone": "+91 81292 42122",
+    "website": null,
+    "discovered_at": "2026-11-30 08:49:24.005841"
+  },
+  {
     "place_id": "0x3b05bb85a2b2fcf9:0",
     "name": "Mi estilo unisexsalon",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-21 23:00:33.135824"
-  },
-  {
-    "place_id": "0x3b05befd96dfaa09:0",
-    "name": "S S Mobile",
-    "address": "HV8H+2W8, opp. Engineering College",
-    "category": "Cell phone store",
-    "phone": "+91 81297 99941",
-    "website": null,
-    "discovered_at": "2026-11-21 23:00:31.886096"
-  },
-  {
-    "place_id": "0x3b05bb636206825f:0",
-    "name": "In house Drug Bank",
-    "address": "Golden Jubilee Block SAT Hospital",
-    "category": "Wholesale drugstore",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-21 23:00:28.789851"
   }
 ]
