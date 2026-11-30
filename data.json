@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c0974ad6ef01:0",
+    "name": "Beauty Heaven",
+    "address": "JVCQ+HQ3, Karoor",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-11-30 05:32:36.692633"
+  },
+  {
     "place_id": "0x3b05b96981181895:0",
     "name": "HI-MART SUPER BAZAAR",
     "address": "Closes 10 PM",
@@ -8989,14 +8998,5 @@
     "phone": "+91 90205 50400",
     "website": null,
     "discovered_at": "2026-11-21 22:38:17.740888"
-  },
-  {
-    "place_id": "0x3b05c96dedd9f46d:0",
-    "name": "Halza Tower",
-    "address": "M3CM+572, Vithura - Palode Rd",
-    "category": "Apartment building",
-    "phone": "+91 98477 80059",
-    "website": null,
-    "discovered_at": "2026-11-21 22:38:16.530956"
   }
 ]
