@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bd23bf3fd9dd:0",
+    "name": "Grandios Biriyani",
+    "address": "",
+    "category": "Biryani restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 12:24:42.975132"
+  },
+  {
+    "place_id": "0x3b05c149049977bf:0",
+    "name": "Aswathy Fancy",
+    "address": "Closes 9 PM",
+    "category": "Open",
+    "phone": "+91 94471 74035",
+    "website": null,
+    "discovered_at": "2026-12-01 12:24:41.520228"
+  },
+  {
     "place_id": "0x3b05aba8e7530581:0",
     "name": "Prakrithi Physio Care",
     "address": "282 Pavara , Kakkavila, KDP XII, PO",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 08:20:14.858323"
-  },
-  {
-    "place_id": "0x3b0455d0b21e3e81:0",
-    "name": "IRANI Restaurant Marthandam, Eraviputhoorkadai",
-    "address": "",
-    "category": "Indian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 08:06:35.205284"
-  },
-  {
-    "place_id": "0x3b05b19776e5f75d:0",
-    "name": "KASHINADH HOLIDAYS",
-    "address": "KASHINADH HOLIDAYS",
-    "category": "Travel agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 08:06:34.022631"
   }
 ]
