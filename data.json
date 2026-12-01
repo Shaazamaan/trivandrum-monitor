@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bfc0b0593e19:0",
+    "name": "Seven Star Beauty Center",
+    "address": "Karimanal Rd, near NISH Road",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 06:28:48.516246"
+  },
+  {
     "place_id": "0x3b05afddaf5f07ad:0",
     "name": "Dr Habsitha's Homeopathic Multispeciality Clinic & Pharmacy",
     "address": "near SBI",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 05:11:56.565291"
-  },
-  {
-    "place_id": "0x3b05a5058e6ced43:0",
-    "name": "Village Kitchen",
-    "address": "9XWM+6R9, Kovalam Rd",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 05:11:55.308936"
   }
 ]
