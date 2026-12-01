@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05befd0ee86d3b:0",
+    "name": "Geedha Arts",
+    "address": "HV7J+VGF",
+    "category": "Home goods store",
+    "phone": "+91 98470 06452",
+    "website": null,
+    "discovered_at": "2026-12-01 12:46:55.783055"
+  },
+  {
+    "place_id": "0x3b05bfdcb6eb92c9:0",
+    "name": "Santhigiri ayurveda and siddha vaidyasala",
+    "address": "TC 98, 3094(1",
+    "category": "Ayurvedic clinic",
+    "phone": "+91 99463 57511",
+    "website": null,
+    "discovered_at": "2026-12-01 12:46:54.532922"
+  },
+  {
     "place_id": "0x3b05c188f84b00c3:0",
     "name": "Vanz Unisex Beauty spa",
     "address": "Vanz beauty spa and salon",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 08:20:18.566274"
-  },
-  {
-    "place_id": "0x3b05b94698ea8935:0",
-    "name": "Kausthubham Delights",
-    "address": "Kausthubham Delights, TC 35/543, Vayalikada, Vattiyoorkavu, P.O",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 08:20:17.312892"
-  },
-  {
-    "place_id": "0x3b05ba032bde6d13:0",
-    "name": "Nakshathra Beauty Botique",
-    "address": "H1, Vattiyoorkavu - Kulasekharam Rd",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 08:20:16.085890"
   }
 ]
