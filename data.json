@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b72d6b3368e3:0",
+    "name": "Qualitrust Medical Laboratory",
+    "address": "Vattiyoorkkav Puliyarakkonam Rd",
+    "category": "Medical laboratory",
+    "phone": "+91 85901 16019",
+    "website": null,
+    "discovered_at": "2026-12-01 11:33:33.879401"
+  },
+  {
+    "place_id": "0x3b05b169b7bdbe2f:0",
+    "name": "SS laboratory diagnostic clinic",
+    "address": "G34P+VXH",
+    "category": "Medical Center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 11:33:32.594465"
+  },
+  {
     "place_id": "0x3b05af34e8949bcd:0",
     "name": "Hybrid Education Institute",
     "address": "Kodinada, near Rethnakala Fashion Jewellery",
@@ -8980,23 +8998,5 @@
     "phone": "+91 94000 11888",
     "website": null,
     "discovered_at": "2026-11-22 07:10:58.873913"
-  },
-  {
-    "place_id": "0x3b05b9001a14ce79:0",
-    "name": "Nitara Ayurveda",
-    "address": "GWHM+PX8",
-    "category": "Doctor",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 07:10:57.628931"
-  },
-  {
-    "place_id": "0x3b05bbe18f921395:0",
-    "name": "Brite Smile Spa",
-    "address": "695004",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 07:10:55.502027"
   }
 ]
