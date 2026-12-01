@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c3996c43bfd9:0",
+    "name": "Essence beauty salon",
+    "address": "Closes 8 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 10:11:56.558201"
+  },
+  {
     "place_id": "0x3b05ab3f654d8353:0",
     "name": "MFM Juice Palace",
     "address": "CHENKAVILA",
@@ -8989,14 +8998,5 @@
     "phone": "+91 95445 34625",
     "website": null,
     "discovered_at": "2026-11-22 05:25:57.353923"
-  },
-  {
-    "place_id": "0x3b05b1e5f8b27a95:0",
-    "name": "Karthika medicals",
-    "address": "Kailasam building, near BSNL office",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 05:25:56.122306"
   }
 ]
