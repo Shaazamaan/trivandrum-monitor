@@ -1,5 +1,77 @@
 [
   {
+    "place_id": "0x3b05aba8e7530581:0",
+    "name": "Prakrithi Physio Care",
+    "address": "282 Pavara , Kakkavila, KDP XII, PO",
+    "category": "Wellness center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 11:41:06.389408"
+  },
+  {
+    "place_id": "0x3b05b10073af40bb:0",
+    "name": "intime Weddings",
+    "address": "Trivandrum Road, opp. Pradhan Mantri Janaushadi",
+    "category": "Event management company",
+    "phone": "+91 94968 16156",
+    "website": null,
+    "discovered_at": "2026-12-01 11:41:05.228727"
+  },
+  {
+    "place_id": "0x3b05b14138fa98d5:0",
+    "name": "MK AGENCIES",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 11:41:04.081558"
+  },
+  {
+    "place_id": "0x3b05b1c95e81f341:0",
+    "name": "Pooram Driving School",
+    "address": "F367+823, Oortumbalam - Maranalloor Rd",
+    "category": "Driving school",
+    "phone": "+91 94972 65252",
+    "website": null,
+    "discovered_at": "2026-12-01 11:41:02.921718"
+  },
+  {
+    "place_id": "0x3b05b1c5760db68b:0",
+    "name": "Learn Win Driving Institute Peyad",
+    "address": "Arun Building, Jn",
+    "category": "Drivers license training school",
+    "phone": "+91 94975 69866",
+    "website": null,
+    "discovered_at": "2026-12-01 11:41:01.793742"
+  },
+  {
+    "place_id": "0x3b05b30cde729aed:0",
+    "name": "VARIETY DRIVING SCHOOL",
+    "address": "NEW VARIETY MOTOR DRIVING SCHOOL",
+    "category": "Professional and hobby associations",
+    "phone": "+91 94974 43444",
+    "website": null,
+    "discovered_at": "2026-12-01 11:41:00.628476"
+  },
+  {
+    "place_id": "0x3b05b17b18b7db23:0",
+    "name": "Pratheeksha motor driving school",
+    "address": "Kulangarakonam, Machel Elay Path",
+    "category": "College",
+    "phone": "+91 94976 91243",
+    "website": null,
+    "discovered_at": "2026-12-01 11:40:59.448084"
+  },
+  {
+    "place_id": "0x3b05b0bcf3e3b145:0",
+    "name": "Aswathy Motor Driving School",
+    "address": "Karipur, Thirumala Peyad Malayinkeezhu Rd",
+    "category": "Driving school",
+    "phone": "+91 93491 85408",
+    "website": null,
+    "discovered_at": "2026-12-01 11:40:58.326230"
+  },
+  {
     "place_id": "0x3b05b72d6b3368e3:0",
     "name": "Qualitrust Medical Laboratory",
     "address": "Vattiyoorkkav Puliyarakkonam Rd",
@@ -8926,77 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 08:06:34.022631"
-  },
-  {
-    "place_id": "0x3b05b1ce267468ad:0",
-    "name": "IRON CORE UNISEX FAMILY FITNESS CENTRE",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 08:06:32.701765"
-  },
-  {
-    "place_id": "0x3b05b04714be4a8f:0",
-    "name": "People For Animals, Trivandrum Chapter",
-    "address": "Closes 5 PM",
-    "category": "Open",
-    "phone": "+91 90616 07700",
-    "website": null,
-    "discovered_at": "2026-11-22 07:59:39.259065"
-  },
-  {
-    "place_id": "0x3b05efc5844c2cab:0",
-    "name": "Varkala Water Sports",
-    "address": "Beach",
-    "category": "Adventure sports center",
-    "phone": "+91 79022 23933",
-    "website": null,
-    "discovered_at": "2026-11-22 07:38:19.591410"
-  },
-  {
-    "place_id": "0x3b05e900504f7a4f:0",
-    "name": "Total Fitness Gym",
-    "address": "Vilabhagam, Mel",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 07:38:18.364746"
-  },
-  {
-    "place_id": "0x3b05bbdf5662e97d:0",
-    "name": "Shanoor Metro Square",
-    "address": "",
-    "category": "Building society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 07:11:02.645516"
-  },
-  {
-    "place_id": "0x3b05b999b70a1899:0",
-    "name": "NIKUNJAM THARANGINI",
-    "address": "",
-    "category": "Apartment building",
-    "phone": "+91 98470 92200",
-    "website": null,
-    "discovered_at": "2026-11-22 07:11:01.371550"
-  },
-  {
-    "place_id": "0x3b05b99dfe490d6f:0",
-    "name": "Kedaram Shopping Complex",
-    "address": "GWHQ+P75",
-    "category": "Shopping mall",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 07:11:00.078045"
-  },
-  {
-    "place_id": "0x3b05bb00280930a1:0",
-    "name": "Bodhi Healing Sanctuary",
-    "address": "CRA 98(B, Kuzhivayal Ln",
-    "category": "Ayurvedic clinic",
-    "phone": "+91 94000 11888",
-    "website": null,
-    "discovered_at": "2026-11-22 07:10:58.873913"
   }
 ]
