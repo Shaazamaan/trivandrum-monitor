@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c3aeb68784af:0",
+    "name": "CR Dental Clinic",
+    "address": "Ground Floor, Vedha Building, 7/76A",
+    "category": "Dental clinic",
+    "phone": "+91 88482 27746",
+    "website": null,
+    "discovered_at": "2026-12-01 04:02:14.317370"
+  },
+  {
     "place_id": "0x3b05bbc35cc89127:0",
     "name": "Mobile Palace",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 03:57:57.369472"
-  },
-  {
-    "place_id": "0x3b05e89be3a4d47f:0",
-    "name": "SELFY Communications And Services",
-    "address": "",
-    "category": "Mobile phone repair shop",
-    "phone": "+91 79941 17889",
-    "website": null,
-    "discovered_at": "2026-11-22 03:57:56.113954"
   }
 ]
