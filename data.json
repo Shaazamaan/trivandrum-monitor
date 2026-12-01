@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05c73ebad29a9d:0",
+    "name": "MANICKAL RESTAURANT",
+    "address": "",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 02:26:01.774964"
+  },
+  {
+    "place_id": "0x3b05ae627bb918ef:0",
+    "name": "CADBIP , Construction And Design Business Industrial Park ( CADB INDUSTRIAL PARK PVT LTD )",
+    "address": "KRISHNAN KOVIL JN",
+    "category": "Construction company",
+    "phone": "+91 94969 99998",
+    "website": null,
+    "discovered_at": "2026-12-01 02:26:00.547100"
+  },
+  {
+    "place_id": "0x3b05bff3b8f1fa27:0",
+    "name": "Shanoor Palms",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 02:25:59.372476"
+  },
+  {
     "place_id": "0x3b05ef0049d0c1cf:0",
     "name": "The Clift - A Boutique Inn",
     "address": "Trivandrum",
@@ -8971,32 +8998,5 @@
     "phone": "+91 95674 21688",
     "website": null,
     "discovered_at": "2026-11-22 03:50:18.898034"
-  },
-  {
-    "place_id": "0x3b05b666e99a216d:0",
-    "name": "Bhavana Mobile Zone",
-    "address": "Closes 9 PM",
-    "category": "Open",
-    "phone": "+91 98461 72628",
-    "website": null,
-    "discovered_at": "2026-11-22 03:50:17.672508"
-  },
-  {
-    "place_id": "0x3b05aeb27fe494f3:0",
-    "name": "Government Animal Hospital Vlathanakara",
-    "address": "936R+G7M",
-    "category": "Animal hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 03:43:04.910640"
-  },
-  {
-    "place_id": "0x3b05ad569587895d:0",
-    "name": "Goverment Veterinary Hospital Vellarada",
-    "address": "C5VQ+75V, 9, Chempoor Rd",
-    "category": "Animal hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 03:43:03.691290"
   }
 ]
