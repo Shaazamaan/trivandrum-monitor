@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05c87196c6921d:0",
+    "name": "Udaya Jewellery",
+    "address": "near Bus stop",
+    "category": "Jewelry store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 15:23:26.558961"
+  },
+  {
+    "place_id": "0x3b05a5ee92decad3:0",
+    "name": "Haifa Gold Covering",
+    "address": "Pachalloor juma masjid",
+    "category": "Jewelry store",
+    "phone": "+91 72933 69629",
+    "website": null,
+    "discovered_at": "2026-12-01 15:23:25.298373"
+  },
+  {
+    "place_id": "0x3b05bd642a7481cf:0",
+    "name": "UK fitness GYM",
+    "address": "91/2517Usha Nivas karikkakom po",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 15:23:23.898085"
+  },
+  {
     "place_id": "0x3b05b99ec0f385cd:0",
     "name": "Muthoot Green Valley Mist",
     "address": "GXV9+JF2",
@@ -8971,32 +8998,5 @@
     "phone": "+91 98952 68956",
     "website": null,
     "discovered_at": "2026-11-22 10:23:53.024048"
-  },
-  {
-    "place_id": "0x3b05a5a0f8f9ea61:0",
-    "name": "Grantcy Ayurvedic Residence",
-    "address": "Hotel Grandsea, Light House Rd",
-    "category": "Ayurvedic clinic",
-    "phone": "+91 75580 16854",
-    "website": null,
-    "discovered_at": "2026-11-22 10:23:51.771309"
-  },
-  {
-    "place_id": "0x3b05afc8a503ffff:0",
-    "name": "BV DENTAL CLINIC. DR. VINU P. DR. BINDU VINU",
-    "address": "C2GW+95H",
-    "category": "Hospital",
-    "phone": "+91 94470 88122",
-    "website": null,
-    "discovered_at": "2026-11-22 10:23:50.541360"
-  },
-  {
-    "place_id": "0x3b05a53d0fe39e27:0",
-    "name": "R.K.Dental clinic",
-    "address": "CXCH+F4F",
-    "category": "Hospital",
-    "phone": "+91 99460 33331",
-    "website": null,
-    "discovered_at": "2026-11-22 10:23:49.294235"
   }
 ]
