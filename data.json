@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbc35cc89127:0",
+    "name": "Mobile Palace",
+    "address": "",
+    "category": "Cell phone store",
+    "phone": "+91 94464 23456",
+    "website": null,
+    "discovered_at": "2026-12-01 03:55:13.215806"
+  },
+  {
     "place_id": "0x3b05c73ebad29a9d:0",
     "name": "MANICKAL RESTAURANT",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": "+91 79941 17889",
     "website": null,
     "discovered_at": "2026-11-22 03:57:56.113954"
-  },
-  {
-    "place_id": "0x3b05c74120bfc379:0",
-    "name": "Kamala Medicals",
-    "address": "JWHP+WM7",
-    "category": "Pharmacy",
-    "phone": "+91 95674 21688",
-    "website": null,
-    "discovered_at": "2026-11-22 03:50:18.898034"
   }
 ]
