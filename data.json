@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bfc738701881:0",
+    "name": "Doctors Laboratory",
+    "address": "HRJX+432, Padinjattumukku - Channankara Rd",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 23:51:53.666687"
+  },
+  {
     "place_id": "0x3b05bb7ba00e15dd:0",
     "name": "MIRAGLOW BEAUTY LOUNGE",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 10:30:57.345752"
-  },
-  {
-    "place_id": "0x3b05a55ac923a77b:0",
-    "name": "PRAPANJ TOTAL STATION LAND SURVEY",
-    "address": "p o, Rajasadanam panangode venganoor",
-    "category": "Land surveyor",
-    "phone": "+91 96055 91409",
-    "website": null,
-    "discovered_at": "2026-11-22 10:23:59.636031"
   }
 ]
