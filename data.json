@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05ab3f654d8353:0",
+    "name": "MFM Juice Palace",
+    "address": "CHENKAVILA",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 09:07:42.082713"
+  },
+  {
+    "place_id": "0x3b05aba6ef51ee01:0",
+    "name": "Vazhachettan's",
+    "address": "near Mahadeva Temple",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 09:07:40.771801"
+  },
+  {
     "place_id": "0x3b05bb6574376101:0",
     "name": "Aryaas Vegetarian Restaurant",
     "address": "Medical College, opposite to police station",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 05:25:56.122306"
-  },
-  {
-    "place_id": "0x3b05b0bdbf9b1c69:0",
-    "name": "Amrutha Medicals",
-    "address": "",
-    "category": "Pharmacy",
-    "phone": "+91 94471 83416",
-    "website": null,
-    "discovered_at": "2026-11-22 05:25:54.861607"
-  },
-  {
-    "place_id": "0x3b05a968a70c133d:0",
-    "name": "RR Supermarket",
-    "address": "83HC 73, RR Poovar Beach Road",
-    "category": "Supermarket",
-    "phone": "+91 96056 45255",
-    "website": null,
-    "discovered_at": "2026-11-22 05:19:07.252843"
   }
 ]
