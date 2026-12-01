@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb6574376101:0",
+    "name": "Aryaas Vegetarian Restaurant",
+    "address": "Medical College, opposite to police station",
+    "category": "Vegetarian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 08:29:04.361061"
+  },
+  {
     "place_id": "0x3b05bfc0b0593e19:0",
     "name": "Seven Star Beauty Center",
     "address": "Karimanal Rd, near NISH Road",
@@ -8989,14 +8998,5 @@
     "phone": "+91 96056 45255",
     "website": null,
     "discovered_at": "2026-11-22 05:19:07.252843"
-  },
-  {
-    "place_id": "0x3b05a5a54c9275fd:0",
-    "name": "Kingfisher Restaurant",
-    "address": "9XPG+QQM, Light House Beach Rd",
-    "category": "Seafood restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 05:11:56.565291"
   }
 ]
