@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bee1df22fa25:0",
+    "name": "Raashee Designer Boutique",
+    "address": "HV8R+GCX",
+    "category": "Boutique",
+    "phone": "+91 98477 15771",
+    "website": null,
+    "discovered_at": "2026-12-01 04:32:41.182731"
+  },
+  {
+    "place_id": "0x3b05b91364cebc4f:0",
+    "name": "Lifeon Travancore LLP",
+    "address": "TC12/278, Appoose Building, SRA-2, Kurisadi Junction",
+    "category": "Pharmaceutical products wholesaler",
+    "phone": "+91 62384 82987",
+    "website": null,
+    "discovered_at": "2026-12-01 04:32:40.001027"
+  },
+  {
     "place_id": "0x3b05c790c5b6dd81:0",
     "name": "Deen Medicals",
     "address": "JWPP+XC4",
@@ -8980,23 +8998,5 @@
     "phone": "+91 89211 60953",
     "website": null,
     "discovered_at": "2026-11-22 04:41:10.043151"
-  },
-  {
-    "place_id": "0x3b05b900410d8d3b:0",
-    "name": "Lens World Optic",
-    "address": "V P Thampi Rd",
-    "category": "Eye care center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 04:41:08.812971"
-  },
-  {
-    "place_id": "0x3b05bb0224685d69:0",
-    "name": "HLL CLINIC - Dental iDentiti Dental Care Services",
-    "address": "Medical College, 3rd floor, Hindlabs Building ,Trida Sopanam Complex, Opp",
-    "category": "Dental clinic",
-    "phone": "+91 70344 46783",
-    "website": null,
-    "discovered_at": "2026-11-22 04:41:07.520099"
   }
 ]
