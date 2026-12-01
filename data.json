@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb53d54a4717:0",
+    "name": "Grace Restaurant Pattom",
+    "address": "",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 10:26:30.673030"
+  },
+  {
     "place_id": "0x3b05c3996c43bfd9:0",
     "name": "Essence beauty salon",
     "address": "Closes 8 PM",
@@ -8989,14 +8998,5 @@
     "phone": "+91 94884 27995",
     "website": null,
     "discovered_at": "2026-11-22 05:25:58.604881"
-  },
-  {
-    "place_id": "0x3b05b3fa96745ce9:0",
-    "name": "Panchami agencies",
-    "address": "G4C7+P5, Thiruvananthapuram - Neyyar Dam Rd, near bethel driving school",
-    "category": "Furniture store",
-    "phone": "+91 95445 34625",
-    "website": null,
-    "discovered_at": "2026-11-22 05:25:57.353923"
   }
 ]
