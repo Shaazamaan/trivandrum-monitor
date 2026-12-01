@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05ef0049d0c1cf:0",
+    "name": "The Clift - A Boutique Inn",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 89212 19443",
+    "website": null,
+    "discovered_at": "2026-12-01 02:10:43.542602"
+  },
+  {
+    "place_id": "0x3b05efb449153b67:0",
+    "name": "Tides & Tales",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 02:10:42.136558"
+  },
+  {
+    "place_id": "0x3b05e9b8a5087247:0",
+    "name": "Veterinary Dispensary Anchuthengu",
+    "address": "MPRR+M2J",
+    "category": "Veterinary pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 02:10:40.880748"
+  },
+  {
+    "place_id": "0x3b05efe58c8d080f:0",
+    "name": "Vayalarikath Ayurveda wellness & Nursing Home, Varkala",
+    "address": "",
+    "category": "Medical clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-01 02:10:39.626061"
+  },
+  {
     "place_id": "0x3b05bfa41a7ac1b9:0",
     "name": "GRIHAM BUILDERS & DEVELOPERS",
     "address": "HW94+CG9",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 03:43:03.691290"
-  },
-  {
-    "place_id": "0x3b05ba803a031f35:0",
-    "name": "Govt. Veterinary Hospital, Vizhavoor",
-    "address": "Vizhavoor Perukavu Road",
-    "category": "Animal hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 03:43:02.471256"
-  },
-  {
-    "place_id": "0x3b05bb042782efd1:0",
-    "name": "Ilaneer Juice and Shakes",
-    "address": "Jn, Salem, Panvel - Kochi - Kanyakumari Hwy",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 03:28:06.493634"
-  },
-  {
-    "place_id": "0x3b05c18490000001:0",
-    "name": "LIFE PHARMA",
-    "address": "p.o, LIFE PHARMA",
-    "category": "Medical supply store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 03:28:05.205762"
-  },
-  {
-    "place_id": "0x3b05eb454f87aeaf:0",
-    "name": "Ashraya community pharmacy",
-    "address": "perunghuzhi junction, near SBI",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 03:28:03.970109"
   }
 ]
