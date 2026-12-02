@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05ad0417a9b1ab:0",
+    "name": "K. T SUPERMARKET",
+    "address": "Aquduct,Thathiyoor",
+    "category": "Supermarket",
+    "phone": "+91 94460 76927",
+    "website": null,
+    "discovered_at": "2026-12-02 03:34:01.993997"
+  },
+  {
+    "place_id": "0x3b05add9617c0a89:0",
+    "name": "Ezhuthachan College of Pharmaceutical Sciences Marayamuttom",
+    "address": "C485+J72 Marayamuttom, Marayamuttom - Manchavilakam Rd",
+    "category": "College",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 03:34:00.763781"
+  },
+  {
+    "place_id": "0x3b05adf91380a193:0",
+    "name": "Ammu Medicals",
+    "address": "C4R6+F2J, Perumkadavila Ottasekharamangalam Rd",
+    "category": "Pharmacy",
+    "phone": "+91 98956 37305",
+    "website": null,
+    "discovered_at": "2026-12-02 03:33:59.450369"
+  },
+  {
     "place_id": "0x3b05bbed7bc1faef:0",
     "name": "TRUE REALTORS & PROPERTY MANAGEMENT",
     "address": "VRA-29, Vettuvila Ln",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 10:59:05.786212"
-  },
-  {
-    "place_id": "0x3b05bb2a3ce0b41b:0",
-    "name": "Neha's",
-    "address": "FWCR+9VM, MLA Rd",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 10:59:04.542661"
-  },
-  {
-    "place_id": "0x3b05bb003528723f:0",
-    "name": "Vasantha's Home",
-    "address": "Kalabhavan, T.C. 71/3228, PO, near Kalyan Hospital",
-    "category": "Housing development",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 10:59:03.297443"
-  },
-  {
-    "place_id": "0x3b05bb0004bbbb05:0",
-    "name": "Sandhya N",
-    "address": "FXC4+M32",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 10:59:02.031917"
   }
 ]
