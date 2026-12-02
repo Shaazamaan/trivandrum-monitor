@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bba8bea31b5d:0",
+    "name": "CLUB 19 FITNESS CENTER",
+    "address": "near, Madan Kovil Lane",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 15:28:00.842136"
+  },
+  {
     "place_id": "0x3b05bf00207a4d43:0",
     "name": "WorkaholiX Co-working Solutions",
     "address": "NH 66, Technopark City Cross",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 14:10:54.480665"
-  },
-  {
-    "place_id": "0x3b05cfd98469d643:0",
-    "name": "Froster travels",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 14:03:17.590809"
   }
 ]
