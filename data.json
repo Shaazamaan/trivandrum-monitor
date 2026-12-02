@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05c100027dd183:0",
+    "name": "Luxe N Glam",
+    "address": "Closes 9 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 09:12:31.650194"
+  },
+  {
+    "place_id": "0x3b05c0a2feac7dff:0",
+    "name": "FLORA Boutique",
+    "address": "JV9X+53M, Kazhakoottam - Thaikod Rd",
+    "category": "Boutique",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 09:12:30.295722"
+  },
+  {
+    "place_id": "0x3b05c196d3d27477:0",
+    "name": "JUOZYBITES",
+    "address": "Mangalapuram, Road, near Vaavarambalam Jn",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 09:12:28.567309"
+  },
+  {
     "place_id": "0x3b05b0f38eef91cb:0",
     "name": "K.R.R. MOTOR DRIVING SCHOOL",
     "address": "F2RP+GVX, Sreekrishnakovil Road, Malayinkeezhu",
@@ -8971,32 +8998,5 @@
     "phone": "+91 89213 51209",
     "website": null,
     "discovered_at": "2026-11-22 13:27:39.085116"
-  },
-  {
-    "place_id": "0x3b05b946f738e6d1:0",
-    "name": "The Home Shop",
-    "address": "MC Road, Jn",
-    "category": "Store",
-    "phone": "+91 62386 83343",
-    "website": null,
-    "discovered_at": "2026-11-22 13:27:37.883551"
-  },
-  {
-    "place_id": "0x3b05b95dbc2dbb07:0",
-    "name": "Agasthya AyurSiddham Wellness Centre",
-    "address": "Agasthya Kuttichalkonam Lane, PO",
-    "category": "Alternative medicine practitioner",
-    "phone": "+91 88910 25969",
-    "website": null,
-    "discovered_at": "2026-11-22 13:20:28.648522"
-  },
-  {
-    "place_id": "0x3b05bd2530fb3a23:0",
-    "name": "Titan Eye+ at Lulu Mall, Trivandrum",
-    "address": "Lulu Mall, 1st floor, Shop no H01, post",
-    "category": "Eye care center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 13:13:13.487167"
   }
 ]
