@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb8fd2798551:0",
+    "name": "Kerala Coffee House",
+    "address": "",
+    "category": "Coffee shop",
+    "phone": "+91 88486 44239",
+    "website": null,
+    "discovered_at": "2026-12-02 12:31:43.345328"
+  },
+  {
     "place_id": "0x3b05e982ca386a2d:0",
     "name": "Pawfection",
     "address": "Closes 6 PM",
@@ -8989,14 +8998,5 @@
     "phone": "+91 75980 81878",
     "website": null,
     "discovered_at": "2026-11-22 13:56:08.236012"
-  },
-  {
-    "place_id": "0x3b05c18556906ca3:0",
-    "name": "Nakshatra Residency",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 13:56:07.009744"
   }
 ]
