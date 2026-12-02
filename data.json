@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9e3955af87b:0",
+    "name": "Zeenath Fried Chicken (ZFC)",
+    "address": "Valicode",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 22:14:10.736507"
+  },
+  {
     "place_id": "0x3b05e865e67af2d1:0",
     "name": "URBAN MOBILES",
     "address": "QQ7R+23H, Varkala Kallambalam Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 16:22:37.812156"
-  },
-  {
-    "place_id": "0x3b05c300664a0f55:0",
-    "name": "Alamcode,kilimanoor road",
-    "address": "kp13/12, Fathima manzil, Kilimanoor - Alamcode Rd",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:36.462624"
   }
 ]
