@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbf003af698f:0",
+    "name": "Grace Cakes",
+    "address": "Tc 39/1483 Koora 210B, Kootamvila Rd Number 1",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 23:03:17.146744"
+  },
+  {
     "place_id": "0x3b05afe62bfdfde9:0",
     "name": "DRD LABORATORY",
     "address": "C2JJ+Q3F, Nemom - Punnamoodu Road",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 16:22:52.550256"
-  },
-  {
-    "place_id": "0x3b05c7001fc2647f:0",
-    "name": "Venjaramoodu ponnambi",
-    "address": "MW99+8GW",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:51.202543"
   }
 ]
