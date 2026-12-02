@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05ef164a4d0821:0",
+    "name": "Barefoot Hostels, Varkala",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 70121 37878",
+    "website": null,
+    "discovered_at": "2026-12-02 16:35:35.890237"
+  },
+  {
+    "place_id": "0x3b05efb2491030db:0",
+    "name": "Kulture KonnectT North cliff",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 70123 17684",
+    "website": null,
+    "discovered_at": "2026-12-02 16:35:34.565085"
+  },
+  {
+    "place_id": "0x3b05ef00179fec33:0",
+    "name": "Franky's Cafe Varkala",
+    "address": "",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 16:35:33.229070"
+  },
+  {
+    "place_id": "0x3b05eed5b43c3e01:0",
+    "name": "Stavyah Lifecare",
+    "address": "",
+    "category": "Hospital",
+    "phone": "+91 85899 06464",
+    "website": null,
+    "discovered_at": "2026-12-02 16:35:31.962561"
+  },
+  {
     "place_id": "0x3b05bba8bea31b5d:0",
     "name": "CLUB 19 FITNESS CENTER",
     "address": "near, Madan Kovil Lane",
@@ -8962,41 +8998,5 @@
     "phone": "+91 89435 99996",
     "website": null,
     "discovered_at": "2026-11-22 15:11:02.144131"
-  },
-  {
-    "place_id": "0x3b05e9b52cfba6a1:0",
-    "name": "Rose Petals Gents Beauty Saloon",
-    "address": "1st Floor, Kalyani Mall, Marakkadamukku",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 15:11:00.877368"
-  },
-  {
-    "place_id": "0x3b05ef4eed1770f7:0",
-    "name": "NR KITCHEN EQUIPMENTS FACTORY OUTLET",
-    "address": "QP6G+MG3",
-    "category": "Kitchen supply store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 15:10:59.665932"
-  },
-  {
-    "place_id": "0x3b05bd5dde1136f7:0",
-    "name": "Dr Santhosh Joseph",
-    "address": "KIMSHEALTH East Vinod Nagar Road",
-    "category": "Doctor",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 14:25:42.747633"
-  },
-  {
-    "place_id": "0x3b05bf02dfb32e7b:0",
-    "name": "DANTARA DENTAL CARE & CLEAR ALIGNER CENTRE",
-    "address": "Near Bypass, Junction, opp. Kulathoor Corporation Office",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 14:10:54.480665"
   }
 ]
