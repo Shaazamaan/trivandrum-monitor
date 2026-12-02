@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05afbde62aafe3:0",
+    "name": "Dhyan Medicals",
+    "address": "Dhyan Medicals",
+    "category": "Pharmacy",
+    "phone": "+91 97463 82289",
+    "website": null,
+    "discovered_at": "2026-12-02 00:57:06.378305"
+  },
+  {
     "place_id": "0x3b05bfc738701881:0",
     "name": "Doctors Laboratory",
     "address": "HRJX+432, Padinjattumukku - Channankara Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 79944 60168",
     "website": null,
     "discovered_at": "2026-11-22 10:30:58.617257"
-  },
-  {
-    "place_id": "0x3b05bb534b946059:0",
-    "name": "SAP Physiotherapy",
-    "address": "G253+F86, Kundamonkadavu Brg",
-    "category": "Physical therapy clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 10:30:57.345752"
   }
 ]
