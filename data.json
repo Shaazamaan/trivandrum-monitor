@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bf00567e7fb7:0",
+    "name": "Cravens bakery and juice bar",
+    "address": "GWM3+3P4, Alathara Rd",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 19:09:56.074645"
+  },
+  {
     "place_id": "0x3b05bb847b068cf7:0",
     "name": "Soch",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 15:46:37.128162"
-  },
-  {
-    "place_id": "0x3b05a5836fff4ff7:0",
-    "name": "Vandana ji store shop in wapas",
-    "address": "Kovalam Beach Rd",
-    "category": "Computer desk store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 15:25:56.708310"
   }
 ]
