@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bb51cfda682d:0",
+    "name": "Aquarius - The Home Boutique",
+    "address": "Opens 10:30 AM",
+    "category": "Closed",
+    "phone": "+91 98461 88882",
+    "website": null,
+    "discovered_at": "2026-12-02 20:46:45.248615"
+  },
+  {
+    "place_id": "0x3b05bb853fadfe8d:0",
+    "name": "designer boutique",
+    "address": "FW8X+R9G",
+    "category": "Boutique",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 20:46:43.905883"
+  },
+  {
+    "place_id": "0x3b05ba6bb9abd693:0",
+    "name": "Pushpa Jewellery",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 98959 52949",
+    "website": null,
+    "discovered_at": "2026-12-02 20:46:42.522305"
+  },
+  {
     "place_id": "0x3b05bda35a8174f1:0",
     "name": "R&B FASHION",
     "address": "1st Flr, Lulu International Shopping Mall, Sn E/8/9/10, Tc 91, 270, near Akkulam Bridge",
@@ -8971,32 +8998,5 @@
     "phone": "+91 94476 96965",
     "website": null,
     "discovered_at": "2026-11-22 16:22:35.102279"
-  },
-  {
-    "place_id": "0x3b05bb09d6e29d4b:0",
-    "name": "S.IBRAHIM & CO",
-    "address": "",
-    "category": "Appliance store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:33.601111"
-  },
-  {
-    "place_id": "0x3b05ba6b85fe5d93:0",
-    "name": "Aswas Community Pharmacy Thirumala",
-    "address": "10 PM",
-    "category": "Closes soon",
-    "phone": "+91 91428 34343",
-    "website": null,
-    "discovered_at": "2026-11-22 16:07:50.396656"
-  },
-  {
-    "place_id": "0x3b05bb002ef7b017:0",
-    "name": "SKYLIGHT Infonet",
-    "address": "FX73+WG4, Kalippankulam Rd",
-    "category": "Cell phone accessory store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:07:49.109522"
   }
 ]
