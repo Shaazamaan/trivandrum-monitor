@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bb85e7fac8a9:0",
+    "name": "The Secret Cheesecake Council",
+    "address": "Harichandanam ARA68D, Aniyan Lane",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 05:15:19.670681"
+  },
+  {
+    "place_id": "0x3b05bb0066b5bc1d:0",
+    "name": "The Muffin House",
+    "address": "",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 05:15:18.442491"
+  },
+  {
+    "place_id": "0x3b05bbd0036a0d57:0",
+    "name": "Vyshak Bakers",
+    "address": "",
+    "category": "Cake shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 05:15:17.268926"
+  },
+  {
     "place_id": "0x3b05b0fbe484fcd9:0",
     "name": "Salu Motor Driving School",
     "address": "F2RX+MWG, Thiruvananthapuram - Neyyar Dam Rd",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 11:12:59.976165"
-  },
-  {
-    "place_id": "0x3b05c71921dabbf5:0",
-    "name": "LIFE CURE Homoeopathy & Physiotherapy Clinic",
-    "address": "opposite Indian postoffice",
-    "category": "Physical therapy clinic",
-    "phone": "+91 97785 77726",
-    "website": null,
-    "discovered_at": "2026-11-22 11:12:58.763698"
-  },
-  {
-    "place_id": "0x3b05bbe3c20a2ad7:0",
-    "name": "Physio Raj",
-    "address": "+91 80754 45660",
-    "category": "Temporarily closed",
-    "phone": "+91 80754 45660",
-    "website": null,
-    "discovered_at": "2026-11-22 11:12:57.495536"
-  },
-  {
-    "place_id": "0x3b05c32f74438567:0",
-    "name": "Shifa Clinic",
-    "address": "QVCJ+P45, SH 1",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 11:12:56.270300"
   }
 ]
