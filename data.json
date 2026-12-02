@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c57453743e45:0",
+    "name": "ROSE DENTAL CLINIC",
+    "address": "Shop No 2, Rose Dental Clinic, Karette - Palode Rd, opposite Bus Stand",
+    "category": "Dental clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 18:08:35.144876"
+  },
+  {
     "place_id": "0x3b05bbe22efa1f05:0",
     "name": "Trivandrum Labs",
     "address": "GWFM+62C, medical College",
@@ -8989,14 +8998,5 @@
     "phone": "+91 98461 08154",
     "website": null,
     "discovered_at": "2026-11-22 15:11:08.172916"
-  },
-  {
-    "place_id": "0x3b05e98b77eae979:0",
-    "name": "Bix-Pro",
-    "address": "bus stop, opposite Kilimanoor - Alamcode Road",
-    "category": "Cell phone store",
-    "phone": "+91 81297 38320",
-    "website": null,
-    "discovered_at": "2026-11-22 15:11:05.725085"
   }
 ]
