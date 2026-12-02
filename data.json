@@ -1,5 +1,77 @@
 [
   {
+    "place_id": "0x3b05b10e3bccc635:0",
+    "name": "Online events and catering servic",
+    "address": "milk product, near Muraliya",
+    "category": "Catering food and drink supplier",
+    "phone": "+91 90482 26690",
+    "website": null,
+    "discovered_at": "2026-12-02 06:24:17.690505"
+  },
+  {
+    "place_id": "0x3b05b10035a3fbf7:0",
+    "name": "Madathil caterers and events",
+    "address": "near Madathil sree bagavathy temple",
+    "category": "Restaurant supply store",
+    "phone": "+91 81296 11540",
+    "website": null,
+    "discovered_at": "2026-12-02 06:24:16.487997"
+  },
+  {
+    "place_id": "0x3b05b15fbdbbacd3:0",
+    "name": "VAIGA WEDDING COMPANY",
+    "address": "Mylottumoozhi, Choondupalaka Kattakada, P. O",
+    "category": "Photography studio",
+    "phone": "+91 97440 87720",
+    "website": null,
+    "discovered_at": "2026-12-02 06:24:15.241104"
+  },
+  {
+    "place_id": "0x3b05b1c6f66d2103:0",
+    "name": "Souhridham Boutique",
+    "address": "Closes 6:30 PM",
+    "category": "Open",
+    "phone": "+91 89217 95972",
+    "website": null,
+    "discovered_at": "2026-12-02 06:24:13.864085"
+  },
+  {
+    "place_id": "0x3b05b100719bff65:0",
+    "name": "Saraswathi Vidyalaya Preschool, Kattakada",
+    "address": "Closes 5 PM",
+    "category": "Open",
+    "phone": "+91 97444 00609",
+    "website": null,
+    "discovered_at": "2026-12-02 06:24:12.627177"
+  },
+  {
+    "place_id": "0x3b05b16ad22830d3:0",
+    "name": "Arun Homeo Clinic",
+    "address": "Main Rd, near Supriya",
+    "category": "Doctor",
+    "phone": "+91 93494 55528",
+    "website": null,
+    "discovered_at": "2026-12-02 06:24:11.411053"
+  },
+  {
+    "place_id": "0x3b05b150c5b3ea17:0",
+    "name": "Crown dental clinic",
+    "address": "Closes 7 PM",
+    "category": "Open",
+    "phone": "+91 70259 05261",
+    "website": null,
+    "discovered_at": "2026-12-02 06:24:10.197394"
+  },
+  {
+    "place_id": "0x3b05b1b96d290c53:0",
+    "name": "Chaitanya Multi-speciality Dental clinic",
+    "address": "opposite to KSEB Office",
+    "category": "Dental clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 06:24:08.829716"
+  },
+  {
     "place_id": "0x3b05becbfb8188cf:0",
     "name": "Cute Beads",
     "address": "Kochillam Tower",
@@ -8926,77 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 12:51:10.036960"
-  },
-  {
-    "place_id": "0x3b05b8043fa0eb2d:0",
-    "name": "KANNAN JEWELLERY",
-    "address": "opposite LPS Palayam",
-    "category": "Jeweler",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 12:51:08.462717"
-  },
-  {
-    "place_id": "0x3b05bb2c4357ade3:0",
-    "name": "Roots dental clinic",
-    "address": "Tc 16, next rangans vegetables, 1551(3, road, opposite Krishna Vihar",
-    "category": "Dental clinic",
-    "phone": "+91 98096 89117",
-    "website": null,
-    "discovered_at": "2026-11-22 12:20:12.718529"
-  },
-  {
-    "place_id": "0x3b05bb512a990d87:0",
-    "name": "ReaL EstatE WorlD",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 12:13:15.238879"
-  },
-  {
-    "place_id": "0x3b05bb9ef303eef5:0",
-    "name": "Ellite Dental Clinic",
-    "address": "Closes 7 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 12:13:13.999227"
-  },
-  {
-    "place_id": "0x3b05bb509f95020d:0",
-    "name": "Dr.Saranya's New Smile Dental Clinic",
-    "address": "PO, opp. SFS Pearl",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 12:13:11.661497"
-  },
-  {
-    "place_id": "0x3b05c3f122f96251:0",
-    "name": "Latha medicals",
-    "address": "MVX9+GP8 poomugham builders",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 11:28:14.870803"
-  },
-  {
-    "place_id": "0x3b05e1e4b5baf86b:0",
-    "name": "Palavilayil Medicals",
-    "address": "MC Rd",
-    "category": "Pharmacy",
-    "phone": "+91 79949 49331",
-    "website": null,
-    "discovered_at": "2026-11-22 11:28:13.639920"
-  },
-  {
-    "place_id": "0x3b05b707cb6e623f:0",
-    "name": "Reliance Smart Point",
-    "address": "MIDHUN PROPERTY OPPOSITE SBI BANK PULIYARAKKONAM VILAPPIL",
-    "category": "Grocery store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 11:28:12.311153"
   }
 ]
