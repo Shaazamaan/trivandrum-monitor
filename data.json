@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05afca9cd4ec47:0",
+    "name": "Popys Restaurant",
+    "address": "",
+    "category": "Eclectic restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 13:50:07.773264"
+  },
+  {
     "place_id": "0x3b05b95e8ba2c17f:0",
     "name": "Apsara Textiles",
     "address": "Kedaram Shopping Complex",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 13:56:11.821389"
-  },
-  {
-    "place_id": "0x3b05c953ed3ff2d1:0",
-    "name": "R S M STORE",
-    "address": "Shop No 1, RSM Store, Thiruvananthapuram - Ponmudi Rd, near Sivankovil Market Junction",
-    "category": "Wholesaler",
-    "phone": "+91 94952 44960",
-    "website": null,
-    "discovered_at": "2026-11-22 13:56:10.638050"
   }
 ]
