@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05becbfb8188cf:0",
+    "name": "Cute Beads",
+    "address": "Kochillam Tower",
+    "category": "Boutique",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 05:43:36.847422"
+  },
+  {
     "place_id": "0x3b05bb85e7fac8a9:0",
     "name": "The Secret Cheesecake Council",
     "address": "Harichandanam ARA68D, Aniyan Lane",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 11:28:12.311153"
-  },
-  {
-    "place_id": "0x3b05c3268f437d1b:0",
-    "name": "Saji Hospital",
-    "address": "",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 11:12:59.976165"
   }
 ]
