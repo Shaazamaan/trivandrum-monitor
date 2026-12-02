@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bf0042d330e3:0",
+    "name": "MAHADEVA RESTAURANT",
+    "address": "MAHADEVA Restaurant, Kazhakuttom",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 02:28:57.360014"
+  },
+  {
     "place_id": "0x3b05bf4514082b4b:0",
     "name": "Malpa Day Spa",
     "address": "near indian overseas bank",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 10:59:00.765581"
-  },
-  {
-    "place_id": "0x3b05bb002b831cdf:0",
-    "name": "Captain Harshan Nagar",
-    "address": "House no: 11, captain harshan nagar, near Sree Nagar Housing Colony",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 10:58:59.432947"
   }
 ]
