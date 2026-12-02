@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b99bd73179ff:0",
+    "name": "Ahlan Designs",
+    "address": "No. 55, Kedaram Ln",
+    "category": "Clothing store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 08:18:20.687989"
+  },
+  {
     "place_id": "0x3b05bbbe8825c505:0",
     "name": "Phoenix Optics",
     "address": "GXFQ+857",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 13:06:01.942297"
-  },
-  {
-    "place_id": "0x3b05ab5ee5775655:0",
-    "name": "Kalai Medicals",
-    "address": "85MC+8V2",
-    "category": "Pharmacy",
-    "phone": "+91 97915 83727",
-    "website": null,
-    "discovered_at": "2026-11-22 13:06:00.493764"
   }
 ]
