@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05a5863e8e815d:0",
+    "name": "Retrofit Ladies Fitness Center",
+    "address": "Second Floor, Retrofit Ladies and Kids Gym, H.S Complex, near Canara Bank ATM",
+    "category": "Fitness center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 23:25:40.526646"
+  },
+  {
     "place_id": "0x3b05bb476a3f8793:0",
     "name": "Aster Labs Thirumala",
     "address": "P.O, TC 48/2676, Annoor Bhagavathy Vilasom NSS Karayogam No: 233 Building, Mangattukadavu Thirumala Rd, near CSI Church Mangad",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 16:22:55.094145"
-  },
-  {
-    "place_id": "0x3b05c70040c61957:0",
-    "name": "Venjaramoodu Kerala",
-    "address": "MWMF+G5",
-    "category": "Farm",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:53.812230"
   }
 ]
