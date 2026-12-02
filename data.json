@@ -1,5 +1,86 @@
 [
   {
+    "place_id": "0x3b05c1bd12c53aeb:0",
+    "name": "Mangalam Natural Food Store",
+    "address": "Opposite Santhigiri Vegetable Stall, Pulanthara",
+    "category": "Dry fruit store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 22:35:31.987623"
+  },
+  {
+    "place_id": "0x3b05b90aa6369331:0",
+    "name": "Vaidyaratnam Ayurveda Medical Shop",
+    "address": "HWQ9+VW8, Puliyancode, Kariyam-Pothencode Rd",
+    "category": "Ayurvedic clinic",
+    "phone": "+91 94475 66097",
+    "website": null,
+    "discovered_at": "2026-12-02 22:35:30.722400"
+  },
+  {
+    "place_id": "0x3b05c1ef7bbde597:0",
+    "name": "Medizone Hospital",
+    "address": "",
+    "category": "Hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 22:35:29.292277"
+  },
+  {
+    "place_id": "0x3b05ab72e7c506e5:0",
+    "name": "Indane - J K Agences",
+    "address": "Plot No 8850, near School",
+    "category": "Gas company",
+    "phone": "+91 70252 15631",
+    "website": null,
+    "discovered_at": "2026-12-02 22:35:28.003898"
+  },
+  {
+    "place_id": "0x3b05bb9933e678fd:0",
+    "name": "Prasad tours and travels",
+    "address": "+91 82817 83357",
+    "category": "Open 24 hours",
+    "phone": "+91 82817 83357",
+    "website": null,
+    "discovered_at": "2026-12-02 22:35:26.746063"
+  },
+  {
+    "place_id": "0x3b05ab9198e3be8f:0",
+    "name": "T Sparsh Nippon Toyota (Parassala)",
+    "address": "opposite Holly Trinity Church",
+    "category": "Toyota dealer",
+    "phone": "+91 95620 86011",
+    "website": null,
+    "discovered_at": "2026-12-02 22:35:25.479024"
+  },
+  {
+    "place_id": "0x3b05ab82bc841477:0",
+    "name": "R.S HOLIDAYS",
+    "address": "942X+73J",
+    "category": "Tour agency",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 22:35:24.242780"
+  },
+  {
+    "place_id": "0x3b05abaa167da087:0",
+    "name": "FASHION POINT",
+    "address": "S 89, FASHION POINT, INCHIVILA, opposite A R BULLET WORKSHOP",
+    "category": "Clothing store",
+    "phone": "+91 98951 44402",
+    "website": null,
+    "discovered_at": "2026-12-02 22:35:22.884632"
+  },
+  {
+    "place_id": "0x3b05ab72495750d3:0",
+    "name": "Goddess Ilangam Fruits",
+    "address": "85V5+622, Parassala Vellarada Rd",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 22:35:21.592175"
+  },
+  {
     "place_id": "0x3b05b9e3955af87b:0",
     "name": "Zeenath Fried Chicken (ZFC)",
     "address": "Valicode",
@@ -8917,86 +8998,5 @@
     "phone": "+91 63818 57880",
     "website": null,
     "discovered_at": "2026-11-22 16:22:49.472911"
-  },
-  {
-    "place_id": "0x3b05b900470a94a5:0",
-    "name": "Nidhi",
-    "address": "HW3V+F49, Kesavadasapuram - Venjaramoodu Rd",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:48.157184"
-  },
-  {
-    "place_id": "0x3b05c169fe4fbbdb:0",
-    "name": "SR Buildings",
-    "address": "MVHW+W22",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:46.917249"
-  },
-  {
-    "place_id": "0x3b05c10066befd23:0",
-    "name": "Sudarshanalayam Near Santhimadom Venjaramoodu PO",
-    "address": "Suhas auditorium, Road",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:45.606954"
-  },
-  {
-    "place_id": "0x3b05c10061fb5579:0",
-    "name": "Thycaud, Venjaramood",
-    "address": "MW85+3XG",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:44.351131"
-  },
-  {
-    "place_id": "0x3b05c71bcf1bf797:0",
-    "name": "VENJARAMOODU kallidukk",
-    "address": "MWP9+HMV",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:43.000907"
-  },
-  {
-    "place_id": "0x3b05c79ce2e0fa67:0",
-    "name": "Sidhus Bakery & powerX swimming equipment",
-    "address": "JWWH+563, Kesavadasapuram - Venjaramoodu Rd",
-    "category": "General store",
-    "phone": "+91 75588 00900",
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:41.683755"
-  },
-  {
-    "place_id": "0x3b05c18c14ad52e3:0",
-    "name": "Kudampuli Restaurant Panavoor - Venjaramood",
-    "address": "MWJ7+JXP",
-    "category": "Indian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:40.309762"
-  },
-  {
-    "place_id": "0x3b05c08d006fa743:0",
-    "name": "A.R Medicals",
-    "address": "Vavara Ambalam junction",
-    "category": "Pharmacy",
-    "phone": "+91 99474 54001",
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:39.029563"
-  },
-  {
-    "place_id": "0x3b05c392576713a5:0",
-    "name": "DDRC Agilus Diagnostics, Karette",
-    "address": "PVHX+F88",
-    "category": "Laboratory",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 16:22:37.812156"
   }
 ]
