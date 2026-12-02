@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b95e8ba2c17f:0",
+    "name": "Apsara Textiles",
+    "address": "Kedaram Shopping Complex",
+    "category": "Clothing store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-02 13:34:24.397449"
+  },
+  {
+    "place_id": "0x3b05b95e51eb1f25:0",
+    "name": "A K M Optical Centre",
+    "address": "National Highway 47",
+    "category": "Optician",
+    "phone": "+91 93492 05086",
+    "website": null,
+    "discovered_at": "2026-12-02 13:34:23.021740"
+  },
+  {
     "place_id": "0x3b05bb8fd2798551:0",
     "name": "Kerala Coffee House",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": "+91 94952 44960",
     "website": null,
     "discovered_at": "2026-11-22 13:56:10.638050"
-  },
-  {
-    "place_id": "0x3b05b9d1a5cc7141:0",
-    "name": "Aswas Diagnostics Vattapara",
-    "address": "1/460(A),Opp Police Station, Vattapara near, opp. Police Station",
-    "category": "Diagnostic center",
-    "phone": "+91 95674 70124",
-    "website": null,
-    "discovered_at": "2026-11-22 13:56:09.411654"
-  },
-  {
-    "place_id": "0x3b05ab64bfcf85c1:0",
-    "name": "Reenu Physiotherapy Clinic",
-    "address": "12/49 Augustine Ilam Thiruthuvapuram Kuzhithurai Post Kk District 629163 Thiruthuvapuram NH 44",
-    "category": "Doctor",
-    "phone": "+91 75980 81878",
-    "website": null,
-    "discovered_at": "2026-11-22 13:56:08.236012"
   }
 ]
