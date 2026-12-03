@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbfe46ee3549:0",
+    "name": "Ambrosia The Classic Bake House",
+    "address": "Closes 9:30 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 09:29:08.253025"
+  },
+  {
+    "place_id": "0x3b05bb13e4343613:0",
+    "name": "Grand Bakers",
+    "address": "",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 09:29:06.917366"
+  },
+  {
     "place_id": "0x3b05bb006bb95843:0",
     "name": "Paradise Holidays",
     "address": "Closes 8 PM",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 23:01:11.989057"
-  },
-  {
-    "place_id": "0x3b05b1e9bac0ea9d:0",
-    "name": "SNSS Thattukada",
-    "address": "SNSS THATTUKADA",
-    "category": "Fast food restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 23:01:10.778419"
-  },
-  {
-    "place_id": "0x3b05ad37ba18ea7f:0",
-    "name": "Muscle Bull fitness Hub",
-    "address": "C4R5+2QW, opp. Indian Overseas Bank",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 22:46:23.395955"
   }
 ]
