@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05e9b62cf94fd3:0",
+    "name": "Zeron travel hub",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 88482 73681",
+    "website": null,
+    "discovered_at": "2026-12-03 04:50:29.801037"
+  },
+  {
+    "place_id": "0x3b05bb0448c177b9:0",
+    "name": "Prince beauty parlour",
+    "address": "94/1930 (1) Soniya, Varambassery Rd",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 04:50:26.260794"
+  },
+  {
     "place_id": "0x3b05c93ae4ccc513:0",
     "name": "Machans fashion",
     "address": "26 Kallar , Vithura via, Thiruvananthapuram - Ponmudi Rd",
@@ -8980,23 +8998,5 @@
     "phone": "+91 94435 85074",
     "website": null,
     "discovered_at": "2026-11-22 20:43:45.970922"
-  },
-  {
-    "place_id": "0x3b05af1b14085b55:0",
-    "name": "DM Mobiles",
-    "address": "92QX+3HR, Balaramapuram - Poovar Rd",
-    "category": "Cell phone store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 20:29:30.615530"
-  },
-  {
-    "place_id": "0x3b05e97426399d8d:0",
-    "name": "Amania Medicals",
-    "address": "Bus Shelter, NH 66, Kaduvapalli-Karavaram Rd",
-    "category": "Pharmacy",
-    "phone": "+91 98460 24224",
-    "website": null,
-    "discovered_at": "2026-11-22 19:09:40.325738"
   }
 ]
