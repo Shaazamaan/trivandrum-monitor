@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c345142b7647:0",
+    "name": "MAGIC MIRROR",
+    "address": "Magic Mirror, Attigal Road, opposite Cashew Factory",
+    "category": "Barber shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 23:25:16.384732"
+  },
+  {
     "place_id": "0x3b05a52986c62a01:0",
     "name": "Lakshmi Ayurveda Retreat",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": "+91 62825 93179",
     "website": null,
     "discovered_at": "2026-11-23 01:34:12.460267"
-  },
-  {
-    "place_id": "0x3b05b73e5910249b:0",
-    "name": "allus.store &Bakeri",
-    "address": "Kattakkada Kottoor Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 01:34:11.193244"
   }
 ]
