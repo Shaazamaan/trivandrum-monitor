@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05b956f97fbfdd:0",
+    "name": "yana LAB",
+    "address": "52, Ulloor - Akkulam Rd",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 02:58:36.888171"
+  },
+  {
+    "place_id": "0x3b05bffb62095c79:0",
+    "name": "Dr Rajesh S",
+    "address": "House, 440",
+    "category": "Dentist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 02:58:35.674331"
+  },
+  {
+    "place_id": "0x3b05bb0a1a14054b:0",
+    "name": "ടി. കെ. എസ്. ജ്വല്ലറി & ജെംസ്",
+    "address": "Closes 9 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 02:58:34.433362"
+  },
+  {
+    "place_id": "0x3b05bb6d67adc435:0",
+    "name": "Chai Chai by Azad",
+    "address": "Chalai Market Road",
+    "category": "Tea store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 02:58:33.170544"
+  },
+  {
     "place_id": "0x3b05bbbec33786f3:0",
     "name": "Hotel Kuttanad",
     "address": "",
@@ -8962,41 +8998,5 @@
     "phone": "+91 97783 56364",
     "website": null,
     "discovered_at": "2026-11-22 18:04:46.171438"
-  },
-  {
-    "place_id": "0x3b05a9f23b9f5ce1:0",
-    "name": "Mirror garments",
-    "address": "Poovar - Vizhinjam Rd",
-    "category": "Women's clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 17:57:54.351075"
-  },
-  {
-    "place_id": "0x3b05ad0444113ad7:0",
-    "name": "Govt Veterinary Hospital Perumkadavila",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 17:57:53.179314"
-  },
-  {
-    "place_id": "0x3b05a570850a37d5:0",
-    "name": "Beauty Gawanyas wellness and motivation centre",
-    "address": "Neelakeshi Road",
-    "category": "Wellness center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 17:57:51.975470"
-  },
-  {
-    "place_id": "0x3b05af60dee45d87:0",
-    "name": "Ajantha Furniture",
-    "address": "C2FV+6Q2, Vizhinjam Rd",
-    "category": "Furniture maker",
-    "phone": "+91 94470 90147",
-    "website": null,
-    "discovered_at": "2026-11-22 17:57:50.785607"
   }
 ]
