@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c7ce684b7359:0",
+    "name": "Orotti Kada",
+    "address": "",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 20:16:03.824691"
+  },
+  {
     "place_id": "0x3b05a90078e6a8f1:0",
     "name": "Ila Designs Uchakkada",
     "address": "838V+8RW, Poovar - Uchakada Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 01:34:09.260400"
-  },
-  {
-    "place_id": "0x3b05b10056a018ad:0",
-    "name": "SJ Bake Kitchen",
-    "address": "F3X9+3J5",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 01:34:08.003719"
   }
 ]
