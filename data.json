@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb006bb95843:0",
+    "name": "Paradise Holidays",
+    "address": "Closes 8 PM",
+    "category": "Open",
+    "phone": "+91 81380 23023",
+    "website": null,
+    "discovered_at": "2026-12-03 09:07:06.713447"
+  },
+  {
+    "place_id": "0x3b05bb3fd7382797:0",
+    "name": "Spadikam Travels",
+    "address": "",
+    "category": "Tour agency",
+    "phone": "+91 90611 19909",
+    "website": null,
+    "discovered_at": "2026-12-03 09:07:04.825379"
+  },
+  {
     "place_id": "0x3b05b9672d966e59:0",
     "name": "Fabzone",
     "address": "Valicod Nedumangad",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 22:46:23.395955"
-  },
-  {
-    "place_id": "0x3b05afbee3b98a4d:0",
-    "name": "Kannan Bakery",
-    "address": "Aralumoodu",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 22:46:22.126684"
-  },
-  {
-    "place_id": "0x3b05b9e207aab3eb:0",
-    "name": "Care 32 Dental Designs",
-    "address": "GWGH+669, Medical College Ulloor Rd",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 22:16:22.213247"
   }
 ]
