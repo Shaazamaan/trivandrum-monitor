@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb8f81616631:0",
+    "name": "WOW Chicken",
+    "address": "Ward No 73, Ground Floor",
+    "category": "Chicken restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 06:46:02.262963"
+  },
+  {
+    "place_id": "0x3b05af11fe54c38d:0",
+    "name": "Familymart Hypermarket Kalliyoor",
+    "address": "Higher Secondary school, Kalliyoor - Punnamoodu Road, Post, near Punnamoodu",
+    "category": "Hypermarket",
+    "phone": "+91 99473 99777",
+    "website": null,
+    "discovered_at": "2026-12-03 06:46:01.011447"
+  },
+  {
     "place_id": "0x3b05b804b132dc5b:0",
     "name": "Smartkidz International School",
     "address": "Koppam Road, opposite OLD MLA House",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 21:12:18.585091"
-  },
-  {
-    "place_id": "0x3b05c10006a9cef9:0",
-    "name": "Shaija's Kitchen",
-    "address": "JR5Q+QH9",
-    "category": "Family restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 21:12:17.268738"
-  },
-  {
-    "place_id": "0x3b05b9318a0bdac7:0",
-    "name": "MR SONS",
-    "address": "MR STORE, Vazhayila - Kallayam Rd",
-    "category": "Grocery store",
-    "phone": "+91 80728 68970",
-    "website": null,
-    "discovered_at": "2026-11-22 20:58:17.285741"
   }
 ]
