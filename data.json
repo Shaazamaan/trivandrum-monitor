@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbc74c7492ef:0",
+    "name": "Nanma Clinical Laboratory",
+    "address": "Maruthoorkadav, PO",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 11:54:53.094018"
+  },
+  {
     "place_id": "0x3b05b1868e4739cb:0",
     "name": "Maimoons family castle",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 01:33:48.685564"
-  },
-  {
-    "place_id": "0x3b05b7e661d19c7f:0",
-    "name": "Brothers Dental Clinic & Orthodontic Centre",
-    "address": "Opens 9:30 AM",
-    "category": "Closed",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 01:33:47.469809"
   }
 ]
