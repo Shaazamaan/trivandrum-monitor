@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b9fb765df94d:0",
+    "name": "A S R STORES",
+    "address": "",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 03:29:26.005774"
+  },
+  {
+    "place_id": "0x3b05bbb3b78fb227:0",
+    "name": "NASA",
+    "address": "GW2Q+867, Ayyankali Rd",
+    "category": "Supermarket",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 03:29:24.726920"
+  },
+  {
     "place_id": "0x3b05ef353f6ad659:0",
     "name": "Thiramala Home Foods",
     "address": "PPP3+MJW",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 18:54:56.336635"
-  },
-  {
-    "place_id": "0x3b05c99798ef29f5:0",
-    "name": "Happy Bakery & Fruits",
-    "address": "M3FQ+HVQ, SH45",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 18:54:55.185459"
-  },
-  {
-    "place_id": "0x3b05b1000b9a1d7f:0",
-    "name": "Muthiyavilva",
-    "address": "G34W+QR7",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 18:04:47.395687"
   }
 ]
