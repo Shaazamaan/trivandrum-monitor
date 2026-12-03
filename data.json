@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbbec33786f3:0",
+    "name": "Hotel Kuttanad",
+    "address": "",
+    "category": "North Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 02:44:05.360866"
+  },
+  {
+    "place_id": "0x3b05bbb69d8ed11f:0",
+    "name": "Eden Beauty Parlour",
+    "address": "SH 2",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 02:44:03.644992"
+  },
+  {
     "place_id": "0x3b05bb002a763ddb:0",
     "name": "TARVOS FITNESS CENTRE",
     "address": "Closes 10 PM",
@@ -8980,23 +8998,5 @@
     "phone": "+91 94470 90147",
     "website": null,
     "discovered_at": "2026-11-22 17:57:50.785607"
-  },
-  {
-    "place_id": "0x3b05afb955555555:0",
-    "name": "Ayurmudra",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 70255 44447",
-    "website": null,
-    "discovered_at": "2026-11-22 17:57:49.611190"
-  },
-  {
-    "place_id": "0x3b05ad00672167a1:0",
-    "name": "CocoCabs",
-    "address": "94Q6+2Q9",
-    "category": "Tour operator",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 17:50:37.435160"
   }
 ]
