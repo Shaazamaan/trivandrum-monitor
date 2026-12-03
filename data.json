@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb002a763ddb:0",
+    "name": "TARVOS FITNESS CENTRE",
+    "address": "Closes 10 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 01:59:52.725835"
+  },
+  {
     "place_id": "0x3b05c32737918069:0",
     "name": "KICHUZ MOBILES",
     "address": "QV8F+6FJ, Kilimanoor Madavoor Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 17:50:37.435160"
-  },
-  {
-    "place_id": "0x3b05bd00227199f1:0",
-    "name": "Ocean palace",
-    "address": "FWG7+FRH, Palayam Airport Rd",
-    "category": "Indian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 17:13:29.651081"
   }
 ]
