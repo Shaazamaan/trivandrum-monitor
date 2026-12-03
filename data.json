@@ -1,5 +1,59 @@
 [
   {
+    "place_id": "0x3b05c3990366bb4d:0",
+    "name": "Swapna Hotel",
+    "address": "PVJX+H88, Trivandrum - Kilimanoor Rd",
+    "category": "Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 12:09:11.779551"
+  },
+  {
+    "place_id": "0x3b05c304a583907f:0",
+    "name": "SANIYA PAZHANKANJIKKADA",
+    "address": "SANIYA PAZHANKANJIKKADA PULIMATHU, KOTTARAKKARA ROAD, near KUMBHAKONAM COFFEE SHOP",
+    "category": "Fast food restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 12:09:10.468199"
+  },
+  {
+    "place_id": "0x3b05c3202db98163:0",
+    "name": "Baap Kaa Chaay The Resto-Cafe",
+    "address": "",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 12:09:09.296937"
+  },
+  {
+    "place_id": "0x3b05c3f53840c64f:0",
+    "name": "Hotel Kanniampuram",
+    "address": "QVCJ+49G",
+    "category": "Kerala restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 12:09:07.921382"
+  },
+  {
+    "place_id": "0x3b05c3003f5169d1:0",
+    "name": "Sri Aiswariya Vegetarian Restaurant",
+    "address": "",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 12:09:06.707445"
+  },
+  {
+    "place_id": "0x3b05c300598fdcd1:0",
+    "name": "Zamzam Restaurant Catering & Evening Management",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 12:09:05.476584"
+  },
+  {
     "place_id": "0x3b05bbc74c7492ef:0",
     "name": "Nanma Clinical Laboratory",
     "address": "Maruthoorkadav, PO",
@@ -8944,59 +8998,5 @@
     "phone": "+91 98957 10614",
     "website": null,
     "discovered_at": "2026-11-23 01:33:56.641475"
-  },
-  {
-    "place_id": "0x3b05b3cc5cf5cc69:0",
-    "name": "Dr Archa's Dental clinic",
-    "address": "Road",
-    "category": "Dental clinic",
-    "phone": "+91 91887 85085",
-    "website": null,
-    "discovered_at": "2026-11-23 01:33:55.324950"
-  },
-  {
-    "place_id": "0x3b05b14139e3c485:0",
-    "name": "N R Dental Care",
-    "address": "N R Dental Care, MP 1/56 B, opposite to boi atm",
-    "category": "Dental clinic",
-    "phone": "+91 80897 09458",
-    "website": null,
-    "discovered_at": "2026-11-23 01:33:53.768321"
-  },
-  {
-    "place_id": "0x3b05b1258d6dfe55:0",
-    "name": "V smile Dental Care",
-    "address": "Thachottukavu Anthiyoorkkonam Rd",
-    "category": "Dental clinic",
-    "phone": "+91 81295 49817",
-    "website": null,
-    "discovered_at": "2026-11-23 01:33:52.541517"
-  },
-  {
-    "place_id": "0x3b05b712469d72c9:0",
-    "name": "Care hospital ( multispeciality dental , medical and clinical laboratory)",
-    "address": "Junction, SH3",
-    "category": "Dental clinic",
-    "phone": "+91 86187 93717",
-    "website": null,
-    "discovered_at": "2026-11-23 01:33:51.321519"
-  },
-  {
-    "place_id": "0x3b05b14dbf056b53:0",
-    "name": "Noel Dental Care",
-    "address": "Opens 9 AM",
-    "category": "Closed",
-    "phone": "+91 95675 77685",
-    "website": null,
-    "discovered_at": "2026-11-23 01:33:49.897530"
-  },
-  {
-    "place_id": "0x3b05b16a8aa36a03:0",
-    "name": "Saroja Homoeo Clinic",
-    "address": "Kanchiyoorkonam Rd",
-    "category": "Homeopath",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 01:33:48.685564"
   }
 ]
