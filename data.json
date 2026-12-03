@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bbc43e22e34b:0",
+    "name": "India Bulls Housing Finance Limited",
+    "address": "Tc 11/36-2, Sai Krishna Building PMG, Junction, Pattom Rd",
+    "category": "Financial institution",
+    "phone": "+91 99996 47514",
+    "website": null,
+    "discovered_at": "2026-12-03 10:20:22.484696"
+  },
+  {
+    "place_id": "0x3b05bb005900ca91:0",
+    "name": "4G Mobile Care",
+    "address": "Plamoodu - Thekkamoodu Rd",
+    "category": "Cell phone store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 10:20:21.180347"
+  },
+  {
+    "place_id": "0x3b05b967c299b147:0",
+    "name": "SKC Total Dental Care.",
+    "address": "",
+    "category": "Dentist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 10:20:19.840464"
+  },
+  {
+    "place_id": "0x3b05bbfb33bcf943:0",
+    "name": "Kids Dent",
+    "address": "",
+    "category": "Dental clinic",
+    "phone": "+91 94963 43206",
+    "website": null,
+    "discovered_at": "2026-12-03 10:20:18.564646"
+  },
+  {
     "place_id": "0x3b05bbfe46ee3549:0",
     "name": "Ambrosia The Classic Bake House",
     "address": "Closes 9:30 PM",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 23:58:17.616397"
-  },
-  {
-    "place_id": "0x3b05bb93c1688c7d:0",
-    "name": "The Painfree Physio",
-    "address": "FWXM+MGM",
-    "category": "Physical therapy clinic",
-    "phone": "+91 94000 12548",
-    "website": null,
-    "discovered_at": "2026-11-22 23:50:57.188047"
-  },
-  {
-    "place_id": "0x3b05b92c0f7f2e19:0",
-    "name": "Rajesh house",
-    "address": "H225+3RQ",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 23:22:38.872535"
-  },
-  {
-    "place_id": "0x3b05bb88408063c5:0",
-    "name": "Chavarcode Ayurvedic research Center",
-    "address": "Bus Station, Sree Ramakrishna Mission Hospital, Sasthmangalam Maruthankuzhi Rd",
-    "category": "Ayurvedic clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 23:15:45.587067"
-  },
-  {
-    "place_id": "0x3b05b13360816f45:0",
-    "name": "Muscat Bakery",
-    "address": "G32C+QF6, Thoongapara, Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 23:01:11.989057"
   }
 ]
