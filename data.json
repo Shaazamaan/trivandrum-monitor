@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bd4f61b323a7:0",
+    "name": "EFFE CAFE",
+    "address": "",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 08:06:53.347011"
+  },
+  {
     "place_id": "0x3b05c1548c1e7e67:0",
     "name": "Sreek Gokulam Medical College Cricket Ground",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-22 22:16:20.993649"
-  },
-  {
-    "place_id": "0x3b05c6b595e8cadd:0",
-    "name": "FAMILY GENERAL STORE & BAKERY",
-    "address": "MWGC+HW2, Pirappancode - Thembamoodu Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-22 21:19:38.089090"
   }
 ]
