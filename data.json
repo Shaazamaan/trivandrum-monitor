@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e77224cfe927:0",
+    "name": "Lifestyle interior design",
+    "address": "Opens 9 AM Fri",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-03 13:40:07.759564"
+  },
+  {
     "place_id": "0x3b05c3990366bb4d:0",
     "name": "Swapna Hotel",
     "address": "PVJX+H88, Trivandrum - Kilimanoor Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 90723 37336",
     "website": null,
     "discovered_at": "2026-11-23 01:33:57.871827"
-  },
-  {
-    "place_id": "0x3b05b0bdf2ea92d9:0",
-    "name": "Nakshathra Dental Clinic",
-    "address": "Nakshathra Arcade, Peyad - Vellanad Rd",
-    "category": "Dental clinic",
-    "phone": "+91 98957 10614",
-    "website": null,
-    "discovered_at": "2026-11-23 01:33:56.641475"
   }
 ]
