@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b994641d31dd:0",
+    "name": "Kailas Nagar",
+    "address": "K64",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 13:58:22.291298"
+  },
+  {
+    "place_id": "0x3b05b1d7b0a75299:0",
+    "name": "DDRC Agilus Diagnostics, Peyad",
+    "address": "near SBI",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 13:58:20.907360"
+  },
+  {
     "place_id": "0x3b05c325780d4bb5:0",
     "name": "Aswathy Silks",
     "address": "QV9J+X8V",
@@ -8980,23 +8998,5 @@
     "phone": "+91 90742 85554",
     "website": null,
     "discovered_at": "2026-11-23 05:49:58.668413"
-  },
-  {
-    "place_id": "0x3b05bef38a58bf57:0",
-    "name": "Ganga Food Court",
-    "address": "1sr, Technopark Phase III Main Rd",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 05:20:18.664856"
-  },
-  {
-    "place_id": "0x3b05b97c99b0d0c9:0",
-    "name": "Spark Gents & kids beauty saloon",
-    "address": "Civil Station Road",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 04:29:28.128216"
   }
 ]
