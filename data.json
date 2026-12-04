@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbfc27045fb5:0",
+    "name": "S R M BAKERY PEROORKADA",
+    "address": "SRM BAKERY",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 12:23:35.815298"
+  },
+  {
     "place_id": "0x3b05bb45deb6b4d7:0",
     "name": "JOHN'S FITNESS",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 04:21:56.097580"
-  },
-  {
-    "place_id": "0x3b05abc5c0377279:0",
-    "name": "Mubarak Hotel",
-    "address": "Trivandrum - Nagercoil Hwy",
-    "category": "Non vegetarian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 04:07:50.137892"
   }
 ]
