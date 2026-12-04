@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b9082afd7161:0",
+    "name": "UG 110F",
+    "address": "GWMJ+JP9, Ulloor Gardens Rd",
+    "category": "Housing society",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 19:06:20.299846"
+  },
+  {
+    "place_id": "0x3b05b950448443e3:0",
+    "name": "Dr Bhatia Medical Coaching Institute,Trivandrum",
+    "address": "",
+    "category": "Coaching center",
+    "phone": "+91 75111 76888",
+    "website": null,
+    "discovered_at": "2026-12-04 19:06:18.966335"
+  },
+  {
     "place_id": "0x3b05bb74bdbe7d31:0",
     "name": "Pathology Lab",
     "address": "Department of Pathology, Unnamed Road",
@@ -8980,23 +8998,5 @@
     "phone": "+91 96333 06223",
     "website": null,
     "discovered_at": "2026-11-23 11:14:55.596057"
-  },
-  {
-    "place_id": "0x3b05bbc1708163c7:0",
-    "name": "Plan A Party - Event Management Service",
-    "address": "GW7Q+CJC, Pottakkuzhy Thekkummoodu Rd",
-    "category": "Event management company",
-    "phone": "+91 96338 34282",
-    "website": null,
-    "discovered_at": "2026-11-23 11:14:54.335201"
-  },
-  {
-    "place_id": "0x3b05ef0064c5fea7:0",
-    "name": "DRAPIQ_CO",
-    "address": "Temple Rd",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 08:40:07.441095"
   }
 ]
