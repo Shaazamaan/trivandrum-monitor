@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bbbbaf4c63db:0",
+    "name": "New Mubarak",
+    "address": "",
+    "category": "Non vegetarian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 00:17:10.771600"
+  },
+  {
+    "place_id": "0x3b05bb26804ebcff:0",
+    "name": "Sindhoor Food Court",
+    "address": "Archana Building, General Hospital Rd",
+    "category": "South Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 00:17:09.547536"
+  },
+  {
+    "place_id": "0x3b05bbaaad22f57f:0",
+    "name": "Kochani tattukada",
+    "address": "FWQ9+GHX, Palayam Airport Rd",
+    "category": "Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 00:17:07.979652"
+  },
+  {
     "place_id": "0x3b05bbb1812dcb47:0",
     "name": "Kowdiar circle (opposite to Park)",
     "address": "Heera Palace",
@@ -8971,32 +8998,5 @@
     "phone": "+91 96772 06535",
     "website": null,
     "discovered_at": "2026-11-23 01:41:15.184340"
-  },
-  {
-    "place_id": "0x3b05b1fe0b4f3173:0",
-    "name": "Royal Group of Consultancy",
-    "address": "F3VG+5FW",
-    "category": "Recruiter",
-    "phone": "+91 87144 71822",
-    "website": null,
-    "discovered_at": "2026-11-23 01:34:18.418015"
-  },
-  {
-    "place_id": "0x3b05b114747b9835:0",
-    "name": "EVM Honda Kattakada",
-    "address": "",
-    "category": "Motorcycle dealer",
-    "phone": "+91 98957 77006",
-    "website": null,
-    "discovered_at": "2026-11-23 01:34:17.114658"
-  },
-  {
-    "place_id": "0x3b05b1ea68b4858d:0",
-    "name": "AGDC Kattakada",
-    "address": "Devi tower, near Devi auditorium",
-    "category": "Dance school",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 01:34:15.253337"
   }
 ]
