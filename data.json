@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bbe2ce14d97d:0",
+    "name": "Nachiyaar Pharma",
+    "address": "T C 2/663 Chalakuzhy Road,Opp New Busstand Medical College Junction Trivandrum Kerala, 663, Chalakuzhy Rd, opp. New Busstand Medical College Junction",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 03:05:32.323448"
+  },
+  {
+    "place_id": "0x3b05bb8992033b7f:0",
+    "name": "Heal and Care Pharma Kumarapuram, Thiruvananthapuram",
+    "address": "JUNCTION MEDICAL, 16/1731, College Rd",
+    "category": "Pharmacy",
+    "phone": "+91 75948 59311",
+    "website": null,
+    "discovered_at": "2026-12-04 03:05:31.094676"
+  },
+  {
+    "place_id": "0x3b05bc0e549fca73:0",
+    "name": "Sunil Medicals",
+    "address": "GW65+7PC",
+    "category": "Pharmacy",
+    "phone": "+91 90480 77602",
+    "website": null,
+    "discovered_at": "2026-12-04 03:05:29.677897"
+  },
+  {
+    "place_id": "0x3b05b15af1b100ed:0",
+    "name": "LIFE CARE HOSPITAL",
+    "address": "",
+    "category": "Hospital",
+    "phone": "+91 94951 02666",
+    "website": null,
+    "discovered_at": "2026-12-04 03:05:28.392972"
+  },
+  {
     "place_id": "0x3b05c14ea2b53f5b:0",
     "name": "A. A. K. Traders",
     "address": "MWJ6+JPQ, Panavoor - Venjaramood Rd",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 02:09:57.562566"
-  },
-  {
-    "place_id": "0x3b05c7d0277e8e91:0",
-    "name": "A-DENT MULTISPECIALITY DENTAL CLINIC",
-    "address": "VP4/44 H, kadayil complex, Junction",
-    "category": "Dental clinic",
-    "phone": "+91 62388 92687",
-    "website": null,
-    "discovered_at": "2026-11-23 02:09:56.322486"
-  },
-  {
-    "place_id": "0x3b05a5474dbd4e93:0",
-    "name": "FITMADE FITNESS CLUB",
-    "address": "near IOC petrol pump",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 02:09:55.087666"
-  },
-  {
-    "place_id": "0x3b05bb2ba9aa0e6d:0",
-    "name": "Apollo Pharmacy Kumari Market Junction",
-    "address": "Ground Floor, No. 67/3032(3&4, Kazhakootam - Karode Byp",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 02:09:53.773912"
-  },
-  {
-    "place_id": "0x3b05b9b8a4c2e6e7:0",
-    "name": "Just Cake The home bakers",
-    "address": "",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 01:48:27.210239"
   }
 ]
