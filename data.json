@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbb1812dcb47:0",
+    "name": "Kowdiar circle (opposite to Park)",
+    "address": "Heera Palace",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 00:09:45.214225"
+  },
+  {
+    "place_id": "0x3b05bbdde2e74f07:0",
+    "name": "QRS Solitaire",
+    "address": "GW9R+WR4, Near Post Office",
+    "category": "Apartment complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 00:09:43.899568"
+  },
+  {
     "place_id": "0x3b05c345142b7647:0",
     "name": "MAGIC MIRROR",
     "address": "Magic Mirror, Attigal Road, opposite Cashew Factory",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 01:34:15.253337"
-  },
-  {
-    "place_id": "0x3b05b168f7e0dcf5:0",
-    "name": "Reliable Institute Of English Kattakada",
-    "address": "G34Q+CHF",
-    "category": "English language school",
-    "phone": "+91 94470 00292",
-    "website": null,
-    "discovered_at": "2026-11-23 01:34:13.741206"
-  },
-  {
-    "place_id": "0x3b05b197f1e22375:0",
-    "name": "IISM - Integrated Institute Of Science and Management",
-    "address": "KSRTC Bus Terminal, Near",
-    "category": "Educational institution",
-    "phone": "+91 62825 93179",
-    "website": null,
-    "discovered_at": "2026-11-23 01:34:12.460267"
   }
 ]
