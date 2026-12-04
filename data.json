@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05ab77d3cb04c7:0",
+    "name": "Hotel Vinayaka",
+    "address": "9537+CJW",
+    "category": "Kerala restaurant",
+    "phone": "+91 95676 37814",
+    "website": null,
+    "discovered_at": "2026-12-04 22:21:55.502948"
+  },
+  {
+    "place_id": "0x3b05ab987fd9a03d:0",
+    "name": "Nanda Food Service Mundaplavila",
+    "address": "85Q3+86X, Parassala - Kollemcode - Poovar - Kovalam Rd",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 22:21:54.182843"
+  },
+  {
     "place_id": "0x3b05c0337136834f:0",
     "name": "THE PHONE STORE",
     "address": "JRXR+CWM, Thonnakkal Vengode Malamukal Chempoor Rd",
@@ -8980,23 +8998,5 @@
     "phone": "+91 85476 09000",
     "website": null,
     "discovered_at": "2026-11-23 14:35:23.850770"
-  },
-  {
-    "place_id": "0x3b05ab816bc09a05:0",
-    "name": "Notre Dame School",
-    "address": "",
-    "category": "General education school",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 14:35:22.632841"
-  },
-  {
-    "place_id": "0x3b05bbb313402907:0",
-    "name": "ASPIRE TUITION ACADEMY &SMA ABACUS",
-    "address": "9 PM",
-    "category": "Closes soon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 14:35:21.329072"
   }
 ]
