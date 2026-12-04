@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb74bdbe7d31:0",
+    "name": "Pathology Lab",
+    "address": "Department of Pathology, Unnamed Road",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 17:38:03.505668"
+  },
+  {
+    "place_id": "0x3b05bbc4a865998f:0",
+    "name": "ALIF GOLD COVERING & SILVER",
+    "address": "Masjid Rd",
+    "category": "Jeweler",
+    "phone": "+91 89211 12858",
+    "website": null,
+    "discovered_at": "2026-12-04 17:38:02.099958"
+  },
+  {
     "place_id": "0x3b05e923f44850cf:0",
     "name": "ARUN FURNITURE",
     "address": "PQG2+VFV, Varkala Cherunniyoor Mananakku Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 08:40:07.441095"
-  },
-  {
-    "place_id": "0x3b05ef3acdaf79a1:0",
-    "name": "NEW MANGALA MEDICAL CENTRE (NMMC)",
-    "address": "",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 08:40:06.272801"
-  },
-  {
-    "place_id": "0x3b05ef0066b978db:0",
-    "name": "Dr. Neelu Samudra Ayurvedic Clinic",
-    "address": "PPJM+869, Varkala Kallambalam Rd",
-    "category": "Ayurvedic clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 08:40:04.962159"
   }
 ]
