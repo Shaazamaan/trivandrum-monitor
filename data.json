@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbbaa1573e35:0",
+    "name": "Bluemoon cafe",
+    "address": "near muthoot finance",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 01:14:13.053041"
+  },
+  {
     "place_id": "0x3b05bbbbaf4c63db:0",
     "name": "New Mubarak",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 01:41:16.506108"
-  },
-  {
-    "place_id": "0x3b04559137ddaab5:0",
-    "name": "GDS Physiotherapy clinic",
-    "address": "",
-    "category": "Hospital",
-    "phone": "+91 96772 06535",
-    "website": null,
-    "discovered_at": "2026-11-23 01:41:15.184340"
   }
 ]
