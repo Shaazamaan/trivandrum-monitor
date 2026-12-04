@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bf0059683a6f:0",
+    "name": "Raz Milano Juice Hub",
+    "address": "HVVM+2W4",
+    "category": "Coffee shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 04:44:03.843712"
+  },
+  {
     "place_id": "0x3b05bbcbe7ab1ca1:0",
     "name": "WeArch Developers Trivandrum",
     "address": "Udayagiri Building, Museum - Nanthencode Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 03:00:09.890506"
-  },
-  {
-    "place_id": "0x3b05bb002f27655f:0",
-    "name": "Trivandrumcabs Tours & travels",
-    "address": "3496",
-    "category": "Taxi service",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 03:00:08.373507"
   }
 ]
