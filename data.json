@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05a566c7531b67:0",
+    "name": "RR TRADING Co.",
+    "address": "K S ROAD, KOVALAM, Jn",
+    "category": "FMCG goods wholesaler",
+    "phone": "+91 97462 89120",
+    "website": null,
+    "discovered_at": "2026-12-04 19:35:39.697116"
+  },
+  {
+    "place_id": "0x3b05af2b7add259f:0",
+    "name": "ANUPAMA HOSPITAL - Best Hospital in Trivandrum",
+    "address": "",
+    "category": "Hospital",
+    "phone": "+91 75920 05513",
+    "website": null,
+    "discovered_at": "2026-12-04 19:35:38.414715"
+  },
+  {
     "place_id": "0x3b05b9562d2cc675:0",
     "name": "JS Cool Bar.",
     "address": "TC-15/154-3 Puthanambalathu. Opposit MG College Gate, SH 1",
@@ -8980,23 +8998,5 @@
     "phone": "+91 93883 82888",
     "website": null,
     "discovered_at": "2026-11-23 11:14:59.266165"
-  },
-  {
-    "place_id": "0x3b05b932b6f6b07b:0",
-    "name": "Ampanat Aquarium",
-    "address": "CKRA - 225 Chekkalamukku, Road, near soorya stores",
-    "category": "Aquarium shop",
-    "phone": "+91 90371 15853",
-    "website": null,
-    "discovered_at": "2026-11-23 11:14:58.005313"
-  },
-  {
-    "place_id": "0x3b05bf38b0ee05fb:0",
-    "name": "BB Aquarium",
-    "address": "",
-    "category": "Pet store",
-    "phone": "+91 93877 71731",
-    "website": null,
-    "discovered_at": "2026-11-23 11:14:56.848549"
   }
 ]
