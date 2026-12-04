@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbcbe7ab1ca1:0",
+    "name": "WeArch Developers Trivandrum",
+    "address": "Udayagiri Building, Museum - Nanthencode Rd",
+    "category": "Architect",
+    "phone": "+91 63574 44111",
+    "website": null,
+    "discovered_at": "2026-12-04 04:14:58.241648"
+  },
+  {
+    "place_id": "0x3b05afd141713487:0",
+    "name": "Golden Aquarium and Pet Centre",
+    "address": "C36C+474, Pathamkallu, near Rollands Hospital",
+    "category": "Pet store",
+    "phone": "+91 95444 84468",
+    "website": null,
+    "discovered_at": "2026-12-04 04:14:56.840326"
+  },
+  {
     "place_id": "0x3b05bbec47fe50c5:0",
     "name": "P R EXPORT",
     "address": "opposite SP fort hospital",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 03:00:08.373507"
-  },
-  {
-    "place_id": "0x3b05bb1f066c1207:0",
-    "name": "Katta's Hair Salon",
-    "address": "",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 02:53:18.202518"
-  },
-  {
-    "place_id": "0x3b05bb00295e70ef:0",
-    "name": "Kritz Cafe",
-    "address": "SS Kovil Rd",
-    "category": "Coffee shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 02:53:16.898969"
   }
 ]
