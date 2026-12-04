@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bf3783480e07:0",
+    "name": "Z-MEE",
+    "address": "NRI 119B, James Street",
+    "category": "Clothing store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 15:44:19.460300"
+  },
+  {
+    "place_id": "0x3b05e93bfe8f038b:0",
+    "name": "TRAVELIZO",
+    "address": "Travelizo travels, near SB LAND",
+    "category": "Travel agency",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 15:44:18.005633"
+  },
+  {
+    "place_id": "0x3b05b9018c78d6c1:0",
+    "name": "FITNESS FORMULA GYM",
+    "address": "Pallimukku, Vazhayila - Kallayam Rd, near Nirmalyam auditorium",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 15:44:16.759970"
+  },
+  {
+    "place_id": "0x3b05e9f0a2a13c39:0",
+    "name": "Community Pharmacy",
+    "address": "Closes 11:30 PM",
+    "category": "Open",
+    "phone": "+91 90488 48897",
+    "website": null,
+    "discovered_at": "2026-12-04 15:44:15.565299"
+  },
+  {
     "place_id": "0x3b05b1fd02e88441:0",
     "name": "Petz and Potz",
     "address": "victory boys school, Bus Stop, near Nemom",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 08:40:00.481431"
-  },
-  {
-    "place_id": "0x3b05bb4b20b024df:0",
-    "name": "ZENITH ACADEMY PATTOM",
-    "address": "PLRA-184, Panachamoodu Ln",
-    "category": "Education center",
-    "phone": "+91 94466 63180",
-    "website": null,
-    "discovered_at": "2026-11-23 08:04:01.331636"
-  },
-  {
-    "place_id": "0x3b05bb073e305b89:0",
-    "name": "PM JEWELLERY SILVER",
-    "address": "Closes 8:30 PM",
-    "category": "Open",
-    "phone": "+91 70122 55184",
-    "website": null,
-    "discovered_at": "2026-11-23 07:56:02.130277"
-  },
-  {
-    "place_id": "0x3b05bba5cba5542d:0",
-    "name": "Mobile Care",
-    "address": "SS Kovil Rd",
-    "category": "Cell phone store",
-    "phone": "+91 97452 71481",
-    "website": null,
-    "discovered_at": "2026-11-23 07:56:00.838643"
-  },
-  {
-    "place_id": "0x3b05eb2c15f224a5:0",
-    "name": "Peak Fly Solutions",
-    "address": "Harisri building, Chirayinkeezhu Rd, near ghss",
-    "category": "Advertising agency",
-    "phone": "+91 81370 67709",
-    "website": null,
-    "discovered_at": "2026-11-23 06:16:29.883358"
   }
 ]
