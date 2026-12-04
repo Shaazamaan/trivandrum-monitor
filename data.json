@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb45deb6b4d7:0",
+    "name": "JOHN'S FITNESS",
+    "address": "",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 08:02:12.045719"
+  },
+  {
     "place_id": "0x3b05af13f714317d:0",
     "name": "Aralumoodu",
     "address": "C394+5VH",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 04:07:50.137892"
-  },
-  {
-    "place_id": "0x3b05a5963c606311:0",
-    "name": "India Tours and Travels Kovalam",
-    "address": "Sea Rock Rd",
-    "category": "Travel agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 04:01:03.640666"
   }
 ]
