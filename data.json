@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c1006015b1cd:0",
+    "name": "HAP Daily Arun Ice Cream",
+    "address": "MWQ4+G99",
+    "category": "Ice cream shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-04 05:20:15.865266"
+  },
+  {
     "place_id": "0x3b05bf0059683a6f:0",
     "name": "Raz Milano Juice Hub",
     "address": "HVVM+2W4",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 03:15:25.684858"
-  },
-  {
-    "place_id": "0x3b05bbfcd4d5840d:0",
-    "name": "Saroja Medicals",
-    "address": "GWCH+RV2, Pazhaya Road, Pottakuzhy Rd",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 03:00:09.890506"
   }
 ]
