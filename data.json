@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbfa84797849:0",
+    "name": "Arjun Medicals",
+    "address": "",
+    "category": "Pharmacy",
+    "phone": "+91 94977 66168",
+    "website": null,
+    "discovered_at": "2026-12-04 15:51:27.215285"
+  },
+  {
     "place_id": "0x3b05bf3783480e07:0",
     "name": "Z-MEE",
     "address": "NRI 119B, James Street",
@@ -8989,14 +8998,5 @@
     "phone": "+91 98464 45000",
     "website": null,
     "discovered_at": "2026-11-23 08:40:02.587183"
-  },
-  {
-    "place_id": "0x3b05bf225b9f3175:0",
-    "name": "My Tutor",
-    "address": "Tc 101, Mytutor lane",
-    "category": "Educational consultant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 08:40:00.481431"
   }
 ]
