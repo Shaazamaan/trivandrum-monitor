@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b93e978ed9a3:0",
+    "name": "The Soul Kitchen Trivandrum",
+    "address": "Krishna Nagar Rd",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 11:01:04.012979"
+  },
+  {
     "place_id": "0x3b05a58a59e6c745:0",
     "name": "Geethanjali Hospital",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": "+91 99610 38029",
     "website": null,
     "discovered_at": "2026-11-23 20:39:19.412722"
-  },
-  {
-    "place_id": "0x3b05a56d023f325d:0",
-    "name": "Government Ayurveda Hospital,Venganoor",
-    "address": "",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 19:45:26.532462"
   }
 ]
