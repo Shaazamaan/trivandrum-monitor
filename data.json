@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b0454bffe96906b:0",
+    "name": "STAR SUPERMARKET",
+    "address": "86R8+JW2, North St",
+    "category": "Grocery store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 23:18:36.910987"
+  },
+  {
     "place_id": "0x3b05bf14371f1b65:0",
     "name": "Archrose Villa",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-24 10:19:17.538645"
-  },
-  {
-    "place_id": "0x3b05b9d484cd2b15:0",
-    "name": "DentCare Trivandrum",
-    "address": "Civil Station Road, above canara bank",
-    "category": "Dental laboratory",
-    "phone": "+91 95444 79494",
-    "website": null,
-    "discovered_at": "2026-11-24 10:19:16.301925"
   }
 ]
