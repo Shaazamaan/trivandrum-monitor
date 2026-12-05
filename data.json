@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05af00062c4d65:0",
+    "name": "Karunya Homoeopathy Clinic",
+    "address": "Poovar Rd",
+    "category": "Skin care clinic",
+    "phone": "+91 75984 70878",
+    "website": null,
+    "discovered_at": "2026-12-05 12:53:41.694071"
+  },
+  {
     "place_id": "0x3b05ef000e6377cb:0",
     "name": "Vinesh Jewellery",
     "address": "PPMG+G2X, Temple Rd, near Chineese Bazar",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 23:38:17.956985"
-  },
-  {
-    "place_id": "0x3b05c9643356548d:0",
-    "name": "SARASWATHY TRADERS",
-    "address": "No.547, Saraswathy Traders, KPSM Junction, Thiruvananthapuram - Ponmudi Rd",
-    "category": "Spice store",
-    "phone": "+91 82488 03616",
-    "website": null,
-    "discovered_at": "2026-11-23 23:38:16.747612"
   }
 ]
