@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05be8b88e3e197:0",
+    "name": "Century Sports Technovalley",
+    "address": "NH 47 Bypass, PO, near Techno Park",
+    "category": "Sporting goods store",
+    "phone": "+91 62820 55530",
+    "website": null,
+    "discovered_at": "2026-12-05 01:58:50.021057"
+  },
+  {
+    "place_id": "0x3b05bbf1ffaee7a7:0",
+    "name": "Dr. Devin Prabhakar FRCS",
+    "address": "",
+    "category": "Ophthalmologist",
+    "phone": "+91 93883 42050",
+    "website": null,
+    "discovered_at": "2026-12-05 01:58:48.538347"
+  },
+  {
     "place_id": "0x3b05ab77d3cb04c7:0",
     "name": "Hotel Vinayaka",
     "address": "9537+CJW",
@@ -8980,23 +8998,5 @@
     "phone": "+91 70126 14942",
     "website": null,
     "discovered_at": "2026-11-23 14:42:30.572828"
-  },
-  {
-    "place_id": "0x3b05bbc2b7326141:0",
-    "name": "Dr Rahul Physiotherapy Clinic and Consultation",
-    "address": "Sankaran Nair Road",
-    "category": "Physical therapy clinic",
-    "phone": "+91 62824 16878",
-    "website": null,
-    "discovered_at": "2026-11-23 14:42:28.856271"
-  },
-  {
-    "place_id": "0x3b05abf9eaf170e3:0",
-    "name": "DiYES International School",
-    "address": "",
-    "category": "General education school",
-    "phone": "+91 85476 09000",
-    "website": null,
-    "discovered_at": "2026-11-23 14:35:23.850770"
   }
 ]
