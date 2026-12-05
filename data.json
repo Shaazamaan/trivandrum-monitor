@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ad6cf23af76f:0",
+    "name": "Hoham Restaurant",
+    "address": "95RF+8XW, Parassala Vellarada Rd",
+    "category": "Restaurant",
+    "phone": "+91 92072 18022",
+    "website": null,
+    "discovered_at": "2026-12-05 05:49:04.903388"
+  },
+  {
     "place_id": "0x3b05bb66656037bb:0",
     "name": "Maple Creek Infra Spaces – Trivandrum",
     "address": "TC 25, Kurunganoor Jn, Suffis Arcade, 704 (1",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 17:01:32.167811"
-  },
-  {
-    "place_id": "0x3b05b7bbed3e6bc5:0",
-    "name": "Disha Events",
-    "address": "Opens 9 AM Tue",
-    "category": "Closed",
-    "phone": "+91 99616 10303",
-    "website": null,
-    "discovered_at": "2026-11-23 17:01:29.802845"
   }
 ]
