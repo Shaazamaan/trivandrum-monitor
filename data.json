@@ -1,5 +1,77 @@
 [
   {
+    "place_id": "0x3b05ef000e6377cb:0",
+    "name": "Vinesh Jewellery",
+    "address": "PPMG+G2X, Temple Rd, near Chineese Bazar",
+    "category": "Jewelry store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 12:44:21.584571"
+  },
+  {
+    "place_id": "0x3b05ef3c0ecd6b9b:0",
+    "name": "Pavithra Jewellery",
+    "address": "Varkala Railway Station Rd",
+    "category": "Jewelry store",
+    "phone": "+91 98460 21440",
+    "website": null,
+    "discovered_at": "2026-12-05 12:44:20.201544"
+  },
+  {
+    "place_id": "0x3b05ef6c6947da75:0",
+    "name": "Moon stone arts",
+    "address": "N Cliff Rd, near aum cafe",
+    "category": "Handicraft",
+    "phone": "+91 70060 34808",
+    "website": null,
+    "discovered_at": "2026-12-05 12:44:18.947923"
+  },
+  {
+    "place_id": "0x3b05ef291efb1eb7:0",
+    "name": "Lakshmi Fashion Jewellery",
+    "address": "PPPG+M42, Station Road",
+    "category": "Fashion accessories store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 12:44:17.648229"
+  },
+  {
+    "place_id": "0x3b05efa9cab049d7:0",
+    "name": "Passion Art Gallery",
+    "address": "Papanasam Beach Road",
+    "category": "Gift shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 12:44:16.446350"
+  },
+  {
+    "place_id": "0x3b05ef2830b3032f:0",
+    "name": "Aysha Jewellery",
+    "address": "Temple Rd",
+    "category": "Jeweler",
+    "phone": "+91 99953 83963",
+    "website": null,
+    "discovered_at": "2026-12-05 12:44:15.199684"
+  },
+  {
+    "place_id": "0x3b05ef0b92825ad1:0",
+    "name": "Aa ka ma",
+    "address": "PPP3+Q58, N Cliff Rd",
+    "category": "Jewelry buyer",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 12:44:13.974616"
+  },
+  {
+    "place_id": "0x3b05e92b6d9557ed:0",
+    "name": "KASHI Communications",
+    "address": "Varkala-Kadakkavoor Road",
+    "category": "Book store",
+    "phone": "+91 98956 75324",
+    "website": null,
+    "discovered_at": "2026-12-05 12:44:12.740618"
+  },
+  {
     "place_id": "0x3b05b93e978ed9a3:0",
     "name": "The Soul Kitchen Trivandrum",
     "address": "Krishna Nagar Rd",
@@ -8926,77 +8998,5 @@
     "phone": "+91 82488 03616",
     "website": null,
     "discovered_at": "2026-11-23 23:38:16.747612"
-  },
-  {
-    "place_id": "0x3b05c8b5fa90fc01:0",
-    "name": "SASTHA SUPER MARKET",
-    "address": "M2WM+74M, Vithura - Palode Rd",
-    "category": "Grocery store",
-    "phone": "+91 94461 72036",
-    "website": null,
-    "discovered_at": "2026-11-23 23:38:15.472043"
-  },
-  {
-    "place_id": "0x3b05cd6bc048d55b:0",
-    "name": "S M K GINGER HOTEL",
-    "address": "Vithura",
-    "category": "Restaurant",
-    "phone": "+91 85476 78927",
-    "website": null,
-    "discovered_at": "2026-11-23 23:38:14.178536"
-  },
-  {
-    "place_id": "0x3b05cb144b87553b:0",
-    "name": "Bonacaud, Vithura",
-    "address": "",
-    "category": "Tourist attraction",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 23:38:12.942795"
-  },
-  {
-    "place_id": "0x3b05c953c7bd3325:0",
-    "name": "A2Z Sky Garden",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 94466 95577",
-    "website": null,
-    "discovered_at": "2026-11-23 23:38:11.663997"
-  },
-  {
-    "place_id": "0x3b05cb007947accb:0",
-    "name": "Hotel pothykai",
-    "address": "M5J9+3MP, Vithura - Bonacaud Rd",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 23:38:10.413520"
-  },
-  {
-    "place_id": "0x3b05c9f005dbda6d:0",
-    "name": "JASMIN S",
-    "address": "MALABAR HOTEL, Thiruvananthapuram - Ponmudi Rd",
-    "category": "Fast food restaurant",
-    "phone": "+91 97448 48169",
-    "website": null,
-    "discovered_at": "2026-11-23 23:38:09.108332"
-  },
-  {
-    "place_id": "0x3b05ef190019cda1:0",
-    "name": "Namaste Varkala Tours & Travels",
-    "address": "Paravur - Varkala Rd",
-    "category": "Travel agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 22:11:25.453805"
-  },
-  {
-    "place_id": "0x3b05bf966f5dd6a9:0",
-    "name": "Homeo Medicals",
-    "address": "HVQ4+98G, Chirayinkeezhu Kaniyapuram Rd",
-    "category": "Pharmacy",
-    "phone": "+91 99610 38029",
-    "website": null,
-    "discovered_at": "2026-11-23 20:39:19.412722"
   }
 ]
