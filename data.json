@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bf14371f1b65:0",
+    "name": "Archrose Villa",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 90084 74771",
+    "website": null,
+    "discovered_at": "2026-12-05 21:52:26.776585"
+  },
+  {
+    "place_id": "0x3b05bfe410e9ba3d:0",
+    "name": "Embassy Taurus Techzone, Niagara",
+    "address": "",
+    "category": "Technology park",
+    "phone": "+91 79944 48060",
+    "website": null,
+    "discovered_at": "2026-12-05 21:52:25.530032"
+  },
+  {
     "place_id": "0x3b05bb00156e3863:0",
     "name": "DAKSHINA, VNRA-A3",
     "address": "Trivandrum",
@@ -8980,23 +8998,5 @@
     "phone": "+91 95444 79494",
     "website": null,
     "discovered_at": "2026-11-24 10:19:16.301925"
-  },
-  {
-    "place_id": "0x3b05ad590562ba21:0",
-    "name": "GURUKULAM SPECIAL TUITIONS",
-    "address": "Nediyamcode, Amaravila-Karakonam Rd",
-    "category": "Education center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 10:04:51.300393"
-  },
-  {
-    "place_id": "0x3b05af003c5a4483:0",
-    "name": "CRF Gym",
-    "address": "C289+7MV, Pallichal - Vizhinjam Rd",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 09:50:36.529405"
   }
 ]
