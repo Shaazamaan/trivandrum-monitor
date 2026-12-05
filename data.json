@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b9fb155bacef:0",
+    "name": "Sahasra Boutique",
+    "address": "near Bus Stop",
+    "category": "Boutique",
+    "phone": "+91 89219 57020",
+    "website": null,
+    "discovered_at": "2026-12-05 03:52:57.056008"
+  },
+  {
+    "place_id": "0x3b05ea511f0be0cf:0",
+    "name": "Reiki Healing",
+    "address": "MQ4Q+882",
+    "category": "Physical therapist",
+    "phone": "+91 92493 48830",
+    "website": null,
+    "discovered_at": "2026-12-05 03:52:55.737533"
+  },
+  {
     "place_id": "0x3b05b11569722bdb:0",
     "name": "V- MASS",
     "address": "Closes 10:30 PM",
@@ -8980,23 +8998,5 @@
     "phone": "+91 96055 56123",
     "website": null,
     "discovered_at": "2026-11-23 15:11:42.408813"
-  },
-  {
-    "place_id": "0x3b05eb3774962c67:0",
-    "name": "BIZAZZI ROLLS AND GRILLS",
-    "address": "CP4124 EENCHAKKAL, Valiyakada Rd",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 15:11:41.211730"
-  },
-  {
-    "place_id": "0x3b05ea4deee56a25:0",
-    "name": "Champion Medicals",
-    "address": "",
-    "category": "Medical supply store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 15:11:40.009367"
   }
 ]
