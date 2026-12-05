@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bbd3e075f1ef:0",
+    "name": "AndThen Travels",
+    "address": "Aspinwall House, Pattom - Kowdiar Rd",
+    "category": "Travel agency",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 09:40:42.783110"
+  },
+  {
+    "place_id": "0x3b05bbbb486133ad:0",
+    "name": "Careerline Travel Consultant",
+    "address": "Mullasseri Tower, Gandhari Amman Kovil Rd",
+    "category": "Travel agency",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 09:40:41.393229"
+  },
+  {
+    "place_id": "0x3b05b975e62b1fa9:0",
+    "name": "Vi - Vodafone Idea mini Store",
+    "address": "No TC24/171, Gr Floor, Jasmine Building Kowdiar",
+    "category": "Telecommunications service provider",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 09:40:40.161021"
+  },
+  {
     "place_id": "0x3b05bbe55f0efeeb:0",
     "name": "South End Trade Links",
     "address": "P.O, 1st Floor,Opp G.G Hospital, V-Stab Apartment,Murinjapalam, Medical College",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 18:43:46.722503"
-  },
-  {
-    "place_id": "0x3b05bba476433e57:0",
-    "name": "Fonez",
-    "address": "FWQW+VR9",
-    "category": "Cell phone store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 18:43:45.185852"
-  },
-  {
-    "place_id": "0x3b05bfb5b339b929:0",
-    "name": "Confident Althena",
-    "address": "",
-    "category": "Apartment complex",
-    "phone": "+91 98955 23333",
-    "website": null,
-    "discovered_at": "2026-11-23 18:35:41.076147"
-  },
-  {
-    "place_id": "0x3b05c149aa5289a1:0",
-    "name": "Murali Textiles",
-    "address": "MWG5+WWM, opp. KSRTC Bus Stand",
-    "category": "Clothing store",
-    "phone": "+91 94476 55936",
-    "website": null,
-    "discovered_at": "2026-11-23 18:12:55.045386"
   }
 ]
