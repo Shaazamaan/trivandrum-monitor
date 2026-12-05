@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bf2e9e6ca095:0",
+    "name": "Alif Mandi House",
+    "address": "",
+    "category": "Arab restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 06:48:13.072352"
+  },
+  {
+    "place_id": "0x3b05bf9794d92d7f:0",
+    "name": "BILLY G.O.A.T",
+    "address": "",
+    "category": "Biryani restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 06:48:11.858884"
+  },
+  {
+    "place_id": "0x3b05bf6caa36abd5:0",
+    "name": "Al Saj Hotels",
+    "address": "",
+    "category": "South Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 06:48:10.536485"
+  },
+  {
+    "place_id": "0x3b05bf6da4897001:0",
+    "name": "Ucha Oonu",
+    "address": "HVC9+2C3, Parakariyil Rd",
+    "category": "Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 06:48:09.179920"
+  },
+  {
     "place_id": "0x290c39e5aa494243:0",
     "name": "Realme Exclusive Service Center Thiruvananthapuram",
     "address": "",
@@ -8962,41 +8998,5 @@
     "phone": "+91 88484 80887",
     "website": null,
     "discovered_at": "2026-11-23 17:34:54.069727"
-  },
-  {
-    "place_id": "0x3b05bb5a452bbaa9:0",
-    "name": "Aarjav Residecy",
-    "address": "Aarjav Residency, Nirmathi Lane, near Central Poly Technic",
-    "category": "Apartment building",
-    "phone": "+91 98460 03740",
-    "website": null,
-    "discovered_at": "2026-11-23 17:34:52.747941"
-  },
-  {
-    "place_id": "0x3b05bb00034448cb:0",
-    "name": "Kodiyattu",
-    "address": "Vijaya Gardens, Vattiyoorkavu - Kulasekharam Rd",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 17:34:51.433098"
-  },
-  {
-    "place_id": "0x3b05bb00404bc877:0",
-    "name": "Guruji Road, Kuruvikkadu, Vattiyoorkavu",
-    "address": "GX9W+73R, Guruji Road",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 17:34:50.163631"
-  },
-  {
-    "place_id": "0x3b05bb004f1c4ab7:0",
-    "name": "Keziya vattiyoorkavu",
-    "address": "Souparnika Gardens, sra2, Vattiyoorkavu - Kulasekharam Road, Netaji Rd",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 17:34:48.860463"
   }
 ]
