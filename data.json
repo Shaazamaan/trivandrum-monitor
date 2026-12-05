@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bc01cb0fe3bf:0",
+    "name": "KERALA CABS",
+    "address": "Ulloor - Akkulam Rd",
+    "category": "Transportation service",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 17:36:27.304572"
+  },
+  {
     "place_id": "0x3b05bbbbaa362763:0",
     "name": "Unique Teletel",
     "address": "Plamoodu - Thekkamoodu Rd, near airtel office",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-24 08:12:22.699194"
-  },
-  {
-    "place_id": "0x3b05af44939f314b:0",
-    "name": "Hotspot Mobile NES. No:JXS37844",
-    "address": "Vizhinjam Rd",
-    "category": "Cell phone store",
-    "phone": "+91 77368 88762",
-    "website": null,
-    "discovered_at": "2026-11-24 07:09:31.027162"
   }
 ]
