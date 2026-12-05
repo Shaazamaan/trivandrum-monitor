@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bb00156e3863:0",
+    "name": "DAKSHINA, VNRA-A3",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 20:54:52.934666"
+  },
+  {
+    "place_id": "0x3b05b9000ff82d29:0",
+    "name": "DEEBHAKA HOUSE",
+    "address": "5, DEEBHAKA House TC NO; 35/2563(1, M11, Chithra Nagar Rd",
+    "category": "Housing development",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 20:54:51.655217"
+  },
+  {
+    "place_id": "0x3b05b985c459486f:0",
+    "name": "Sinilal Makeover Expert",
+    "address": "Mmra 25, Vattiyoorkavu - Kulasekharam Rd",
+    "category": "Make-up artist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 20:54:50.410916"
+  },
+  {
+    "place_id": "0x3b05b96a688bd4b1:0",
+    "name": "Devoora Collections",
+    "address": "Vattiyoorkavu road",
+    "category": "Clothing store",
+    "phone": "+91 95261 80205",
+    "website": null,
+    "discovered_at": "2026-12-05 20:54:49.086959"
+  },
+  {
     "place_id": "0x3b05c173eb3f385f:0",
     "name": "Modern Thattukada",
     "address": "one way road",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-24 09:50:36.529405"
-  },
-  {
-    "place_id": "0x3b05b9005662e2b7:0",
-    "name": "NSP-118, NSP NAGAR, KESAVADASAPURAM",
-    "address": "NSP - 118",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 09:18:40.183539"
-  },
-  {
-    "place_id": "0x3b05bb0056d5a9f1:0",
-    "name": "ASIF PALACE",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 09:18:38.987686"
-  },
-  {
-    "place_id": "0x3b05b94cbfc9b301:0",
-    "name": "Roxxwellness",
-    "address": "Closes 7 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 09:18:37.785938"
-  },
-  {
-    "place_id": "0x3b05b95c913e4445:0",
-    "name": "Healon Diagnostics",
-    "address": "Sn Manzil, Mar Ivanios Ln",
-    "category": "Medical equipment supplier",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 09:18:36.457613"
   }
 ]
