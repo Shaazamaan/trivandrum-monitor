@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb9100057667:0",
+    "name": "Innovate Designers & Builders",
+    "address": "P.O, Krishna Flat, TC 93/1944 KRA 111A, Railway Station Rd",
+    "category": "Home builder",
+    "phone": "+91 93881 00090",
+    "website": null,
+    "discovered_at": "2026-12-05 09:55:22.068384"
+  },
+  {
+    "place_id": "0x48e847912a76d14b:0",
+    "name": "Scinome Consulting and Training Services",
+    "address": "Fourth Floor, Capital Towers, Mahatma Gandhi Rd",
+    "category": "Biotechnology company",
+    "phone": "+91 85474 80296",
+    "website": null,
+    "discovered_at": "2026-12-05 09:55:20.865019"
+  },
+  {
     "place_id": "0x3b05bbd3e075f1ef:0",
     "name": "AndThen Travels",
     "address": "Aspinwall House, Pattom - Kowdiar Rd",
@@ -8980,23 +8998,5 @@
     "phone": "+91 98953 34846",
     "website": null,
     "discovered_at": "2026-11-23 18:43:49.378844"
-  },
-  {
-    "place_id": "0x3b05bb3ed116ab99:0",
-    "name": "Mobile Phone EMI Provider",
-    "address": "Mobile Point Electronics Market, near Sreekumar Sreevishak Theater",
-    "category": "Cell phone store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 18:43:48.072680"
-  },
-  {
-    "place_id": "0x3b05bba47f7a01c3:0",
-    "name": "Ring Tone mobiles and accessories",
-    "address": "FWRW+5QQ, Central Building MG Road Pullimood Salem, Srinagar - Kanyakumari Hwy",
-    "category": "Cell phone store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 18:43:46.722503"
   }
 ]
