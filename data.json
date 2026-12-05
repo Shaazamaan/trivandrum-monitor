@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x290c39e5aa494243:0",
+    "name": "Realme Exclusive Service Center Thiruvananthapuram",
+    "address": "",
+    "category": "Phone repair service",
+    "phone": "+91 73066 75886",
+    "website": null,
+    "discovered_at": "2026-12-05 06:10:59.519164"
+  },
+  {
+    "place_id": "0x3b05bb5c0e1fc143:0",
+    "name": "SN Baking Hub",
+    "address": "MANACAUD.P.O, lane, opposite dr house",
+    "category": "Cake shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-05 06:10:58.280389"
+  },
+  {
     "place_id": "0x3b05ad6cf23af76f:0",
     "name": "Hoham Restaurant",
     "address": "95RF+8XW, Parassala Vellarada Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-23 17:34:48.860463"
-  },
-  {
-    "place_id": "0x3b05bb006a965c45:0",
-    "name": "Panthavoor Mana",
-    "address": "KPNRAA159, Vattiyoorkavu - Kulasekharam Rd",
-    "category": "Housing development",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 17:34:47.608949"
-  },
-  {
-    "place_id": "0x3b05b90c6c61d3eb:0",
-    "name": "BOTTOMLINE TAX & ACCOUNTING SOLUTIONS",
-    "address": "Mannayam Line",
-    "category": "Tax collector's office",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-23 17:01:32.167811"
   }
 ]
