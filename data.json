@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb9ec617ccf7:0",
+    "name": "Avanya Ayurveda",
+    "address": "Pottakuzhy Rd, opp. Cosmopolitan Hospital",
+    "category": "Ayurvedic clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-06 03:01:25.587639"
+  },
+  {
     "place_id": "0x3b05bbe2d211dc7b:0",
     "name": "Aswas Community Pharmacy",
     "address": "Shop No. ALC 01/166, Chalakuzhy Road, Medical College",
@@ -8989,14 +8998,5 @@
     "phone": "+91 89218 97152",
     "website": null,
     "discovered_at": "2026-11-24 13:30:02.385471"
-  },
-  {
-    "place_id": "0x3b05bbcaac571ed9:0",
-    "name": "Al Haadi Travel",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 13:00:56.268368"
   }
 ]
