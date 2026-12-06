@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb7a500085fb:0",
+    "name": "Bodhi-The Reading Room",
+    "address": "",
+    "category": "Studying center",
+    "phone": "+91 80896 95014",
+    "website": null,
+    "discovered_at": "2026-12-06 08:09:46.433262"
+  },
+  {
+    "place_id": "0x3b05bb0eaadef73f:0",
+    "name": "Lumos Reading Space - Reading Room",
+    "address": "",
+    "category": "Studying center",
+    "phone": "+91 97461 32649",
+    "website": null,
+    "discovered_at": "2026-12-06 08:09:44.625121"
+  },
+  {
     "place_id": "0x3b05b13eac5a9a05:0",
     "name": "SUN EDUCATION KATTAKADA",
     "address": "Krishnagiri, opposite mamal hospital",
@@ -8980,23 +8998,5 @@
     "phone": "+91 93005 30634",
     "website": null,
     "discovered_at": "2026-11-24 16:44:34.961195"
-  },
-  {
-    "place_id": "0x3b05bb0276e818ed:0",
-    "name": "LAVENDER SMILES",
-    "address": "Closes 7:30 AM Wed",
-    "category": "Open",
-    "phone": "+91 94951 37135",
-    "website": null,
-    "discovered_at": "2026-11-24 16:44:33.722802"
-  },
-  {
-    "place_id": "0x3b05bb9b46cdb095:0",
-    "name": "STEP Education Consultants",
-    "address": "Ushasandya Building, Dotspace Business Centre DD49, TC, 24/3088/3, Devaswom Board Jct",
-    "category": "Coworking space",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 16:21:49.100108"
   }
 ]
