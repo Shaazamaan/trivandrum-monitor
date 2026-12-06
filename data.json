@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bbe2d211dc7b:0",
+    "name": "Aswas Community Pharmacy",
+    "address": "Shop No. ALC 01/166, Chalakuzhy Road, Medical College",
+    "category": "Pharmacy",
+    "phone": "+91 90374 88784",
+    "website": null,
+    "discovered_at": "2026-12-06 02:47:15.224949"
+  },
+  {
+    "place_id": "0x3b05bf481c0ef78f:0",
+    "name": "SARATHY TRAVELS",
+    "address": "Aranykam KBRA 40 A, near Alan Feldman Public School",
+    "category": "Taxi service",
+    "phone": "+91 81296 22223",
+    "website": null,
+    "discovered_at": "2026-12-06 02:47:13.954745"
+  },
+  {
+    "place_id": "0x3b05b1cbea07974f:0",
+    "name": "INTERIOR EXPRESS",
+    "address": "MEPOUKKADA",
+    "category": "Interior Decorator",
+    "phone": "+91 79072 36167",
+    "website": null,
+    "discovered_at": "2026-12-06 02:47:12.694319"
+  },
+  {
+    "place_id": "0x3b05bf45b0cb27b5:0",
+    "name": "Confident Prime III",
+    "address": "",
+    "category": "Apartment building",
+    "phone": "+91 98955 23333",
+    "website": null,
+    "discovered_at": "2026-12-06 02:47:11.417403"
+  },
+  {
     "place_id": "0x3b05c7370aedb225:0",
     "name": "A S BAKERY",
     "address": "A S BAKER KUTTIMOODU, VENJARAMOODU ROAD, near HAAD KILO BIRIYANI STORE",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-24 13:00:56.268368"
-  },
-  {
-    "place_id": "0x3b05ab64380bab59:0",
-    "name": "Sarath Furniture Mart",
-    "address": "9537+FPH, Parassala Vellarada Rd",
-    "category": "Furniture store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 12:39:41.521796"
-  },
-  {
-    "place_id": "0x3b05bb001255991b:0",
-    "name": "Sabrosa Cafe",
-    "address": "FWHV+GHV",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 11:39:59.117207"
-  },
-  {
-    "place_id": "0x3b05bb004f9e3ccd:0",
-    "name": "APEX DENTAL & HAIR STUDIO",
-    "address": "Basement floor, Carmel Towers",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 11:32:20.431506"
-  },
-  {
-    "place_id": "0x3b05bbc0633d19e7:0",
-    "name": "Location Restaurant",
-    "address": "Thycapalli junction, near G H S S school",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 10:26:41.456703"
   }
 ]
