@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e900065ee77f:0",
+    "name": "Queen Bakers",
+    "address": "PPHR+WG9, Varkala Kallambalam Rd",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-06 13:35:35.359170"
+  },
+  {
     "place_id": "0x3b05e90025d1ffe9:0",
     "name": "SHAKE POINT",
     "address": "SHAKE POINT, NATIONAL HIGH WAY ROAD, near KADUVAYIL PALLI",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-24 20:08:31.407318"
-  },
-  {
-    "place_id": "0x3b05b169c6c74677:0",
-    "name": "Janatha Community Pharmacy",
-    "address": "G35P+3RP",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 20:08:30.076378"
   }
 ]
