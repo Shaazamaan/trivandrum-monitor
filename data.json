@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b9fd23f4e71d:0",
+    "name": "Dr Sushant Orthopedic Clinic",
+    "address": "near Kurakode",
+    "category": "Orthopedic clinic",
+    "phone": "+91 82899 80930",
+    "website": null,
+    "discovered_at": "2026-12-06 16:16:01.249082"
+  },
+  {
+    "place_id": "0x3b05af00672373d1:0",
+    "name": "M SQUARE MOBILES",
+    "address": "Shop no g4, KSRTC COMPLEX, NEYYATINKARA",
+    "category": "Cell phone store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-06 16:15:59.914011"
+  },
+  {
     "place_id": "0x3b05b924e8ae33ab:0",
     "name": "Ram Square",
     "address": "HDFC bank, TC 8/1225, near Petol Pump, opposite pongumoodu",
@@ -8980,23 +8998,5 @@
     "phone": "+91 95441 27458",
     "website": null,
     "discovered_at": "2026-11-24 22:40:34.884334"
-  },
-  {
-    "place_id": "0x3b05a592fa86358d:0",
-    "name": "Evis Boutique",
-    "address": "9XHW+JM7, Kottappuram Rd",
-    "category": "Boutique",
-    "phone": "+91 90729 23316",
-    "website": null,
-    "discovered_at": "2026-11-24 22:26:50.767554"
-  },
-  {
-    "place_id": "0x3b05a58166c68237:0",
-    "name": "Cage of Fashion Boutique",
-    "address": "92V3+VXW, NEELAKESHI ROAD, near OLD SUB REGISTRAR OFFICE",
-    "category": "Boutique",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 22:26:49.426161"
   }
 ]
