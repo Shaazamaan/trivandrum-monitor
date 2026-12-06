@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b0019ea4643f:0",
+    "name": "ISKCON Trivandrum",
+    "address": "Pakaloor Rd",
+    "category": "Hindu temple",
+    "phone": "+91 94471 28197",
+    "website": null,
+    "discovered_at": "2026-12-06 04:07:13.411210"
+  },
+  {
     "place_id": "0x3b05ef2fb1792c41:0",
     "name": "Aswas Community Pharmacy , Edava",
     "address": "Ushas Building, opposite Post office",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-24 14:38:32.713693"
-  },
-  {
-    "place_id": "0x3b05e9a3be3f135d:0",
-    "name": "Oushadhi",
-    "address": "+91 487 245 9800",
-    "category": "Temporarily closed",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 13:30:03.862336"
   }
 ]
