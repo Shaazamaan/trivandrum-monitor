@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb865badaaf5:0",
+    "name": "Toni&Guy Hairdressing, Paruthikuzhi",
+    "address": "",
+    "category": "Beauty salon",
+    "phone": "+91 92490 37979",
+    "website": null,
+    "discovered_at": "2026-12-06 10:06:03.154633"
+  },
+  {
     "place_id": "0x3b05bb0048cb4a7d:0",
     "name": "Mobile hub",
     "address": "Junction",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-24 18:41:38.889817"
-  },
-  {
-    "place_id": "0x3b05bf9b936d197d:0",
-    "name": "Dr Sravan sureshkumar (PT) BPT,MPT",
-    "address": "near Kazhakuttam",
-    "category": "Physical therapist",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 18:41:37.681693"
   }
 ]
