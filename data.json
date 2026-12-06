@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb0048cb4a7d:0",
+    "name": "Mobile hub",
+    "address": "Junction",
+    "category": "Cell phone store",
+    "phone": "+91 92078 82872",
+    "website": null,
+    "discovered_at": "2026-12-06 09:58:52.951279"
+  },
+  {
     "place_id": "0x3b05ab0012aa37a1:0",
     "name": "Ansar Fast Food",
     "address": "Jalal Arcade ... Ppm Junction. Kaliyakkavila Parassala Post",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-24 18:41:37.681693"
-  },
-  {
-    "place_id": "0x3b05bf56a2b59911:0",
-    "name": "TSC Dental Department",
-    "address": "GVQH+XCC",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 18:41:36.458946"
   }
 ]
