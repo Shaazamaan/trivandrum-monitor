@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ae2322aec8f1:0",
+    "name": "THE INTERIOR STUDIO",
+    "address": "C3MG+Q9J, Neyyattinkara Kattakkada Rd",
+    "category": "Interior designer",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-06 23:41:22.611018"
+  },
+  {
     "place_id": "0x3b05efa8d562e855:0",
     "name": "Parambil Amma Kesav Juice Parlour",
     "address": "Kurakkanni - Odayam Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 00:45:53.960538"
-  },
-  {
-    "place_id": "0x3b05b978a39b7bc5:0",
-    "name": "Zytrix Fitness",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 00:22:42.612421"
   }
 ]
