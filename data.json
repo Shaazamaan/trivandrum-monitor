@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbd3d46e01d7:0",
+    "name": "Ayursave community pharmacy",
+    "address": "Rahmaniya tower, opposite KSRTC busstand",
+    "category": "Pharmacy",
+    "phone": "+91 79076 30165",
+    "website": null,
+    "discovered_at": "2026-12-06 00:30:06.535482"
+  },
+  {
     "place_id": "0x3b0454bffe96906b:0",
     "name": "STAR SUPERMARKET",
     "address": "86R8+JW2, North St",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-24 10:19:18.850143"
-  },
-  {
-    "place_id": "0x3b05b97e35bff7f1:0",
-    "name": "Chamayam Garments",
-    "address": "",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 10:19:17.538645"
   }
 ]
