@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b968daa92a2f:0",
+    "name": "LOOKME BEAUTY PARLOUR",
+    "address": "",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-06 21:53:40.913125"
+  },
+  {
     "place_id": "0x3b05a92f8f2c9847:0",
     "name": "Poovar Hub",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 00:22:38.497039"
-  },
-  {
-    "place_id": "0x3b05b92b7977f8ab:0",
-    "name": "R K MEDICALS & SURGICALS",
-    "address": "GWFH+WQG, Medical College Ulloor Rd",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 00:22:37.311487"
   }
 ]
