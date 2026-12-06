@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ba506ab2bb47:0",
+    "name": "Nanma Medicals",
+    "address": "FXVF+5R2",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-06 16:59:18.844611"
+  },
+  {
     "place_id": "0x3b05b9f3b31e14cd:0",
     "name": "CENTRE FOR MATHS CLASSES",
     "address": "GXPR+2C4 SNDP Yogam Centienary Building",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-24 22:55:04.658463"
-  },
-  {
-    "place_id": "0x3b05ad006687e4b1:0",
-    "name": "Sky International gym",
-    "address": "948P+J37 EK Auto Consulting, Trivandrum - Nagercoil Hwy",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-24 22:40:37.589225"
   }
 ]
