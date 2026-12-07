@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c3006c7d7361:0",
+    "name": "Indian Coffee House",
+    "address": "Indian Coffee House, Jn",
+    "category": "Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 03:10:22.470629"
+  },
+  {
     "place_id": "0x3b05bb1de0281707:0",
     "name": "Santha Bakery",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": "+91 96059 11555",
     "website": null,
     "discovered_at": "2026-11-25 04:51:46.351230"
-  },
-  {
-    "place_id": "0x3b05bf4e0a0e904f:0",
-    "name": "Jazz Premium Pet Store",
-    "address": "Service Road, Opposite To Technopark Phase 3 Kulathoor, Thiruvananthapuram",
-    "category": "Pet store",
-    "phone": "+91 72591 66460",
-    "website": null,
-    "discovered_at": "2026-11-25 04:51:45.128226"
   }
 ]
