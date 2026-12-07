@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb6e7b30164f:0",
+    "name": "Ocean Kanchipura Resto & Cafe",
+    "address": "Keston Rd, opposite Style plus",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 03:54:13.427456"
+  },
+  {
+    "place_id": "0x3b05bb1931b31c09:0",
+    "name": "Anugraha community pharmacy",
+    "address": "Kowdiar.p.o, opposite Bhima corporate office",
+    "category": "Drug store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 03:54:12.219197"
+  },
+  {
     "place_id": "0x3b05bf9e46eddda5:0",
     "name": "Asha Zachariah & Co, Chartered Accountants",
     "address": "TC X/1980, Ambalapattu Ln",
@@ -8980,23 +8998,5 @@
     "phone": "90208 01077",
     "website": null,
     "discovered_at": "2026-11-25 05:52:34.307048"
-  },
-  {
-    "place_id": "0x3b05bb0074ea7cb5:0",
-    "name": "Vinewood - Multi Entertainment Café",
-    "address": "GX25+6M6, MP Appan Rd",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 05:06:40.125456"
-  },
-  {
-    "place_id": "0x3b05bb2c8446ceb1:0",
-    "name": "THATTUKADA",
-    "address": "THATTUKADA",
-    "category": "Fast food restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 05:06:38.885022"
   }
 ]
