@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbf88d530e41:0",
+    "name": "ALMA and Co LLP",
+    "address": "GWCV+39G, Road",
+    "category": "Certified public accountant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 01:21:02.716331"
+  },
+  {
     "place_id": "0x3b05bb4223af13bd:0",
     "name": "Anna Bhavan Veg Restaurant",
     "address": "FWVX+22P, Mahatma Gandhi Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 04:51:41.311738"
-  },
-  {
-    "place_id": "0x3b05b99bf765cbf3:0",
-    "name": "Hotel Siva's",
-    "address": "Vazhayila - Kallayam Rd",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 03:55:30.173498"
   }
 ]
