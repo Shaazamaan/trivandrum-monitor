@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e92f077f5491:0",
+    "name": "ഉപ്പും മുളകും",
+    "address": "Varkala Kallambalam Rd",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 05:59:26.816929"
+  },
+  {
     "place_id": "0x3b05b9ffd3b0e857:0",
     "name": "LIFE SUPER MART",
     "address": "Closes 9:30 PM",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 10:14:04.041750"
-  },
-  {
-    "place_id": "0x3b05bbf3d33bdcef:0",
-    "name": "Hangout",
-    "address": "TC 29/3789(1, Women's College Ln",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 10:14:02.792520"
   }
 ]
