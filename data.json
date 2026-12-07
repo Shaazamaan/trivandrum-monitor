@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ba929aaaaaab:0",
+    "name": "Pappanamcode Industrial Estate",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 07:13:21.395096"
+  },
+  {
     "place_id": "0x3b05bb83a7f4081b:0",
     "name": "Trueway International",
     "address": "Logtech Tower",
@@ -8989,14 +8998,5 @@
     "phone": "+91 62826 50810",
     "website": null,
     "discovered_at": "2026-11-25 11:06:57.816065"
-  },
-  {
-    "place_id": "0x3b05a9f9d07573ff:0",
-    "name": "SALALA MOBILES PUTHIYATHURA",
-    "address": "Poovar - Vizhinjam Rd",
-    "category": "Cell phone accessory store",
-    "phone": "+91 85905 17696",
-    "website": null,
-    "discovered_at": "2026-11-25 11:06:56.473758"
   }
 ]
