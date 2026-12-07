@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bf3c159790ff:0",
+    "name": "A One Bakers",
+    "address": "BMS Building, 120",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 01:06:29.669708"
+  },
+  {
+    "place_id": "0x3b05bf03b21e1d41:0",
+    "name": "QUICKMED PHARMA",
+    "address": "Panvel - Kochi - Kanyakumari Hwy, near CSI Mission Hospital",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 01:06:28.397294"
+  },
+  {
     "place_id": "0x3b05bb1165ddddc3:0",
     "name": "Rewind 90's Cafe",
     "address": "6 AM",
@@ -8980,23 +8998,5 @@
     "phone": "+91 75599 55161",
     "website": null,
     "discovered_at": "2026-11-25 03:41:26.232843"
-  },
-  {
-    "place_id": "0x3b05bfef018ffbe5:0",
-    "name": "Glowery spa and beuty",
-    "address": "9/421",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 03:03:08.535177"
-  },
-  {
-    "place_id": "0x3b05b963efa282e1:0",
-    "name": "The Curry &Co. By Avanditha",
-    "address": "Closes 11 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 03:03:07.241314"
   }
 ]
