@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb4223af13bd:0",
+    "name": "Anna Bhavan Veg Restaurant",
+    "address": "FWVX+22P, Mahatma Gandhi Rd",
+    "category": "Vegetarian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 01:13:37.641588"
+  },
+  {
     "place_id": "0x3b05bf3c159790ff:0",
     "name": "A One Bakers",
     "address": "BMS Building, 120",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 03:55:30.173498"
-  },
-  {
-    "place_id": "0x3b05b1267e1c6769:0",
-    "name": "Sevenplus Gifts",
-    "address": "G13 Firstfloor, KSRTC shopping complex",
-    "category": "Gift shop",
-    "phone": "+91 75599 55161",
-    "website": null,
-    "discovered_at": "2026-11-25 03:41:26.232843"
   }
 ]
