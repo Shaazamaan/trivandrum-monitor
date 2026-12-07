@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b9f27eef36f7:0",
+    "name": "PREMIER FURNISHING WORKS",
+    "address": "Tc 10/1471, near Govt. H.S.S",
+    "category": "Upholstery shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 05:15:40.847414"
+  },
+  {
+    "place_id": "0x3b05bb001f4d990d:0",
+    "name": "VMC HOSPITAL (VATTIYOORKAVU MEDICAL CENTRE)",
+    "address": "GXGQ+2QW",
+    "category": "Hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 05:15:39.610459"
+  },
+  {
     "place_id": "0x3b05acd9fbf56bcf:0",
     "name": "Punartham Tours and Travels",
     "address": "+91 4651 236 237",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 09:38:28.094937"
-  },
-  {
-    "place_id": "0x3b05bbd20fe11d69:0",
-    "name": "Amnas Cakery",
-    "address": "P.O, Manacaud, Toll Junction TC 68/8, Veliyil Veed",
-    "category": "Cake shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 09:09:33.459422"
-  },
-  {
-    "place_id": "0x3b05b9003a68242d:0",
-    "name": "Kalharam UG 53 Ulloor gardens road,Ulloor, Thiruvananthapuram",
-    "address": "UG53 Kalharam",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 07:55:26.989257"
   }
 ]
