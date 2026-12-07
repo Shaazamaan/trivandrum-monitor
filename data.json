@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05a52bf45e2fed:0",
+    "name": "Almas Seafood Restaurant",
+    "address": "Vizhinjam Harbour Rd, near muhiyadheen Darga shereef",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 17:59:19.008740"
+  },
+  {
     "place_id": "0x3b05efb2f68b360d:0",
     "name": "Ayurveda Herbal Spa",
     "address": "28/225, Thiruvambadi Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 14:48:12.599979"
-  },
-  {
-    "place_id": "0x3b05bd002853eb61:0",
-    "name": "Hind Lab",
-    "address": "Hind Lab",
-    "category": "Medical clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 14:48:11.332797"
   }
 ]
