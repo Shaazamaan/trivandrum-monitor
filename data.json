@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c3f2e817bfb5:0",
+    "name": "Regal Mart",
+    "address": "Poikamukku Junction, REGAL MART, 695/A, near Galleria Complex",
+    "category": "Supermarket",
+    "phone": "+91 88484 91481",
+    "website": null,
+    "discovered_at": "2026-12-07 02:05:46.948050"
+  },
+  {
+    "place_id": "0x3b05eb7125544deb:0",
+    "name": "GENZVESTIDO",
+    "address": "Pallimukku-Thinavila-Vilayilmoola Road",
+    "category": "Clothing store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 02:05:45.710881"
+  },
+  {
     "place_id": "0x3b05bbf88d530e41:0",
     "name": "ALMA and Co LLP",
     "address": "GWCV+39G, Road",
@@ -8980,23 +8998,5 @@
     "phone": "+91 95449 86088",
     "website": null,
     "discovered_at": "2026-11-25 04:51:43.835447"
-  },
-  {
-    "place_id": "0x3b05bdb26bb2c43d:0",
-    "name": "KIMS Health Ayurveda and Wellness Centre",
-    "address": "Nandanam, TC 95/232, Poonthi Rd",
-    "category": "Ayurvedic clinic",
-    "phone": "+91 88486 57396",
-    "website": null,
-    "discovered_at": "2026-11-25 04:51:42.536081"
-  },
-  {
-    "place_id": "0x3b05bf8eb0712f65:0",
-    "name": "NITHYA CHAINTHAYA KALARI AYURVEDA KENDRAM",
-    "address": "Radha Bhawan, Building NO.46, Engineering College P.O",
-    "category": "Ayurvedic clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 04:51:41.311738"
   }
 ]
