@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb1de0281707:0",
+    "name": "Santha Bakery",
+    "address": "",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 02:49:13.289290"
+  },
+  {
     "place_id": "0x3b05c3f2e817bfb5:0",
     "name": "Regal Mart",
     "address": "Poikamukku Junction, REGAL MART, 695/A, near Galleria Complex",
@@ -8989,14 +8998,5 @@
     "phone": "+91 72591 66460",
     "website": null,
     "discovered_at": "2026-11-25 04:51:45.128226"
-  },
-  {
-    "place_id": "0x3b05befb8f73b4e3:0",
-    "name": "Purple Health",
-    "address": "",
-    "category": "Health consultant",
-    "phone": "+91 95449 86088",
-    "website": null,
-    "discovered_at": "2026-11-25 04:51:43.835447"
   }
 ]
