@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ef9e69ebea87:0",
+    "name": "OYO 41708 Cliff N Clouds",
+    "address": "cliff 'n' clouds, Varkala-Thazhevettoor Road",
+    "category": "Hotel",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 14:44:17.161491"
+  },
+  {
     "place_id": "0x3b05c10f191f8779:0",
     "name": "Government Ayurvedic Dispensary",
     "address": "5 PM",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 12:55:37.950545"
-  },
-  {
-    "place_id": "0x3b05bbb256dee153:0",
-    "name": "Hotel Kavitha",
-    "address": "Closes 9 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 12:55:36.650097"
   }
 ]
