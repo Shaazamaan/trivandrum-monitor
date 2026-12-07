@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05aa84a114620b:0",
+    "name": "PRAVEENA MEDICAL",
+    "address": "75J5+7G3",
+    "category": "Pharmacy",
+    "phone": "+91 78250 33940",
+    "website": null,
+    "discovered_at": "2026-12-07 00:02:43.516911"
+  },
+  {
+    "place_id": "0x3b05b1f82414314d:0",
+    "name": "Thejus driving school",
+    "address": "F2PP+G5R",
+    "category": "Driving school",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 00:02:42.214919"
+  },
+  {
+    "place_id": "0x3b05b4505fd795e9:0",
+    "name": "മിഖായേൽ മോട്ടോർ ഡ്രൈവിംഗ് സ്കൂൾ",
+    "address": "H48Q+6VG, Kottoor - Kappukadu Rd",
+    "category": "Driving school",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 00:02:41.016984"
+  },
+  {
     "place_id": "0x3b05af0e766bab05:0",
     "name": "V&B UPHOLSTERY & GEL SEATS WORK",
     "address": "C2JM+43J",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 03:03:05.203928"
-  },
-  {
-    "place_id": "0x3b05bbc905cea42d:0",
-    "name": "Food in style",
-    "address": "NGO Quarters Junction, Museum - Nanthencode Rd",
-    "category": "Indian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 02:41:16.933943"
-  },
-  {
-    "place_id": "0x3b05b99875ecaf31:0",
-    "name": "CAFETERIA",
-    "address": "Sut CoffeShop",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 01:57:32.239460"
-  },
-  {
-    "place_id": "0x3b05b7a404113e4f:0",
-    "name": "Chaithanya Sight Foundation Eye Hospital,Vellanad",
-    "address": "",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 00:52:52.888778"
   }
 ]
