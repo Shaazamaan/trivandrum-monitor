@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c10f191f8779:0",
+    "name": "Government Ayurvedic Dispensary",
+    "address": "5 PM",
+    "category": "Closes soon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 11:00:54.505056"
+  },
+  {
     "place_id": "0x3b05bb96aca9b05d:0",
     "name": "Hope cloting store tvm",
     "address": "Closes 10 PM",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 12:55:36.650097"
-  },
-  {
-    "place_id": "0x3b05b9d1c1202b31:0",
-    "name": "Vedha Siddha & Ayurveda Hospital",
-    "address": "Indira Nagar Rd",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 12:55:35.359591"
   }
 ]
