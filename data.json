@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bf003f9bc385:0",
+    "name": "Dr Shadiyas Homoeopathy",
+    "address": "Opens 10 AM",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 03:33:07.700532"
+  },
+  {
+    "place_id": "0x3b05e88aaa5243fb:0",
+    "name": "SS Stores",
+    "address": "President Junction Vadasserikonam PO, Varkala Kallambalam Rd",
+    "category": "General store",
+    "phone": "+91 62826 92612",
+    "website": null,
+    "discovered_at": "2026-12-07 03:33:06.438742"
+  },
+  {
     "place_id": "0x3b05c3006c7d7361:0",
     "name": "Indian Coffee House",
     "address": "Indian Coffee House, Jn",
@@ -8980,23 +8998,5 @@
     "phone": "+91 75599 12020",
     "website": null,
     "discovered_at": "2026-11-25 04:51:48.959378"
-  },
-  {
-    "place_id": "0x3b05bb408d6e936f:0",
-    "name": "Panickers dental clinic",
-    "address": "sree narayana mandiram",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 04:51:47.712326"
-  },
-  {
-    "place_id": "0x3b05bda9fc2eec8d:0",
-    "name": "ISDC Learning Centre",
-    "address": "",
-    "category": "Education center",
-    "phone": "+91 96059 11555",
-    "website": null,
-    "discovered_at": "2026-11-25 04:51:46.351230"
   }
 ]
