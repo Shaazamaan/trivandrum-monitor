@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b9ffd3b0e857:0",
+    "name": "LIFE SUPER MART",
+    "address": "Closes 9:30 PM",
+    "category": "Open",
+    "phone": "+91 81370 09111",
+    "website": null,
+    "discovered_at": "2026-12-07 05:51:36.380141"
+  },
+  {
+    "place_id": "0x3b05bc2a21d9ae51:0",
+    "name": "Robin's Dental Clinic",
+    "address": "Valiya, Veli - Perumathura Rd",
+    "category": "Dental clinic",
+    "phone": "+91 96330 82750",
+    "website": null,
+    "discovered_at": "2026-12-07 05:51:35.119620"
+  },
+  {
     "place_id": "0x3b05b9f27eef36f7:0",
     "name": "PREMIER FURNISHING WORKS",
     "address": "Tc 10/1471, near Govt. H.S.S",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 10:14:02.792520"
-  },
-  {
-    "place_id": "0x3b05bb07efb3f5d9:0",
-    "name": "Rajas Super Store",
-    "address": "FXJ3+QF6, Valayal Chetty St",
-    "category": "Supermarket",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 10:00:24.999740"
-  },
-  {
-    "place_id": "0x3b05c6966b2bd9a5:0",
-    "name": "Pullampara Government Veterinary Hospital",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 09:38:28.094937"
   }
 ]
