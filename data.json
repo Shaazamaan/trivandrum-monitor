@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05efb2f68b360d:0",
+    "name": "Ayurveda Herbal Spa",
+    "address": "28/225, Thiruvambadi Rd",
+    "category": "Health spa",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 17:35:18.294361"
+  },
+  {
+    "place_id": "0x3b05ef5c033a4c59:0",
+    "name": "By the Beach - Boutique Stay",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 81570 13533",
+    "website": null,
+    "discovered_at": "2026-12-07 17:35:16.994771"
+  },
+  {
+    "place_id": "0x3b05ef5abca3d7a9:0",
+    "name": "Kairali Restaurant",
+    "address": "",
+    "category": "Family restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-07 17:35:15.638905"
+  },
+  {
     "place_id": "0x3b05b95e898c54ef:0",
     "name": "Sathya Cool Bar & Coffee Bar",
     "address": "Sathya Coolbar And Coffee Bar, near Kedharam Shopping Complex",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 14:48:11.332797"
-  },
-  {
-    "place_id": "0x3b05bb0a76ce939f:0",
-    "name": "Hindlab",
-    "address": "Vijaya Building, Salem - Kochi - Kanyakumari Hwy",
-    "category": "Laboratory",
-    "phone": "+91 91889 52217",
-    "website": null,
-    "discovered_at": "2026-11-25 14:48:08.927209"
-  },
-  {
-    "place_id": "0x3b05a956a176658d:0",
-    "name": "Vismaya Motor Driving School",
-    "address": "9334+C8J, near Mount Carmel school",
-    "category": "Driving school",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 14:05:13.399628"
-  },
-  {
-    "place_id": "0x3b05bb7a934d4f9f:0",
-    "name": "Food on Wheels",
-    "address": "GX26+MHM, Thiruvananthapuram - Neyyar Dam Rd",
-    "category": "Kerala restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 12:55:40.502634"
   }
 ]
