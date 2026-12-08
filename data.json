@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05e9f77a461e01:0",
+    "name": "Renji Beauty parlour",
+    "address": "MRV8+W2M, Palace Rd",
+    "category": "Beauty salon",
+    "phone": "+91 96339 97745",
+    "website": null,
+    "discovered_at": "2026-12-08 13:51:47.996010"
+  },
+  {
+    "place_id": "0x3b05e999c265f9e1:0",
+    "name": "Thaadi The Beard Shop",
+    "address": "near Govt girls School jn",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-08 13:51:46.784156"
+  },
+  {
+    "place_id": "0x3b05eb584870e86d:0",
+    "name": "Signature beauty unisex Salon",
+    "address": "Closes 9 PM",
+    "category": "Open",
+    "phone": "+91 98460 30842",
+    "website": null,
+    "discovered_at": "2026-12-08 13:51:45.431438"
+  },
+  {
     "place_id": "0x3b05c871ed3545f1:0",
     "name": "SN Bakery",
     "address": "J2RC+M57",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 00:35:44.841066"
-  },
-  {
-    "place_id": "0x3b05bb001a4439d3:0",
-    "name": "AL ARABIA INTERNATIONAL",
-    "address": "FWWX+V73, Secretariat East Residents Association Rd",
-    "category": "Travel agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 00:28:35.113941"
-  },
-  {
-    "place_id": "0x3b05bb3fcfa44207:0",
-    "name": "I Shop",
-    "address": "Thakaraparambu Rd",
-    "category": "Cell phone accessory store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 00:21:02.542579"
-  },
-  {
-    "place_id": "0x3b05bf0d4dd1e2ab:0",
-    "name": "Kamyon",
-    "address": "Closes 1 AM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 15:39:52.337040"
   }
 ]
