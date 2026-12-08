@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb9219e30beb:0",
+    "name": "Lala's Kitchen",
+    "address": "+91 79945 44423",
+    "category": "Temporarily closed",
+    "phone": "+91 79945 44423",
+    "website": null,
+    "discovered_at": "2026-12-08 05:20:59.675805"
+  },
+  {
+    "place_id": "0x3b05bb00449afa2d:0",
+    "name": "Cloud",
+    "address": "FWMH+78F",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-08 05:20:58.383873"
+  },
+  {
     "place_id": "0x3b05bf002dfdc517:0",
     "name": "M.A.R Traders & Coirfed",
     "address": "HV8F+JW9",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 15:39:49.786477"
-  },
-  {
-    "place_id": "0x3b05bf121a180157:0",
-    "name": "Ajay Dev Academy",
-    "address": "Technopark Trivandrum, Thejaswini, Technopark Rd",
-    "category": "Physical rehabilitation center",
-    "phone": "+91 85939 02179",
-    "website": null,
-    "discovered_at": "2026-11-25 15:39:48.604596"
-  },
-  {
-    "place_id": "0x3b05bfa8f5c27947:0",
-    "name": "DELTA TOURS & TRAVELS",
-    "address": "HVF9+WMR, Panvel - Kochi - Kanyakumari Hwy, opposite AL Saj Hotel",
-    "category": "Tour agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 15:39:47.185097"
   }
 ]
