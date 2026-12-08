@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b0aa05e37075:0",
+    "name": "PVR PHARMA",
+    "address": "Bhagavathy Bulilding, T. C. 37/1095 (4), Near Sree Sankara Narayana Temple, Kulasekharam, Vattiyoorkavu, Trivandrum 695013",
+    "category": "Pharmacy",
+    "phone": "+91 99958 91696",
+    "website": null,
+    "discovered_at": "2026-12-08 17:21:36.625207"
+  },
+  {
+    "place_id": "0x3b05bba9fdf9e6b5:0",
+    "name": "Palazhi Ayurveda",
+    "address": "Kodunganoor, P.O, G274+W5H PLRA-156, TC 37/1699, Chaithanya, near Thittamangalam Mahavishnu temple",
+    "category": "Ayurvedic clinic",
+    "phone": "+91 85472 35308",
+    "website": null,
+    "discovered_at": "2026-12-08 17:21:35.396260"
+  },
+  {
     "place_id": "0x3b05ab6e273333cb:0",
     "name": "VIJAYAN STORE",
     "address": "85W6+H36, Parassala Vellarada Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 02:32:10.754159"
-  },
-  {
-    "place_id": "0x3b05e9d2535801bf:0",
-    "name": "NIC SKC ABACUS",
-    "address": "Akshaya Building",
-    "category": "Education center",
-    "phone": "+91 80752 30610",
-    "website": null,
-    "discovered_at": "2026-11-26 02:25:08.008500"
-  },
-  {
-    "place_id": "0x3b05bb94d1552b5f:0",
-    "name": "Chaikaari Vanchiyoor",
-    "address": "",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 01:48:52.267694"
   }
 ]
