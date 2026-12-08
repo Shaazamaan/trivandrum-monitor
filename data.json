@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b90059dff9ad:0",
+    "name": "AS furniture",
+    "address": "A. S. Furniture pathamkallu, Ambanad - Plankonam Rd",
+    "category": "Furniture store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-08 01:19:13.493562"
+  },
+  {
     "place_id": "0x3b05e900096f8507:0",
     "name": "Paravur",
     "address": "QQ3F+7H5",
@@ -8989,14 +8998,5 @@
     "phone": "+91 87149 86661",
     "website": null,
     "discovered_at": "2026-11-25 15:39:37.833961"
-  },
-  {
-    "place_id": "0x3b05bbce5fcfade7:0",
-    "name": "DR. M K PADMAPRASAD",
-    "address": "GW8H+2HP",
-    "category": "Dermatologist",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 15:09:47.219219"
   }
 ]
