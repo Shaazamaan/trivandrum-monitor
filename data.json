@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b9005489063f:0",
+    "name": "Food Star restaurant",
+    "address": "JX5X+V86",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-08 19:46:37.829525"
+  },
+  {
+    "place_id": "0x3b05ae63d6e87b23:0",
+    "name": "Devu JUICE HUB",
+    "address": "C33P+Q59, Neyyattinkara Kattakkada Rd",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-08 19:46:36.583381"
+  },
+  {
     "place_id": "0x3b05b950b1223769:0",
     "name": "JUICY VIBES",
     "address": "GWJH+7F9, Medical College Ulloor Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 03:08:33.068359"
-  },
-  {
-    "place_id": "0x3b05bb8b1e2b9ee9:0",
-    "name": "Chef's CAKE WORLD",
-    "address": "Opens 9:30 AM",
-    "category": "Closed",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 03:08:31.769290"
-  },
-  {
-    "place_id": "0x3b05b9793179db8f:0",
-    "name": "New Sanju's Bakery",
-    "address": "GXJ6+M6H",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 03:08:30.506965"
   }
 ]
