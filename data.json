@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bc71dacad4a5:0",
+    "name": "St Mary's Medicals",
+    "address": "FWW4+4XJ, Palayam Airport Rd",
+    "category": "Pharmacy",
+    "phone": "+91 90487 41969",
+    "website": null,
+    "discovered_at": "2026-12-08 08:09:16.586129"
+  },
+  {
     "place_id": "0x3b05bb9219e30beb:0",
     "name": "Lala's Kitchen",
     "address": "+91 79945 44423",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-25 15:39:51.115869"
-  },
-  {
-    "place_id": "0x3b05be8e294304bd:0",
-    "name": "UST",
-    "address": "",
-    "category": "Business to business service",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-25 15:39:49.786477"
   }
 ]
