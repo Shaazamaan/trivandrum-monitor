@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb8474ed8b27:0",
+    "name": "Max - Mall Of Travancore",
+    "address": "",
+    "category": "Clothing store",
+    "phone": "+91 75111 91916",
+    "website": null,
+    "discovered_at": "2026-12-08 23:38:41.287473"
+  },
+  {
     "place_id": "0x3b05bbdbaa390d2f:0",
     "name": "The Arya Vaidya Pharmacy",
     "address": "YMR, Charachira Road",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 03:15:51.780570"
-  },
-  {
-    "place_id": "0x3b05b934b3487739:0",
-    "name": "Whimsical Whisk Cakes",
-    "address": "Karinjappallil, Near Cube Residency, Temple Rd",
-    "category": "Cake shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 03:15:50.640579"
   }
 ]
