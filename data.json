@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b7d435cc0535:0",
+    "name": "Burnzone Cafe",
+    "address": "Urban Street, PO",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-08 20:01:39.389917"
+  },
+  {
     "place_id": "0x3b05b9005489063f:0",
     "name": "Food Star restaurant",
     "address": "JX5X+V86",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 03:15:48.325162"
-  },
-  {
-    "place_id": "0x3b05bb1504219911:0",
-    "name": "Tempting Treatzzz",
-    "address": "9 AM",
-    "category": "Opens soon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 03:08:33.068359"
   }
 ]
