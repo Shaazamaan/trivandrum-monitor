@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbdbaa390d2f:0",
+    "name": "The Arya Vaidya Pharmacy",
+    "address": "YMR, Charachira Road",
+    "category": "Pharmacy",
+    "phone": "+91 99954 01329",
+    "website": null,
+    "discovered_at": "2026-12-08 23:15:04.040058"
+  },
+  {
     "place_id": "0x3b05b73a4e3fed03:0",
     "name": "J's pretty corner",
     "address": "Aiswarya nivas",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 03:15:50.640579"
-  },
-  {
-    "place_id": "0x3b05bea5037a750d:0",
-    "name": "RAJESH BAKERY",
-    "address": "301, Sreekariyam Road",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 03:15:49.491447"
   }
 ]
