@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9908ba73b25:0",
+    "name": "Zerah Store",
+    "address": "GXRG+5RM",
+    "category": "Grocery store",
+    "phone": "+91 85906 08520",
+    "website": null,
+    "discovered_at": "2026-12-08 17:28:54.389421"
+  },
+  {
     "place_id": "0x3b05b0aa05e37075:0",
     "name": "PVR PHARMA",
     "address": "Bhagavathy Bulilding, T. C. 37/1095 (4), Near Sree Sankara Narayana Temple, Kulasekharam, Vattiyoorkavu, Trivandrum 695013",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 02:32:11.954020"
-  },
-  {
-    "place_id": "0x3b05befeb63b09ad:0",
-    "name": "Ginger - Food and Beverage",
-    "address": "HV6G+CHQ, Inside Hotel Ginger, Technopark Kazhakuttom, Thiruvananthapuram Byp",
-    "category": "North Indian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 02:32:10.754159"
   }
 ]
