@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05ab6e273333cb:0",
+    "name": "VIJAYAN STORE",
+    "address": "85W6+H36, Parassala Vellarada Rd",
+    "category": "Grocery store",
+    "phone": "+91 97474 82021",
+    "website": null,
+    "discovered_at": "2026-12-08 17:14:15.228462"
+  },
+  {
+    "place_id": "0x3b05acd9d2ad8989:0",
+    "name": "J.S STORE",
+    "address": "C52J+PW5, Parassala Vellarada Rd",
+    "category": "Grocery store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-08 17:14:13.930506"
+  },
+  {
     "place_id": "0x3b05b100023300bb:0",
     "name": "K S Bread House",
     "address": "G329+VWP, Thiruvananthapuram - Kattakada Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 01:48:52.267694"
-  },
-  {
-    "place_id": "0x3b05bb30c356b129:0",
-    "name": "Vancor Health care",
-    "address": "FWCW+34J, Unnamed Road",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 01:48:51.115506"
-  },
-  {
-    "place_id": "0x3b05bb0e8238af69:0",
-    "name": "Ammu Medicals",
-    "address": "Opens 8 AM",
-    "category": "Closed",
-    "phone": "+91 94475 82622",
-    "website": null,
-    "discovered_at": "2026-11-26 01:48:49.956837"
   }
 ]
