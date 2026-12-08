@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb25612f64bd:0",
+    "name": "Theen cafe bistro",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-08 14:45:04.090943"
+  },
+  {
     "place_id": "0x3b05babcc1a581b7:0",
     "name": "Dr Zayya's DENTAL CARE",
     "address": "FX5X+H28, Vellayani Jn.",
@@ -8989,14 +8998,5 @@
     "phone": "+91 88919 08428",
     "website": null,
     "discovered_at": "2026-11-26 01:06:37.267550"
-  },
-  {
-    "place_id": "0x3b05ae6123b2a8c7:0",
-    "name": "Fresh Coolers",
-    "address": "C34M+44R",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 00:59:23.437126"
   }
 ]
