@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b73a4e3fed03:0",
+    "name": "J's pretty corner",
+    "address": "Aiswarya nivas",
+    "category": "Beauty salon",
+    "phone": "+91 96338 28676",
+    "website": null,
+    "discovered_at": "2026-12-08 22:39:32.677544"
+  },
+  {
     "place_id": "0x3b05b7d435cc0535:0",
     "name": "Burnzone Cafe",
     "address": "Urban Street, PO",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 03:15:49.491447"
-  },
-  {
-    "place_id": "0x3b05b94eabbfc8ff:0",
-    "name": "Sree Muruga Bakery",
-    "address": "",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 03:15:48.325162"
   }
 ]
