@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb7151b1ac7d:0",
+    "name": "BU.MI",
+    "address": "",
+    "category": "Eclectic restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 15:42:14.505581"
+  },
+  {
     "place_id": "0x3b05b98328ffd647:0",
     "name": "Amerdeep Eye Care Centre",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 10:54:20.071632"
-  },
-  {
-    "place_id": "0x3b05afb8424c5a61:0",
-    "name": "Pournami Bakery",
-    "address": "",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 10:54:18.790904"
   }
 ]
