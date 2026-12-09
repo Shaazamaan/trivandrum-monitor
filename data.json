@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bb20cf995b4f:0",
+    "name": "Krishna Boutique Designing studio",
+    "address": "Opens 10 AM",
+    "category": "Closed",
+    "phone": "+91 98956 66603",
+    "website": null,
+    "discovered_at": "2026-12-09 22:54:42.321780"
+  },
+  {
+    "place_id": "0x3b05ba6b8f601625:0",
+    "name": "Ruby salon",
+    "address": "",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 22:54:40.871699"
+  },
+  {
+    "place_id": "0x3b05bc71ebb93ead:0",
+    "name": "Fair Beauty Parlour",
+    "address": "FWW5+F49",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 22:54:39.540794"
+  },
+  {
     "place_id": "0x3b05b181d34f6a85:0",
     "name": "Scandy - Ice Candy - Kattakkada",
     "address": "Thiruvananthapuram - Kattakada Rd",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 15:43:22.953968"
-  },
-  {
-    "place_id": "0x3b05c32cd22c86d5:0",
-    "name": "G K MULTI-SPECIALITY DENTAL CLINIC",
-    "address": "Park Junction, Kuttoor Temple Rd, above K store/Ration shop",
-    "category": "Dental clinic",
-    "phone": "+91 77366 61794",
-    "website": null,
-    "discovered_at": "2026-11-26 15:43:21.739375"
-  },
-  {
-    "place_id": "0x3b05bbe926ad933f:0",
-    "name": "RETRO CLUB SURPLUS STORE",
-    "address": "Girls High School, Lane",
-    "category": "Clothing store",
-    "phone": "+91 96335 94347",
-    "website": null,
-    "discovered_at": "2026-11-26 15:36:18.798261"
-  },
-  {
-    "place_id": "0x3b05bb16202c6a5b:0",
-    "name": "LEO ACCOUNTING SOLUTIONS",
-    "address": "near INDIAN OIL PUMP",
-    "category": "Accounting firm",
-    "phone": "+91 99950 33844",
-    "website": null,
-    "discovered_at": "2026-11-26 15:36:17.538325"
   }
 ]
