@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb30d4871dff:0",
+    "name": "Fareeda Medicals",
+    "address": "SM Lock Rd",
+    "category": "Pharmacy",
+    "phone": "+91 73563 88399",
+    "website": null,
+    "discovered_at": "2026-12-09 11:47:28.416286"
+  },
+  {
     "place_id": "0x3b05adabaecc935d:0",
     "name": "RAMLOOM INCORPORATION (Sparrow Lifestyle)",
     "address": "Taurus Building, 3rd Floor, Main Road",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 10:07:48.081135"
-  },
-  {
-    "place_id": "0x3b05afc8b1336de9:0",
-    "name": "Sri Sabaries",
-    "address": "Kattakada, Rd",
-    "category": "Hypermarket",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 09:51:56.918052"
   }
 ]
