@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bf00273f2dc3:0",
+    "name": "The Smokey Scales",
+    "address": "Attinkuzhy Rd",
+    "category": "Seafood restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 02:21:32.187652"
+  },
+  {
     "place_id": "0x3b05b90067a5d4bb:0",
     "name": "Saanvri by Reshma",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": "+91 99477 92742",
     "website": null,
     "discovered_at": "2026-11-26 06:38:44.783877"
-  },
-  {
-    "place_id": "0x3b05bb201a59c2a9:0",
-    "name": "Poomaram Cafe",
-    "address": "Near",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 06:38:41.427260"
   }
 ]
