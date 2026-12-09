@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c11646090775:0",
+    "name": "Dr.Nousherban",
+    "address": "JVG5+7XV, Asif villa, puthusserymukku",
+    "category": "Housing development",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 20:44:44.836627"
+  },
+  {
+    "place_id": "0x3b05cdc53004048b:0",
+    "name": "Forest Check Post",
+    "address": "",
+    "category": "Security guard service",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 20:44:43.516151"
+  },
+  {
     "place_id": "0x3b05b551adc5ef59:0",
     "name": "KTDC RESTAURANT",
     "address": "G4PX+25X",
@@ -8980,23 +8998,5 @@
     "phone": "+91 90617 25136",
     "website": null,
     "discovered_at": "2026-11-26 14:52:50.704517"
-  },
-  {
-    "place_id": "0x3b05af7634e1e4d5:0",
-    "name": "Care & Cure",
-    "address": "Perumpazhuthoor",
-    "category": "Health spa",
-    "phone": "+91 96055 50013",
-    "website": null,
-    "discovered_at": "2026-11-26 14:52:49.452584"
-  },
-  {
-    "place_id": "0x3b05ef1fc5838911:0",
-    "name": "KRISHNA JEWELLERY WORKS",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 14:45:28.205734"
   }
 ]
