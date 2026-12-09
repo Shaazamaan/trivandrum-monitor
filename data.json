@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b551adc5ef59:0",
+    "name": "KTDC RESTAURANT",
+    "address": "G4PX+25X",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 19:36:45.418053"
+  },
+  {
     "place_id": "0x3b05c16f51d9db27:0",
     "name": "Medhacab tour travels",
     "address": "Medhacab tour &travels",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 14:45:28.205734"
-  },
-  {
-    "place_id": "0x3b05e92150e5b7d1:0",
-    "name": "Kanchana Jewellers",
-    "address": "",
-    "category": "Jewelry store",
-    "phone": "+91 98461 69905",
-    "website": null,
-    "discovered_at": "2026-11-26 14:45:27.054027"
   }
 ]
