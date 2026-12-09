@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b900358d7303:0",
+    "name": "Bijus Kitchen",
+    "address": "GWPG+RGW",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 00:31:17.115809"
+  },
+  {
     "place_id": "0x3b05bb8474ed8b27:0",
     "name": "Max - Mall Of Travancore",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 03:15:52.981486"
-  },
-  {
-    "place_id": "0x3b05b90fab95a307:0",
-    "name": "Heavenly Bakes",
-    "address": "Heavenly Bakes, Sneha Junction",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 03:15:51.780570"
   }
 ]
