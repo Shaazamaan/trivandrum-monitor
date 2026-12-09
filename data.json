@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05cf46c0c927fb:0",
+    "name": "Ravi Medicals",
+    "address": "SH 2",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 04:40:29.325668"
+  },
+  {
+    "place_id": "0x3b05bb0031887ed3:0",
+    "name": "Dr Kumar's Dental Avenue",
+    "address": "",
+    "category": "Dental clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 04:40:27.979784"
+  },
+  {
     "place_id": "0x3b05b91b304f97cb:0",
     "name": "Alivephysiolab and fitness studio physiotherapy and rehabilitation",
     "address": "near HP petrol pump",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 06:38:48.477972"
-  },
-  {
-    "place_id": "0x3b05b73f20897bfb:0",
-    "name": "Nk Home Furniture",
-    "address": "Veeranaavu",
-    "category": "Furniture store",
-    "phone": "+91 96332 43884",
-    "website": null,
-    "discovered_at": "2026-11-26 06:38:47.220104"
-  },
-  {
-    "place_id": "0x3b05b6bcc0fcb47f:0",
-    "name": "Pooram Home Appliance & Farniture Mart",
-    "address": "G3XR+W9Q, Zero Junction, Pezhummoodu, Poovachal P.O",
-    "category": "Shopping mall",
-    "phone": "+91 97468 21434",
-    "website": null,
-    "discovered_at": "2026-11-26 06:38:46.011911"
   }
 ]
