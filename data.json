@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbbc7bb4a47f:0",
+    "name": "Hridhayashanti Ayurveda Health Care Centre",
+    "address": "Sankar Ln",
+    "category": "Hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 23:45:53.428476"
+  },
+  {
     "place_id": "0x3b05bb20cf995b4f:0",
     "name": "Krishna Boutique Designing studio",
     "address": "Opens 10 AM",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 15:43:24.084632"
-  },
-  {
-    "place_id": "0x3b05bf54a39f8269:0",
-    "name": "DDRC Agilus Diagnostics, Kaniyapuram",
-    "address": "HVP5+XH",
-    "category": "Laboratory",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 15:43:22.953968"
   }
 ]
