@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbb26aa7d083:0",
+    "name": "Femme Fitness (Ladies only GYM)",
+    "address": "Jubilee Nagar Rd",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 12:24:51.722579"
+  },
+  {
     "place_id": "0x3b05bb30d4871dff:0",
     "name": "Fareeda Medicals",
     "address": "SM Lock Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 90203 12201",
     "website": null,
     "discovered_at": "2026-11-26 10:07:49.327514"
-  },
-  {
-    "place_id": "0x3b05ba1fa241e1fd:0",
-    "name": "Peroorkada Village Office",
-    "address": "GXMR+JC7, Maruthankuzhi - Kachani Rd, near CPT",
-    "category": "Government office",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 10:07:48.081135"
   }
 ]
