@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b9446d34c07d:0",
+    "name": "Sayedali",
+    "address": "Barath Nagar House, Rahman House, P.o, Bharath Nagar 78",
+    "category": "Chartered accountant",
+    "phone": "+91 85908 29022",
+    "website": null,
+    "discovered_at": "2026-12-09 17:15:29.392220"
+  },
+  {
+    "place_id": "0x3b05c18f0307685f:0",
+    "name": "Diji Anil",
+    "address": "Sarovaram",
+    "category": "Chartered accountant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 17:15:28.011134"
+  },
+  {
+    "place_id": "0x3b05bb4e4193c5c9:0",
+    "name": "RRM & ASSOCIATES LLP",
+    "address": "VYASA 135, Myladikadavu Brg",
+    "category": "Certified public accountant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 17:15:26.572650"
+  },
+  {
     "place_id": "0x3b05bf003cf9d6f7:0",
     "name": "N-RIST Innovations LLP",
     "address": "AP 12/538, Kodivilakam, Vettu Road, near Amman Coil",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 13:31:36.108485"
-  },
-  {
-    "place_id": "0x3b05bb02ef1859f7:0",
-    "name": "Fleek",
-    "address": "",
-    "category": "Clothing store",
-    "phone": "+91 81295 51200",
-    "website": null,
-    "discovered_at": "2026-11-26 13:09:56.100699"
-  },
-  {
-    "place_id": "0x3b05c1c1275e37d7:0",
-    "name": "S2 Casual Men's Wear",
-    "address": "p.o, Nellimoodu-kozhimada road,.Murukkumpuzha Veiloor",
-    "category": "Men's clothing store",
-    "phone": "+91 98952 55989",
-    "website": null,
-    "discovered_at": "2026-11-26 13:09:54.741043"
-  },
-  {
-    "place_id": "0x3b05a532781fb4e9:0",
-    "name": "Dr Fitness Club & Nutrition",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 12:26:26.437026"
   }
 ]
