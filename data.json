@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb892d778c2d:0",
+    "name": "Sk physiotherapy karamana",
+    "address": "opposite sathyavageeswara temple",
+    "category": "Physical therapist",
+    "phone": "+91 98959 85486",
+    "website": null,
+    "discovered_at": "2026-12-09 05:01:31.122173"
+  },
+  {
+    "place_id": "0x3b05bef72510edbd:0",
+    "name": "Obsqura Zone",
+    "address": "",
+    "category": "Software training institute",
+    "phone": "+91 97781 64481",
+    "website": null,
+    "discovered_at": "2026-12-09 05:01:29.859447"
+  },
+  {
     "place_id": "0x3b05cf46c0c927fb:0",
     "name": "Ravi Medicals",
     "address": "SH 2",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 07:24:36.805931"
-  },
-  {
-    "place_id": "0x3b05b15ded80d9dd:0",
-    "name": "Kasi Medicals, Kattakada",
-    "address": "G35J+MRR Kasi Medicals, Road, near Muthu Stores",
-    "category": "Medical supply store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 06:38:49.731545"
-  },
-  {
-    "place_id": "0x3b05bbe2645cac95:0",
-    "name": "Purple Ocean Makeover Studio (IIBT)",
-    "address": "near Azeez Restaurant",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 06:38:48.477972"
   }
 ]
