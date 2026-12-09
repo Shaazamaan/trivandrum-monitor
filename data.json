@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05af2d6863ac55:0",
+    "name": "S N Pharma",
+    "address": "Vedivechankovil, Sasthamcoil Road",
+    "category": "Pharmacy",
+    "phone": "+91 93493 15989",
+    "website": null,
+    "discovered_at": "2026-12-09 01:36:44.318456"
+  },
+  {
     "place_id": "0x3b05b8d1a2043d45:0",
     "name": "Victory Institute for Higher Studies",
     "address": "HWGG+C5W, Opposite Market",
@@ -8989,14 +8998,5 @@
     "phone": "+91 70341 25123",
     "website": null,
     "discovered_at": "2026-11-26 06:38:40.197622"
-  },
-  {
-    "place_id": "0x3b05a5006f58dfb7:0",
-    "name": "Sea Bun Resto Cafe \" SL Creation \"",
-    "address": "",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 06:31:36.332131"
   }
 ]
