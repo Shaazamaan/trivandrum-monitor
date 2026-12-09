@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05a583ffffffff:0",
+    "name": "Delmare marine services Pvt.Ltd.",
+    "address": "Thiruvonam, House no.8/451, Chowara P O, international sea port, near Vizhinjam",
+    "category": "Marine surveyor",
+    "phone": "+91 94469 80067",
+    "website": null,
+    "discovered_at": "2026-12-09 22:11:54.846038"
+  },
+  {
+    "place_id": "0x3b05a521707c5be5:0",
+    "name": "EDEN REFUAH SPA",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 22:11:53.560697"
+  },
+  {
+    "place_id": "0x3b05a5943ee6e2b3:0",
+    "name": "Sree Krishna Hospital",
+    "address": "",
+    "category": "Hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 22:11:52.326249"
+  },
+  {
+    "place_id": "0x3b05bb9586fc346d:0",
+    "name": "Dr. A.R. Reshmy | Best Eye Care Specialist in Thiruvananthapuram",
+    "address": "Prem's Eye Hospital, Dr",
+    "category": "Ophthalmologist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-09 22:11:50.573875"
+  },
+  {
     "place_id": "0x3b05b1edb2d5a3ef:0",
     "name": "B6 FASHION HUB",
     "address": "Opens 9 AM",
@@ -8962,41 +8998,5 @@
     "phone": "+91 62829 86250",
     "website": null,
     "discovered_at": "2026-11-26 15:21:46.828169"
-  },
-  {
-    "place_id": "0x3b05ac7754c60ae9:0",
-    "name": "Maveli Curtains And Mats",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 88485 06624",
-    "website": null,
-    "discovered_at": "2026-11-26 15:14:36.224521"
-  },
-  {
-    "place_id": "0x3b05ab82db823db1:0",
-    "name": "PHARMA NEXA MEDICAL SUPPLIERS",
-    "address": "CHERUVALLIVILAKAM, NEDUVANVILA",
-    "category": "Medical supply store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 15:14:34.964598"
-  },
-  {
-    "place_id": "0x3b05ab0e858f0557:0",
-    "name": "The Balance Point Nutrition & wellness center 1.0",
-    "address": "Parasala RTO office opposite vellarada Road pin code 695502",
-    "category": "Wellness center",
-    "phone": "+91 83005 42241",
-    "website": null,
-    "discovered_at": "2026-11-26 15:14:33.725507"
-  },
-  {
-    "place_id": "0x3b05b169fb89f3d3:0",
-    "name": "Christian College, Kattakada",
-    "address": "",
-    "category": "College",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 15:14:32.470695"
   }
 ]
