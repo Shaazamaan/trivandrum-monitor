@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b0595e846d352c3:0",
+    "name": "Dr Baji's dental clinic",
+    "address": "Opens 10 AM Fri",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 17:16:10.821213"
+  },
+  {
     "place_id": "0x3b05b90044635397:0",
     "name": "Pet",
     "address": "GNP117, GNP117",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 22:33:26.889724"
-  },
-  {
-    "place_id": "0x3b05b98c9396f7d1:0",
-    "name": "Lunch Box Medical college",
-    "address": "1st Floor, T.C 6/1367, Bhagavathy Plaza Pongummoodu Medical College, PO",
-    "category": "Delivery Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 22:33:24.823720"
   }
 ]
