@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb990d670e39:0",
+    "name": "Sevens",
+    "address": "opp. Post Office Medical collage",
+    "category": "Coffee shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 07:59:55.616018"
+  },
+  {
     "place_id": "0x3b05bb000767df8f:0",
     "name": "Sattva ayurveda wellness",
     "address": "FLRAD/29",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 21:50:02.632758"
-  },
-  {
-    "place_id": "0x3b05cbfc8cd02f71:0",
-    "name": "Ashtanga Ayurvedic Hospital",
-    "address": "M4V4+QQF, SH45",
-    "category": "Hospital",
-    "phone": "+91 90615 30817",
-    "website": null,
-    "discovered_at": "2026-11-26 21:50:01.388104"
   }
 ]
