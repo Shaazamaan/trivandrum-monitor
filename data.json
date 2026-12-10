@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b118eb69e49f:0",
+    "name": "NEOMART",
+    "address": "",
+    "category": "Hypermarket",
+    "phone": "+91 96050 00524",
+    "website": null,
+    "discovered_at": "2026-12-10 11:50:41.261470"
+  },
+  {
     "place_id": "0x3b05e83cafce8687:0",
     "name": "Smartpoint Mobiles",
     "address": "QR37+3GQ, Kallambalam - Nagaroor Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 21:50:05.222804"
-  },
-  {
-    "place_id": "0x3b05a507aabe1f99:0",
-    "name": "KTDC Samudra",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 21:50:03.973249"
   }
 ]
