@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05b90044635397:0",
+    "name": "Pet",
+    "address": "GNP117, GNP117",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 17:00:37.827049"
+  },
+  {
+    "place_id": "0x3b05bb002be11c53:0",
+    "name": "Kavalloor",
+    "address": "GXFQ+M73",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 17:00:36.539160"
+  },
+  {
+    "place_id": "0x3b05ba0229e26823:0",
+    "name": "MVS COMMUNICATIONS",
+    "address": "G2G3+2VJ, Vattiyoorkavu - Kulasekharam Rd",
+    "category": "Cell phone store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 17:00:35.323601"
+  },
+  {
+    "place_id": "0x3b05b9a5c13f58b7:0",
+    "name": "SK Medical Centre, Vattiyoorkavu",
+    "address": "",
+    "category": "Medical clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 17:00:32.951731"
+  },
+  {
     "place_id": "0x3b05b98d3d663ec1:0",
     "name": "Gokulam Eventz",
     "address": "Tharatta Rd",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 22:33:24.823720"
-  },
-  {
-    "place_id": "0x3b05b9005d66cd3b:0",
-    "name": "Royal Thani Nadan Thattu Kada",
-    "address": "GWGF+MCQ, Ulloor - Akkulam Rd",
-    "category": "Indian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 22:33:23.427690"
-  },
-  {
-    "place_id": "0x3b05bbb3dc703449:0",
-    "name": "MALABAR EATS",
-    "address": "SHOP NO.1, MALABAR EATS, Medical College, ROAD, opp. COSMO HOSPITAL",
-    "category": "Coffee shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 22:33:22.132549"
-  },
-  {
-    "place_id": "0x3b05bfa775e0982f:0",
-    "name": "Techside Work Stays - FlexTays Urban Kazhakootam",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 21:57:32.926062"
-  },
-  {
-    "place_id": "0x3b05bf0015775a89:0",
-    "name": "Nivedhiya Ayur Care",
-    "address": "HV9G+G83",
-    "category": "Health consultant",
-    "phone": "+91 80756 26669",
-    "website": null,
-    "discovered_at": "2026-11-26 21:57:31.664606"
   }
 ]
