@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbbb49378149:0",
+    "name": "Chothys Builders Villas in Trivandrum",
+    "address": "T.C. 39/1495(2), Near Kalyan Hospital",
+    "category": "Construction company",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 16:23:48.399955"
+  },
+  {
+    "place_id": "0x3b05b17002e76f9d:0",
+    "name": "Sarangi Builders and Developers",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 16:23:46.959341"
+  },
+  {
     "place_id": "0x3b05b9827a5cabfb:0",
     "name": "Pathmam realtors and builders",
     "address": "FRA - 70, thakaraparamp road, fort",
@@ -8980,23 +8998,5 @@
     "phone": "+91 70255 05967",
     "website": null,
     "discovered_at": "2026-11-26 21:57:30.403904"
-  },
-  {
-    "place_id": "0x3b05e976f5848217:0",
-    "name": "General Traders, Kallambalam",
-    "address": "Opens 7 AM",
-    "category": "Closed",
-    "phone": "+91 88934 14441",
-    "website": null,
-    "discovered_at": "2026-11-26 21:57:29.042199"
-  },
-  {
-    "place_id": "0x3b05b965c908e751:0",
-    "name": "Ammalus home kitchen",
-    "address": "Pra. 21, VP thambi road",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 21:50:11.515384"
   }
 ]
