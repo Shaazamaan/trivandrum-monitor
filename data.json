@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bfd2ab1416f1:0",
+    "name": "Pancake Stories",
+    "address": "opp. Technopark phase 1",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 23:11:11.118125"
+  },
+  {
     "place_id": "0x3b05b158163992f9:0",
     "name": "The phoenix gym for ladies",
     "address": "Opens 5:30 AM",
@@ -8989,14 +8998,5 @@
     "phone": "+91 96337 89508",
     "website": null,
     "discovered_at": "2026-11-27 07:54:57.857591"
-  },
-  {
-    "place_id": "0x3b05e865f106765f:0",
-    "name": "Design Studio",
-    "address": "9446105201, near Aryaz Hotel",
-    "category": "Photography studio",
-    "phone": "9446105201",
-    "website": null,
-    "discovered_at": "2026-11-27 07:54:56.584372"
   }
 ]
