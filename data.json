@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbb81084e0d7:0",
+    "name": "Mobile Zone",
+    "address": "Palayam Service Road",
+    "category": "Cell phone store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 00:00:19.505915"
+  },
+  {
     "place_id": "0x3b05bbbc7bb4a47f:0",
     "name": "Hridhayashanti Ayurveda Health Care Centre",
     "address": "Sankar Ln",
@@ -8989,14 +8998,5 @@
     "phone": "+91 79023 25754",
     "website": null,
     "discovered_at": "2026-11-26 15:58:05.449663"
-  },
-  {
-    "place_id": "0x3b05bbe333deac43:0",
-    "name": "Dianova Laboratories",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 15:43:24.084632"
   }
 ]
