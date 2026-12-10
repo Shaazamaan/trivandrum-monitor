@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbfacf5f792d:0",
+    "name": "Anayara Dental Clinic",
+    "address": "Pettah - Venpalavattom Rd",
+    "category": "Dental clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 04:03:26.624590"
+  },
+  {
     "place_id": "0x3b05bb0cfe261c9d:0",
     "name": "STUDDZ WEDDING STORE",
     "address": "STUDDZ WEDDING STORE, opp. uae embassy",
@@ -8989,14 +8998,5 @@
     "phone": "+91 94971 62005",
     "website": null,
     "discovered_at": "2026-11-26 18:40:29.132363"
-  },
-  {
-    "place_id": "0x3b05cfc399032307:0",
-    "name": "Smile dental care",
-    "address": "P2CH+HP2",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 18:40:27.861907"
   }
 ]
