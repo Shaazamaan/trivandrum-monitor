@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb2d459059dd:0",
+    "name": "Spanish Unisex Salon",
+    "address": "Market jn:Manacaud",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 14:29:01.792168"
+  },
+  {
+    "place_id": "0x3b05bb17dcae1c4b:0",
+    "name": "Ignite fitness kaithamukku",
+    "address": "Punnapuram Rd",
+    "category": "Fitness center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 14:29:00.210038"
+  },
+  {
     "place_id": "0x3b05bef9a9d7e8b9:0",
     "name": "Define Perspective (DP AI Studios)",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": "+91 97448 44966",
     "website": null,
     "discovered_at": "2026-11-26 21:50:10.330755"
-  },
-  {
-    "place_id": "0x3b05e9f66e2c0d23:0",
-    "name": "KSC Trust-Thanal Community Dialysis Center",
-    "address": "P.O, Thalavila, Puthusserimukku",
-    "category": "Medical laboratory",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 21:50:09.106620"
-  },
-  {
-    "place_id": "0x3b05e98046b0466f:0",
-    "name": "Ros Pharmaceuticals",
-    "address": "PQ5C+67Q, Kavalayoor-Kulamuttam Road",
-    "category": "Pharmacy",
-    "phone": "+91 98463 73073",
-    "website": null,
-    "discovered_at": "2026-11-26 21:50:07.603362"
   }
 ]
