@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c015268e0adb:0",
+    "name": "Kantharees",
+    "address": "Opens 11 AM",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 20:07:52.338907"
+  },
+  {
+    "place_id": "0x3b05c1dbd13fec07:0",
+    "name": "KANTHAREES",
+    "address": "Kantharis",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 20:07:51.135951"
+  },
+  {
     "place_id": "0x3b05ef1e81f1ce43:0",
     "name": "Government Yoga & Naturopathic Hospital",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-27 03:23:16.829312"
-  },
-  {
-    "place_id": "0x3b05c460152ec521:0",
-    "name": "Brothers Bakery",
-    "address": "PWQR+J26",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 02:46:46.146462"
-  },
-  {
-    "place_id": "0x3b05af969212c0eb:0",
-    "name": "RSB mobile city",
-    "address": "93XQ+5JC",
-    "category": "Cell phone store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 01:34:38.064696"
   }
 ]
