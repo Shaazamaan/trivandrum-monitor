@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb0a45ea0085:0",
+    "name": "Anantha Padmanabha Tea Stall",
+    "address": "FWJV+5WF",
+    "category": "Eatery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 21:07:01.135852"
+  },
+  {
+    "place_id": "0x3b05bba8751eeac5:0",
+    "name": "AFC Palayam",
+    "address": "G-42, Near SBI ATM Saphalyam shopping complex",
+    "category": "Hamburger restaurant",
+    "phone": "+91 77367 43444",
+    "website": null,
+    "discovered_at": "2026-12-10 21:06:59.707847"
+  },
+  {
     "place_id": "0x3b05bc71d57e8f5b:0",
     "name": "Christuraja Motor Driving School",
     "address": "Opens 7 AM",
@@ -8980,23 +8998,5 @@
     "phone": "+91 75930 00986",
     "website": null,
     "discovered_at": "2026-11-27 04:02:41.578886"
-  },
-  {
-    "place_id": "0x3b05bbb8669cced1:0",
-    "name": "Ambal Coffee & Tea",
-    "address": "GX32+65C, NH 66",
-    "category": "Tea house",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 03:23:19.309516"
-  },
-  {
-    "place_id": "0x3b05ba4ac3b890e7:0",
-    "name": "Amrita IAS Academy",
-    "address": "TC 16, 354, Cotton Hill Rd, near Federal Bank",
-    "category": "Coaching center",
-    "phone": "+91 85890 60000",
-    "website": null,
-    "discovered_at": "2026-11-27 03:23:18.070846"
   }
 ]
