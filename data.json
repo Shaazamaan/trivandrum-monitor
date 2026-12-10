@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c15d729400ff:0",
+    "name": "Pinaki Homoeopathic Pharmacy",
+    "address": "Near bharath Petroleum pump,16th Mile, PO",
+    "category": "Homeopathic pharmacy",
+    "phone": "+91 95677 33098",
+    "website": null,
+    "discovered_at": "2026-12-10 07:14:50.896949"
+  },
+  {
+    "place_id": "0x3b05c77d80dfc799:0",
+    "name": "Santhwanam community pharmacy panavoor",
+    "address": "Kerala Nedumangad",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 07:14:49.678927"
+  },
+  {
     "place_id": "0x3b05b99cddb14af9:0",
     "name": "50Bucksto Private Limited",
     "address": "TC 32/1416, Lekshmi Spareparts Building,Retnalayam, near Akhilam Auditorium",
@@ -8980,23 +8998,5 @@
     "phone": "+91 97445 14889",
     "website": null,
     "discovered_at": "2026-11-26 20:15:36.327431"
-  },
-  {
-    "place_id": "0x3b05bed2515fb5c1:0",
-    "name": "IMB Hospital",
-    "address": "",
-    "category": "Private hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 20:15:35.107866"
-  },
-  {
-    "place_id": "0x3b05becabebaf023:0",
-    "name": "Oral surgeon",
-    "address": "Temple Ln, opposite Oil Mill",
-    "category": "Oral surgeon",
-    "phone": "+91 98475 88933",
-    "website": null,
-    "discovered_at": "2026-11-26 20:15:33.612083"
   }
 ]
