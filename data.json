@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b158163992f9:0",
+    "name": "The phoenix gym for ladies",
+    "address": "Opens 5:30 AM",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 22:56:35.021011"
+  },
+  {
+    "place_id": "0x3b05b156b642a91d:0",
+    "name": "Everfit Gym and Wellness studio",
+    "address": "G267+W48",
+    "category": "Fitness center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 22:56:33.820407"
+  },
+  {
     "place_id": "0x3b05b900638e62f1:0",
     "name": "Jacob P Jabbu Koshy, Partner, T V Harikrishnan & Associates",
     "address": "Polachirackal, KLRA 86, Kailas Ln",
@@ -8980,23 +8998,5 @@
     "phone": "9446105201",
     "website": null,
     "discovered_at": "2026-11-27 07:54:56.584372"
-  },
-  {
-    "place_id": "0x3b05a52380c4b1d7:0",
-    "name": "KALAMKARI BOUTIQUE",
-    "address": "CXFF+M3R, CPWD Rd",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 07:54:53.344676"
-  },
-  {
-    "place_id": "0x3b05a501c696c305:0",
-    "name": "KALAMKARI BOUTIQUE",
-    "address": "KALAMKARI BOUTIQUE, Pachalloor Puthenpally Rd",
-    "category": "Clothing store",
-    "phone": "+91 96564 12736",
-    "website": null,
-    "discovered_at": "2026-11-27 07:54:52.141786"
   }
 ]
