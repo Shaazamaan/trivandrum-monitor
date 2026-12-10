@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05be931df882a7:0",
+    "name": "Janata Clinic",
+    "address": "GVVP+7JM",
+    "category": "Medical clinic",
+    "phone": "+91 92078 85760",
+    "website": null,
+    "discovered_at": "2026-12-10 12:35:46.391017"
+  },
+  {
     "place_id": "0x3b05b118eb69e49f:0",
     "name": "NEOMART",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 21:50:06.443013"
-  },
-  {
-    "place_id": "0x3b05bb004591faed:0",
-    "name": "Naomi Events",
-    "address": "CWRW+57F",
-    "category": "Event planner",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 21:50:05.222804"
   }
 ]
