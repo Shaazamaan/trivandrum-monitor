@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c88980239cdf:0",
+    "name": "ശ്രീ വൃന്ദാവനം ആയുർവേദ ഫാർമസി",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 17:39:11.532783"
+  },
+  {
+    "place_id": "0x3b05c8b312f58ae3:0",
+    "name": "Milagro Wellness General Stores",
+    "address": "M2XG+8CF, Vithura - Palode Rd",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-10 17:39:10.344407"
+  },
+  {
     "place_id": "0x3b0595e846d352c3:0",
     "name": "Dr Baji's dental clinic",
     "address": "Opens 10 AM Fri",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-26 23:31:05.663907"
-  },
-  {
-    "place_id": "0x3b05bd59a5f3f925:0",
-    "name": "The Detour",
-    "address": "",
-    "category": "Eclectic restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 22:33:28.136464"
-  },
-  {
-    "place_id": "0x3b05b9df7908097b:0",
-    "name": "Yummy spot dine in",
-    "address": "Opens 11:30 AM",
-    "category": "Closed",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-26 22:33:26.889724"
   }
 ]
