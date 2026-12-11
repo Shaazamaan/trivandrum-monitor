@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b90013dfb0c7:0",
+    "name": "Oushadhi Ayurveda Outlet",
+    "address": "HX55+9XM",
+    "category": "Pharmacy",
+    "phone": "+91 88486 60257",
+    "website": null,
+    "discovered_at": "2026-12-11 07:04:10.788857"
+  },
+  {
+    "place_id": "0x3b05b96b23e92d9b:0",
+    "name": "METRO MULTISPECIALITY",
+    "address": "Kurisadi Junction",
+    "category": "Dental clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 07:04:09.014761"
+  },
+  {
     "place_id": "0x3b05b9d03f273e9f:0",
     "name": "SUN CITY CENTRE",
     "address": "Third Floor, Kairali Tower, Surya Rd, near Hotel Surya",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-27 15:04:57.819597"
-  },
-  {
-    "place_id": "0x3b05c3abbee53727:0",
-    "name": "priya's cake hut",
-    "address": "Kilimanoor - Alamcode Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 15:04:56.503755"
-  },
-  {
-    "place_id": "0x3b05ebadd88313c7:0",
-    "name": "Phone Hub mobile shop",
-    "address": "MR67+H5R NES Block, Kizhuvilam, opposite Mashjid",
-    "category": "Serviced apartment",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 15:04:55.282431"
   }
 ]
