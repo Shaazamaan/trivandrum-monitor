@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c4931d9d60ad:0",
+    "name": "Zaya de Boutique",
+    "address": "opposite ARS junction",
+    "category": "Boutique",
+    "phone": "+91 62384 76020",
+    "website": null,
+    "discovered_at": "2026-12-11 01:30:30.328304"
+  },
+  {
+    "place_id": "0x3b05b13decb75c17:0",
+    "name": "Whiteline Builders",
+    "address": "Opens 9:30 AM",
+    "category": "Closed",
+    "phone": "+91 97450 98208",
+    "website": null,
+    "discovered_at": "2026-12-11 01:30:27.764639"
+  },
+  {
     "place_id": "0x3b05bb6f5338f70b:0",
     "name": "S Suresh Kumar and Associates",
     "address": "FWRV+M8F",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-27 08:52:04.873471"
-  },
-  {
-    "place_id": "0x3b05ef1595e8a857:0",
-    "name": "CLOUD NINE INSIDE",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 08:52:04.871351"
-  },
-  {
-    "place_id": "0x3b05bb00713e33c5:0",
-    "name": "Bake couture",
-    "address": "Poonthi Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 08:38:08.980508"
   }
 ]
