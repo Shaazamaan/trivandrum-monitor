@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05e9afa3a45bef:0",
+    "name": "Fil Fil Cafe & Restaurant",
+    "address": "Varkala Kallambalam Rd, near Vadasserikonam",
+    "category": "Arab restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 17:18:30.389551"
+  },
+  {
+    "place_id": "0x3b05e7c40d29bb2f:0",
+    "name": "Dr Kamalakshi Eye Clinic",
+    "address": "RQ75+998",
+    "category": "Eye care center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 17:18:29.085942"
+  },
+  {
     "place_id": "0x3b05a505ca262edb:0",
     "name": "Jasmine Bay Restaurant",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 00:12:38.981627"
-  },
-  {
-    "place_id": "0x3b05a5005aa5abdd:0",
-    "name": "Midhun house",
-    "address": "Mulloor P O",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 00:12:37.702906"
-  },
-  {
-    "place_id": "0x3b05a9000c0a6bcb:0",
-    "name": "Sapphiree builders and developers",
-    "address": "Sapphiree Builders & Developers, Kanyakumari NH",
-    "category": "Construction company",
-    "phone": "+91 94974 46646",
-    "website": null,
-    "discovered_at": "2026-11-28 00:05:39.828561"
   }
 ]
