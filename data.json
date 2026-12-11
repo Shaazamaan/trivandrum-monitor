@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e9f856f42aa7:0",
+    "name": "Shiam Fancy",
+    "address": "Palace Rd, opposite private bus stand",
+    "category": "Jeweler",
+    "phone": "+91 95445 78250",
+    "website": null,
+    "discovered_at": "2026-12-11 02:37:59.943422"
+  },
+  {
     "place_id": "0x3b05bbf0b8cf73b9:0",
     "name": "Kochambi's Kitchen",
     "address": "opposite Kallampalli Street",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-27 10:26:36.739791"
-  },
-  {
-    "place_id": "0x3b05e9763462a0c1:0",
-    "name": "Focuz Eye Wear",
-    "address": "+91 80785 11150",
-    "category": "Temporarily closed",
-    "phone": "+91 80785 11150",
-    "website": null,
-    "discovered_at": "2026-11-27 10:26:35.547845"
   }
 ]
