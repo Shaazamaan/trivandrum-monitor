@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb50d2cad69f:0",
+    "name": "lumora dental clinic",
+    "address": "Golf Links Rd",
+    "category": "Dental clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 09:38:52.493937"
+  },
+  {
     "place_id": "0x3b05e7cbeb1057f1:0",
     "name": "SUGARCANE JUCE AND SNOW ICE CREAM",
     "address": "Kattadi Mukku",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-27 17:02:17.342802"
-  },
-  {
-    "place_id": "0x3b05af000ea0a173:0",
-    "name": "Veena Prasanna Designer Studio",
-    "address": "Veena Prasanna Designer Studio, Pallichal - Vizhinjam Rd",
-    "category": "Boutique",
-    "phone": "+91 79075 16226",
-    "website": null,
-    "discovered_at": "2026-11-27 17:02:16.102961"
   }
 ]
