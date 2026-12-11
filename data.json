@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b9a542818363:0",
+    "name": "Cake zone",
+    "address": "Sivam, Chithra Nagar Rd, near cpt",
+    "category": "Cake shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 13:28:38.089647"
+  },
+  {
+    "place_id": "0x3b05bb972b05dd63:0",
+    "name": "Homy & yummy",
+    "address": "Baitul Noor Vadakara nagar, Avra B-27",
+    "category": "Cake shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 13:28:36.571197"
+  },
+  {
     "place_id": "0x3b05bb2df4b68bd3:0",
     "name": "R S ASSOCIATES",
     "address": "THEKKECOTTA JUNCTION, REVATHY BUILDING, Attakulangara - Enchakkal Rd",
@@ -8980,23 +8998,5 @@
     "phone": "+91 62385 19892",
     "website": null,
     "discovered_at": "2026-11-27 18:48:54.124275"
-  },
-  {
-    "place_id": "0x3b05b95e7b5085c7:0",
-    "name": "Jsquare Service",
-    "address": "GWHQ+XG6",
-    "category": "Electronics repair shop",
-    "phone": "+91 93888 88688",
-    "website": null,
-    "discovered_at": "2026-11-27 18:48:52.769798"
-  },
-  {
-    "place_id": "0x3b05c164f58cd033:0",
-    "name": "Pots Park",
-    "address": "THYCAUD, Kesavadasapuram - Venjaramoodu Rd",
-    "category": "Interior Decorator",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 17:44:38.212739"
   }
 ]
