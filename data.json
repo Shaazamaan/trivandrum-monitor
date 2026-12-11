@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05e95595cb6d3f:0",
+    "name": "TECH ZONE (T-like Group)",
+    "address": "Building No 200, Tech Zone, near Govt HSS",
+    "category": "Technology park",
+    "phone": "+91 81293 94224",
+    "website": null,
+    "discovered_at": "2026-12-11 05:14:40.516947"
+  },
+  {
+    "place_id": "0x3b05bb8f82fe8447:0",
+    "name": "Rani's Kitchen",
+    "address": "PRA 132A, Opposite KSEB substation, Punnaykamugal, PO",
+    "category": "Indian takeaway",
+    "phone": "+91 88914 38834",
+    "website": null,
+    "discovered_at": "2026-12-11 05:14:39.261334"
+  },
+  {
     "place_id": "0x3b05bb5e05e814e1:0",
     "name": "Stepford Learning Solutions",
     "address": "Sheelatha Building, Women's College Ln",
@@ -8980,23 +8998,5 @@
     "phone": "+91 87143 95924",
     "website": null,
     "discovered_at": "2026-11-27 15:04:54.058605"
-  },
-  {
-    "place_id": "0x3b05bb0016618ef7:0",
-    "name": "HindLabs",
-    "address": "GW8M+763",
-    "category": "Laboratory",
-    "phone": "+91 91889 25365",
-    "website": null,
-    "discovered_at": "2026-11-27 14:57:54.400933"
-  },
-  {
-    "place_id": "0x3b05bb1b1555550b:0",
-    "name": "AKSHAYA CENTRE",
-    "address": "",
-    "category": "Government office",
-    "phone": "+91 98950 71109",
-    "website": null,
-    "discovered_at": "2026-11-27 14:57:53.210510"
   }
 ]
