@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9d03f273e9f:0",
+    "name": "SUN CITY CENTRE",
+    "address": "Third Floor, Kairali Tower, Surya Rd, near Hotel Surya",
+    "category": "Educational institution",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 05:21:44.758890"
+  },
+  {
     "place_id": "0x3b05e95595cb6d3f:0",
     "name": "TECH ZONE (T-like Group)",
     "address": "Building No 200, Tech Zone, near Govt HSS",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-27 15:04:55.282431"
-  },
-  {
-    "place_id": "0x3b05bb66f345ef4f:0",
-    "name": "ATHUL MEDICALS",
-    "address": "JN",
-    "category": "Pharmacy",
-    "phone": "+91 87143 95924",
-    "website": null,
-    "discovered_at": "2026-11-27 15:04:54.058605"
   }
 ]
