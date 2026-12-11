@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb0bce95fb3d:0",
+    "name": "Nanthika",
+    "address": "FLAT DOOR NUMBER 4, PLAMOOTHIL BUILDINGS, Krishna Vilasam Rd",
+    "category": "Boutique",
+    "phone": "+91 98954 03037",
+    "website": null,
+    "discovered_at": "2026-12-11 01:59:43.317480"
+  },
+  {
+    "place_id": "0x3b05bb9905c69d05:0",
+    "name": "Heaven's Cakes",
+    "address": "River View Garden, MLA Rd",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 01:59:41.921996"
+  },
+  {
     "place_id": "0x3b05e8ecd2850b0f:0",
     "name": "KINGINI FURNITURE & GENERAL STORE",
     "address": "QQ47+6VP, Chemmaruthy Rd - Chavarcode Rd",
@@ -8980,23 +8998,5 @@
     "phone": "+91 94959 58219",
     "website": null,
     "discovered_at": "2026-11-27 09:14:41.940989"
-  },
-  {
-    "place_id": "0x3b05af76fd32fb6f:0",
-    "name": "FACT Fertilizer Plant",
-    "address": "92WF+7WF",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 09:14:40.654303"
-  },
-  {
-    "place_id": "0x3b05af2af8f10785:0",
-    "name": "Divine Opticals",
-    "address": "9353+XJ8",
-    "category": "Eye care center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 09:14:39.416902"
   }
 ]
