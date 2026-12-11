@@ -1,5 +1,50 @@
 [
   {
+    "place_id": "0x3b05bb87a68cb1af:0",
+    "name": "Golden Elegance Spa & Wellness Center",
+    "address": "NH Bypass Service Rd, near Ananthapuri Hospital Parking",
+    "category": "Spa",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 15:22:20.669394"
+  },
+  {
+    "place_id": "0x3b05bb50b36b199f:0",
+    "name": "TONI&GUY",
+    "address": "Shop 39A, near International Airport Road",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 15:22:19.420677"
+  },
+  {
+    "place_id": "0x3b05bbddc691deab:0",
+    "name": "Imperial Ladies Fitness Club",
+    "address": "NRA 183A, near Soundarya Apartments",
+    "category": "Fitness center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 15:22:18.181508"
+  },
+  {
+    "place_id": "0x3b05bb0ffd2e9b9d:0",
+    "name": "Captain Lakshmi park open gym",
+    "address": "GX55+M2",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 15:22:16.820386"
+  },
+  {
+    "place_id": "0x3b05bb673658fd09:0",
+    "name": "POPPINS FANCY PALAYAM",
+    "address": "Near, Ganapathy Temple Rd, opposite Palayam Market Road, near palayam juma masjid",
+    "category": "Gift shop",
+    "phone": "+91 89218 58272",
+    "website": null,
+    "discovered_at": "2026-12-11 15:22:15.566734"
+  },
+  {
     "place_id": "0x3b05ba31a6a54e19:0",
     "name": "City Medicals",
     "address": "",
@@ -8953,50 +8998,5 @@
     "phone": "+91 99460 01408",
     "website": null,
     "discovered_at": "2026-11-27 21:42:07.183678"
-  },
-  {
-    "place_id": "0x3b05bf00411bf5fd:0",
-    "name": "Bold n Beauty",
-    "address": "SREERAGAM Building, Palace Nagar",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 20:30:23.963312"
-  },
-  {
-    "place_id": "0x3b05bfd4902ccb83:0",
-    "name": "ABS LOUNGE UNISEX SALON",
-    "address": "near saji hospital",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 20:30:22.628424"
-  },
-  {
-    "place_id": "0x3b05dd4a15318e93:0",
-    "name": "Akshaya E Centre - Aadhaar Seva Kendra",
-    "address": "",
-    "category": "Government office",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 20:08:59.874379"
-  },
-  {
-    "place_id": "0x3b05c325edd329fb:0",
-    "name": "Queen Beauty Parlour & Stitching Centre",
-    "address": "near devi opticals.LS plaza.junction",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 20:08:58.369622"
-  },
-  {
-    "place_id": "0x3b05c3ca10b1357d:0",
-    "name": "Store Hub Mobiles",
-    "address": "QVCJ+2MC",
-    "category": "Cell phone store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 20:08:57.093810"
   }
 ]
