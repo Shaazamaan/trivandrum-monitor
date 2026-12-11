@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05abf049de0555:0",
+    "name": "Malabar Cafe",
+    "address": "opposite TNSTC Bus stand",
+    "category": "Tea store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 21:37:06.283980"
+  },
+  {
     "place_id": "0x3b05ef419428d71d:0",
     "name": "S.M TRADERS",
     "address": "PPX8+G46, near Central Bank of india",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 01:24:25.033065"
-  },
-  {
-    "place_id": "0x3b05e9b9f0478929:0",
-    "name": "K M THAMPI & SONS TRADING",
-    "address": "opposite Juma Masjid, kallambalam",
-    "category": "Paint store",
-    "phone": "+91 96332 23443",
-    "website": null,
-    "discovered_at": "2026-11-28 01:24:23.328370"
   }
 ]
