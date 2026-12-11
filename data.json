@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b7a687aae633:0",
+    "name": "Charummoodu Thattukada",
+    "address": "Charummoodu",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 18:31:45.743398"
+  },
+  {
     "place_id": "0x3b05bbdadcedd6b3:0",
     "name": "Tooth Fairy DENTAL CLINIC",
     "address": "+91 471 231 5701",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 00:26:34.047617"
-  },
-  {
-    "place_id": "0x3b05bf9083c8cfb1:0",
-    "name": "Mamas parcel counter",
-    "address": "HVM8+623, Kazhakoottam - Thaikod Road, Junction",
-    "category": "Indian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 00:26:32.856498"
   }
 ]
