@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb004582a141:0",
+    "name": "Wow! Momo",
+    "address": "Ward No 73, Ground Floor",
+    "category": "Momo restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 11:07:16.154096"
+  },
+  {
     "place_id": "0x3b05bb50d2cad69f:0",
     "name": "lumora dental clinic",
     "address": "Golf Links Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-27 17:02:18.629637"
-  },
-  {
-    "place_id": "0x3b05bda4f530367b:0",
-    "name": "Parassery Academy",
-    "address": "FWV8+4GF, Unnamed Road",
-    "category": "Education center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 17:02:17.342802"
   }
 ]
