@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bd566c06c355:0",
+    "name": "MARLBORO CAFE (MC)",
+    "address": "shangumugham domestic, Airport Rd, near aerobay (hotel",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 21:58:59.367950"
+  },
+  {
     "place_id": "0x3b05abf049de0555:0",
     "name": "Malabar Cafe",
     "address": "opposite TNSTC Bus stand",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 01:24:26.391462"
-  },
-  {
-    "place_id": "0x3b05bfd24357b621:0",
-    "name": "ARM ROYAL BIRIYANI - VETTUROAD,KAZHAKKOOTTAM",
-    "address": "",
-    "category": "Biryani restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 01:24:25.033065"
   }
 ]
