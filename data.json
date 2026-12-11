@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbdb17b0ad4f:0",
+    "name": "Trivandrum gem testing lab",
+    "address": "Sreekariyam - Aakkulam Rd, opp. Water authority",
+    "category": "Gemologist",
+    "phone": "+91 86061 40565",
+    "website": null,
+    "discovered_at": "2026-12-11 23:21:00.096842"
+  },
+  {
+    "place_id": "0x3b05b957e4a58ad3:0",
+    "name": "Accu Check",
+    "address": "Medical College Ulloor Rd",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 23:20:58.706394"
+  },
+  {
     "place_id": "0x3b05b932773436e3:0",
     "name": "J.P. MEDICALS",
     "address": "HW4C+HQV",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 01:46:12.533020"
-  },
-  {
-    "place_id": "0x3b05bef91de4bf35:0",
-    "name": "Kumar Tiffin Centre",
-    "address": "",
-    "category": "Tiffin center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 01:24:28.732427"
-  },
-  {
-    "place_id": "0x3b05bf4c5886765f:0",
-    "name": "Sheela Home Food and Hostel",
-    "address": "Sheela Home Food & Hostel, Mukkolakkal, Kazhakkoottam, po",
-    "category": "Student dormitory",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 01:24:27.579180"
   }
 ]
