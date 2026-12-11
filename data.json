@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bb5e05e814e1:0",
+    "name": "Stepford Learning Solutions",
+    "address": "Sheelatha Building, Women's College Ln",
+    "category": "Education center",
+    "phone": "+91 87144 17538",
+    "website": null,
+    "discovered_at": "2026-12-11 04:36:18.072642"
+  },
+  {
+    "place_id": "0x3b05bbb0d6aa0da5:0",
+    "name": "Keltron Knowledge Centre",
+    "address": "",
+    "category": "Education center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 04:36:16.920569"
+  },
+  {
+    "place_id": "0x3b05ba34cadd231f:0",
+    "name": "JEEVANAM Dr vasundhara's Naturopathy and Yoga Therapy Health Clinic",
+    "address": "",
+    "category": "Medical Center",
+    "phone": "+91 94970 81881",
+    "website": null,
+    "discovered_at": "2026-12-11 04:36:15.346661"
+  },
+  {
+    "place_id": "0x3b05bbd4daaaaaab:0",
+    "name": "Gangothri",
+    "address": "B-12",
+    "category": "Corporate office",
+    "phone": "+91 85939 73000",
+    "website": null,
+    "discovered_at": "2026-12-11 04:36:13.976193"
+  },
+  {
     "place_id": "0x3b05e90060092b99:0",
     "name": "Magic momos kallambalam",
     "address": "Kaduvapalli-Karavaram Rd",
@@ -8962,41 +8998,5 @@
     "phone": "+91 98950 71109",
     "website": null,
     "discovered_at": "2026-11-27 14:57:53.210510"
-  },
-  {
-    "place_id": "0x3b05bbe43cbaebb3:0",
-    "name": "KALADY JANASAHAYA KENDRAM",
-    "address": "Killippalam - Kalady Bund Rd",
-    "category": "Computer networking service",
-    "phone": "+91 97472 91885",
-    "website": null,
-    "discovered_at": "2026-11-27 14:57:52.022632"
-  },
-  {
-    "place_id": "0x3b05bb8fd2dcfc15:0",
-    "name": "Hi-Win Furniture",
-    "address": "FXJ4+M8X",
-    "category": "Furniture store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 14:57:50.872561"
-  },
-  {
-    "place_id": "0x3b05bb10e7aebaed:0",
-    "name": "M-ART FURNITURE TRIVANDRUM",
-    "address": "FXJ5+GG7, above Axis Bank",
-    "category": "Furniture store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 14:57:49.736361"
-  },
-  {
-    "place_id": "0x3b05bbb351db1b8d:0",
-    "name": "RV Furnishings",
-    "address": "Closes 10 PM",
-    "category": "Open",
-    "phone": "+91 98470 57482",
-    "website": null,
-    "discovered_at": "2026-11-27 14:57:48.545566"
   }
 ]
