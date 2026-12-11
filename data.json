@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb06f153e26f:0",
+    "name": "Tomato's Bakes and Grills",
+    "address": "",
+    "category": "Eclectic restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 07:18:56.055444"
+  },
+  {
     "place_id": "0x3b05b90013dfb0c7:0",
     "name": "Oushadhi Ayurveda Outlet",
     "address": "HX55+9XM",
@@ -8989,14 +8998,5 @@
     "phone": "+91 97461 63608",
     "website": null,
     "discovered_at": "2026-11-27 15:34:30.269161"
-  },
-  {
-    "place_id": "0x3b05c39aa3b1a669:0",
-    "name": "Gazania Ladieswear",
-    "address": "near Private Busstand",
-    "category": "Women's clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 15:04:57.819597"
   }
 ]
