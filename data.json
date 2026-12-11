@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b932773436e3:0",
+    "name": "J.P. MEDICALS",
+    "address": "HW4C+HQV",
+    "category": "Pharmacy",
+    "phone": "+91 96457 02225",
+    "website": null,
+    "discovered_at": "2026-12-11 22:43:29.050241"
+  },
+  {
     "place_id": "0x3b05bd566c06c355:0",
     "name": "MARLBORO CAFE (MC)",
     "address": "shangumugham domestic, Airport Rd, near aerobay (hotel",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 01:24:27.579180"
-  },
-  {
-    "place_id": "0x3b05bfd2187c2fa5:0",
-    "name": "Malibu Club cafe",
-    "address": "By pass road, opposite to Infosys Medanada",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 01:24:26.391462"
   }
 ]
