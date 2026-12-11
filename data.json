@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ba31a6a54e19:0",
+    "name": "City Medicals",
+    "address": "",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 15:11:03.457484"
+  },
+  {
     "place_id": "0x3b05bfde70027a33:0",
     "name": "Wild Betta",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-27 20:08:57.093810"
-  },
-  {
-    "place_id": "0x3b05c325824a9315:0",
-    "name": "Vrundhavan Medicals",
-    "address": "QVCJ+26W",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 20:08:55.831673"
   }
 ]
