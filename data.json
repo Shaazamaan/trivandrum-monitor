@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05c1f9fdf64557:0",
+    "name": "Rose beautyparlour",
+    "address": "",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 03:44:01.825244"
+  },
+  {
+    "place_id": "0x3b05bb007d7ca1a3:0",
+    "name": "Break Time Restro Cafe-Thirumala",
+    "address": "",
+    "category": "Arab restaurant",
+    "phone": "+91 70122 22143",
+    "website": null,
+    "discovered_at": "2026-12-11 03:44:00.636301"
+  },
+  {
+    "place_id": "0x3b05bfb25693995d:0",
+    "name": "Indian Coffee House, Kariyavattom campus",
+    "address": "HV8Q+955, Canteen, Karyavattom Main Campus, Salem - Kochi Hwy",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 03:43:59.458495"
+  },
+  {
+    "place_id": "0x3b05ebc0d8ac6c5d:0",
+    "name": "Sastha's Bakery",
+    "address": "MQQW+M78, Mananakku-Kollampuzha-Attingal Rd",
+    "category": "Coffee shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 03:43:58.201654"
+  },
+  {
     "place_id": "0x3b05b99b74bb358f:0",
     "name": "Mangal platina",
     "address": "GXQC+WGF, N V NAGAR",
@@ -8962,41 +8998,5 @@
     "phone": "+91 79944 07163",
     "website": null,
     "discovered_at": "2026-11-27 14:06:38.461929"
-  },
-  {
-    "place_id": "0x3b05ba4d56fd7a07:0",
-    "name": "Nikunjam Estates",
-    "address": "",
-    "category": "Apartment complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 14:06:36.507260"
-  },
-  {
-    "place_id": "0x3b05e9c9e28745a3:0",
-    "name": "Aami’s women’s fashion and lifestyle",
-    "address": "Palachira, Varkala Kallambalam Rd",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 13:50:58.788879"
-  },
-  {
-    "place_id": "0x3b05e9e612f45397:0",
-    "name": "Ddrc agilus Diagnostics chennancodu , Kerala.",
-    "address": "Varkala Kallambalam Rd, near akshaya centre",
-    "category": "Diagnostic center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 13:50:56.464131"
-  },
-  {
-    "place_id": "0x3b05bbf0791eaaef:0",
-    "name": "Divya Medicals",
-    "address": "Junction, Medical College, PO",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-27 13:06:08.565052"
   }
 ]
