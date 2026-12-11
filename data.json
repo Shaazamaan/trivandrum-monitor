@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ef672e0e2571:0",
+    "name": "Bay Leaf Cafe",
+    "address": "Kunnuvila Temple Road, N Cliff Rd",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-11 23:36:13.163349"
+  },
+  {
     "place_id": "0x3b05bbdb17b0ad4f:0",
     "name": "Trivandrum gem testing lab",
     "address": "Sreekariyam - Aakkulam Rd, opp. Water authority",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 01:46:13.828518"
-  },
-  {
-    "place_id": "0x3b05bbd767df8b41:0",
-    "name": "Anugraha",
-    "address": "GXC5+777",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 01:46:12.533020"
   }
 ]
