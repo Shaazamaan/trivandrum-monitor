@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b969e3ced4bd:0",
+    "name": "dr mirza hussain",
+    "address": "Pipeline Rd",
+    "category": "Skin care clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 09:11:05.137280"
+  },
+  {
+    "place_id": "0x3b05bbdeedd1ec89:0",
+    "name": "Secret Hues Ayurvedic Skin and Hair care clinic",
+    "address": "First Floor, JNWA H1, 1, H St",
+    "category": "Skin care clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 09:11:03.927650"
+  },
+  {
     "place_id": "0x3b05bbe074b98405:0",
     "name": "Sree Agasthya Clinical Laboratory And Research Centre",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 05:47:54.332220"
-  },
-  {
-    "place_id": "0x3b05c46826dbd423:0",
-    "name": "Vidyasagar Mithirmala",
-    "address": "PWHR+39P, Kallara Muthuvila Road",
-    "category": "Association / Organization",
-    "phone": "+91 94472 45634",
-    "website": null,
-    "discovered_at": "2026-11-28 05:11:44.601235"
-  },
-  {
-    "place_id": "0x3b05b193f043fed9:0",
-    "name": "VISMAYA SUPER MARKET",
-    "address": "Krishnapuram - Neermankuzhy Rd",
-    "category": "Supermarket",
-    "phone": "+91 94000 43782",
-    "website": null,
-    "discovered_at": "2026-11-28 05:11:43.380150"
   }
 ]
