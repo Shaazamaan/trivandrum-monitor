@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b1002276cb5f:0",
+    "name": "Hindlabs Malayinkeezh",
+    "address": "F2QQ+X3G",
+    "category": "Laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 00:06:26.540763"
+  },
+  {
     "place_id": "0x3b05ef672e0e2571:0",
     "name": "Bay Leaf Cafe",
     "address": "Kunnuvila Temple Road, N Cliff Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 01:46:15.030577"
-  },
-  {
-    "place_id": "0x3b05bb0073d04b33:0",
-    "name": "Kowdiar Trivandrum",
-    "address": "9/72, Golf Links Rd",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 01:46:13.828518"
   }
 ]
