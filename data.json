@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbdc2816c433:0",
+    "name": "Karthika Supermarket",
+    "address": "GW9V+XWQ, Pattom - Kowdiar Rd",
+    "category": "Supermarket",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 01:28:01.577655"
+  },
+  {
+    "place_id": "0x3b05bbd447a08eff:0",
+    "name": "Andoor Homes @ Bigis Enclave",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 94470 52437",
+    "website": null,
+    "discovered_at": "2026-12-12 01:28:00.217669"
+  },
+  {
     "place_id": "0x3b05ba0310ae8711:0",
     "name": "SIVA BEAUTY SALON",
     "address": "Kodunganoor, Kundamankadavu Vattiyoorkavu Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 02:52:29.637320"
-  },
-  {
-    "place_id": "0x3b05b169c8c3463d:0",
-    "name": "Kattakkada Government Hospital",
-    "address": "",
-    "category": "Government hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 02:52:28.377587"
-  },
-  {
-    "place_id": "0x3b080926ecd61caf:0",
-    "name": "KICHUZZ BAKES",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 02:30:44.778023"
   }
 ]
