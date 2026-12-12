@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b977c41a2273:0",
+    "name": "Fitness Spot",
+    "address": "",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 11:11:49.824579"
+  },
+  {
     "place_id": "0x3b05b9003fccb44d:0",
     "name": "Aadaminte kitchen",
     "address": "GXHQ+WRJ High School Junction, Mannarakonam - Thoppumukku Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 06:01:53.640222"
-  },
-  {
-    "place_id": "0x3b05bb007cb5f98b:0",
-    "name": "Adv. Nemom Mohan",
-    "address": "Anugraha, Plankalamukku, Pappanamcode Malayinkeezhu Rd",
-    "category": "Housing development",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 05:47:55.627023"
   }
 ]
