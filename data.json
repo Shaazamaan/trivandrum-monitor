@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ad552a3d97e5:0",
+    "name": "VISMAYA BAKERY VELLARADA",
+    "address": "Parassala Road",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 07:44:32.656072"
+  },
+  {
     "place_id": "0x3b05bb542ac1b79b:0",
     "name": "Taste Magic",
     "address": "Kairali Nagar, KNRA 17, Akshara Veedi",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 05:11:40.512427"
-  },
-  {
-    "place_id": "0x3b05bb9e97877c3b:0",
-    "name": "Simona Wellness Spa",
-    "address": "Ayurveda College, SB Square, West St",
-    "category": "Health spa",
-    "phone": "+91 87147 35559",
-    "website": null,
-    "discovered_at": "2026-11-28 04:26:17.009905"
   }
 ]
