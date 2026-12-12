@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb6bfa793c37:0",
+    "name": "Archana Associates",
+    "address": "Kedaram Nagar, behind Cosmopolitan Hospital",
+    "category": "Pharmaceutical products wholesaler",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 21:39:40.494719"
+  },
+  {
+    "place_id": "0x3b05bba5280c3237:0",
+    "name": "Its Tuition Centre",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 21:39:39.137850"
+  },
+  {
     "place_id": "0x3b05e9003ea649d1:0",
     "name": "Viswas community pharmacy",
     "address": "PP8V+GCQ",
@@ -8980,23 +8998,5 @@
     "phone": "+91 85908 37904",
     "website": null,
     "discovered_at": "2026-11-28 13:53:13.150606"
-  },
-  {
-    "place_id": "0x3b05c30e94ff8d83:0",
-    "name": "Treoo Mens Salon",
-    "address": "MC Rd, opp. CANARA BANK",
-    "category": "Barber shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 13:38:56.364798"
-  },
-  {
-    "place_id": "0x3b05c100388e02c1:0",
-    "name": "Boho chic",
-    "address": "JW92+M8V",
-    "category": "Women's clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 13:02:42.681289"
   }
 ]
