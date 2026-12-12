@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bb91400586af:0",
+    "name": "Kuts and Curls Unisex Salon",
+    "address": "",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 04:27:03.988682"
+  },
+  {
+    "place_id": "0x3b05bb0989fd718b:0",
+    "name": "She & Me",
+    "address": "Fathima Building, near Bank of Baroda",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 04:27:02.722424"
+  },
+  {
+    "place_id": "0x3b05bba77b784a93:0",
+    "name": "ANU HOMEE SHOP",
+    "address": "Closes 8:30 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 04:27:01.418584"
+  },
+  {
     "place_id": "0x3b05bbc67fadd349:0",
     "name": "Kairali Ayurvedic Health Spa",
     "address": "GX52+P27 Mascot Square, KTDC Mascot Hotel, Muscot Hotel, PMG Rd",
@@ -8971,32 +8998,5 @@
     "phone": "+91 94460 82222",
     "website": null,
     "discovered_at": "2026-11-28 04:18:43.393090"
-  },
-  {
-    "place_id": "0x3b05bb5c846fe91f:0",
-    "name": "HLL Dental Clinic",
-    "address": "FXQ5+X3X, Mettukada",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 04:04:09.329809"
-  },
-  {
-    "place_id": "0x3b05c3a80888a031:0",
-    "name": "K C Auto Spa",
-    "address": "347a, Kc Buildings, Pulimath, Trivandrum - Kilimanoor Rd",
-    "category": "Car wash",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 03:35:10.184251"
-  },
-  {
-    "place_id": "0x3b05c15c0354ca19:0",
-    "name": "CHIKCHIN BAKERY",
-    "address": "Pothencode Kazhakkuttam, Kesavadasapuram - Venjaramoodu Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 02:59:39.829942"
   }
 ]
