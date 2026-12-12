@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9003fccb44d:0",
+    "name": "Aadaminte kitchen",
+    "address": "GXHQ+WRJ High School Junction, Mannarakonam - Thoppumukku Rd",
+    "category": "Kerala restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 10:28:38.220043"
+  },
+  {
     "place_id": "0x3b05b969e3ced4bd:0",
     "name": "dr mirza hussain",
     "address": "Pipeline Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 05:47:55.627023"
-  },
-  {
-    "place_id": "0x3b05bd075f397c47:0",
-    "name": "Ardram Nyayavila medicals",
-    "address": "Monvila, market, beside manvila",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 05:47:54.332220"
   }
 ]
