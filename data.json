@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05ba0310ae8711:0",
+    "name": "SIVA BEAUTY SALON",
+    "address": "Kodunganoor, Kundamankadavu Vattiyoorkavu Rd",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 00:21:05.227458"
+  },
+  {
+    "place_id": "0x3b05bb5c15276e0f:0",
+    "name": "Eye Looks Makeover Studio",
+    "address": "Opens 10 AM",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 00:21:03.915207"
+  },
+  {
     "place_id": "0x3b05b1002276cb5f:0",
     "name": "Hindlabs Malayinkeezh",
     "address": "F2QQ+X3G",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 02:30:44.778023"
-  },
-  {
-    "place_id": "0x3b05bbc9c0cdcae7:0",
-    "name": "Aadcons Infra Projects",
-    "address": "Jawahar Nagar Rd",
-    "category": "Construction company",
-    "phone": "+91 97782 86600",
-    "website": null,
-    "discovered_at": "2026-11-28 01:46:16.457787"
-  },
-  {
-    "place_id": "0x3b05bbd791de1e65:0",
-    "name": "Thalikunnil Home Decor",
-    "address": "GXF3+HC6",
-    "category": "Construction company",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 01:46:15.030577"
   }
 ]
