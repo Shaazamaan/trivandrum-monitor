@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05ab001edfd469:0",
+    "name": "Dr. Babu Basheet (ENT)",
+    "address": "85R3+G4Q",
+    "category": "Otolaryngologist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 15:21:32.854626"
+  },
+  {
+    "place_id": "0x3b05b16a7df2259f:0",
+    "name": "Varna Agency",
+    "address": "College Rd",
+    "category": "Cell phone store",
+    "phone": "+91 97454 86071",
+    "website": null,
+    "discovered_at": "2026-12-12 15:21:31.452362"
+  },
+  {
     "place_id": "0x3b05efc5d4a87e85:0",
     "name": "drreshmakaiaayurveda",
     "address": "Chandra Vilasam, near Guest House",
@@ -8980,23 +8998,5 @@
     "phone": "+91 97785 09918",
     "website": null,
     "discovered_at": "2026-11-28 08:49:35.641013"
-  },
-  {
-    "place_id": "0x3b05b0cb201a989b:0",
-    "name": "Laurie Baker Centre For Habitat Studies",
-    "address": "Nooliyode Rd",
-    "category": "Non-profit organization",
-    "phone": "+91 94460 47114",
-    "website": null,
-    "discovered_at": "2026-11-28 07:52:11.424183"
-  },
-  {
-    "place_id": "0x3b05b1350b59b3f9:0",
-    "name": "Nandhanam Travels",
-    "address": "Manappuram - Kuzhumam, Kunnumpuram Rd",
-    "category": "Travel agency",
-    "phone": "+91 85901 87275",
-    "website": null,
-    "discovered_at": "2026-11-28 07:52:10.185228"
   }
 ]
