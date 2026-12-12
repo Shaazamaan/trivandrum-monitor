@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb000dc065a1:0",
+    "name": "Zayka: The Juice Spot",
+    "address": "GXGQ+3VQ, Vattiyoorkkav Puliyarakkonam Rd",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-12 18:02:28.170618"
+  },
+  {
     "place_id": "0x3b05bbccdb21fc69:0",
     "name": "Juicy Park",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 10:08:50.543024"
-  },
-  {
-    "place_id": "0x3b05bbf243a29907:0",
-    "name": "LeadIAS Academy Trivandrum",
-    "address": "",
-    "category": "Coaching center",
-    "phone": "+91 94471 05105",
-    "website": null,
-    "discovered_at": "2026-11-28 09:32:59.250848"
   }
 ]
