@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbdddc25c527:0",
+    "name": "Niram Atelier",
+    "address": "Press Rd",
+    "category": "Architectural designer",
+    "phone": "+91 73564 72678",
+    "website": null,
+    "discovered_at": "2026-12-13 10:34:59.176259"
+  },
+  {
     "place_id": "0x3b05bb39a6cad5b9:0",
     "name": "Prabhus Dental Clinic & Implant Centre",
     "address": "Panchami",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 15:28:16.065850"
-  },
-  {
-    "place_id": "0x3b05b98199dbefd5:0",
-    "name": "Puliyancode",
-    "address": "HWQ9+3G3, Pothencode - Powdikonam Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:14.771196"
   }
 ]
