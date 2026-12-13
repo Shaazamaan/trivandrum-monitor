@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb39a6cad5b9:0",
+    "name": "Prabhus Dental Clinic & Implant Centre",
+    "address": "Panchami",
+    "category": "Dental clinic",
+    "phone": "+91 92495 52116",
+    "website": null,
+    "discovered_at": "2026-12-13 10:24:35.726990"
+  },
+  {
+    "place_id": "0x3b05bb006440c8fd:0",
+    "name": "Kowdiar Manor.. Jawahar nagar road. Kowiar",
+    "address": "GX87+RXR, Jawahar Nagar Rd",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 10:24:34.428992"
+  },
+  {
     "place_id": "0x3b05bb87b57cee1f:0",
     "name": "Mookambika Dental Care",
     "address": "Closes 5 PM",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 15:28:14.771196"
-  },
-  {
-    "place_id": "0x3b05c1eddedd0365:0",
-    "name": "KILITHATIL BAKERY AND STORES 480",
-    "address": "SHOP NO 111/480 Kilithatil Bakers Koithoorkonam Near EV UPS SCHOOL KOITHOORKONAM, Mangalapuram Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:13.368707"
-  },
-  {
-    "place_id": "0x3b05bf5db6f116ad:0",
-    "name": "Lekshmi bakery",
-    "address": "JV3X+42F, Sreekariyam - Pothencode Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:12.046625"
   }
 ]
