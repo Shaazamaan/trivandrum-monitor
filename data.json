@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbc25d522afb:0",
+    "name": "Sunrise Dental Clinic",
+    "address": "TC 79, 2153 No23D, NH Bypass, opposite Muttathara cooperative bank",
+    "category": "Dental clinic",
+    "phone": "+91 91488 70063",
+    "website": null,
+    "discovered_at": "2026-12-13 09:18:54.845585"
+  },
+  {
+    "place_id": "0x3b05b942b1970c1f:0",
+    "name": "jk sweets & Bakers",
+    "address": "Closes 10 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 09:18:53.619011"
+  },
+  {
     "place_id": "0x3b05bb4fda10c407:0",
     "name": "Dr Arshad's Centre for Cardiology and Dermatology",
     "address": "Tc 22, 1993, Sasthamangalam Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 15:28:09.578558"
-  },
-  {
-    "place_id": "0x3b05c0a4a81f7031:0",
-    "name": "Golden Pets & Aquarium",
-    "address": "JWC2+289, Nedumangad Road",
-    "category": "Pet store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:08.307799"
-  },
-  {
-    "place_id": "0x3b05bb65d50494a5:0",
-    "name": "ZOLUTIONZ COACHING CLASSES",
-    "address": "1st floor, FX9M+V4P chithira Towers, opposite Canara Bank",
-    "category": "Educational institution",
-    "phone": "+91 90206 44437",
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:06.942448"
   }
 ]
