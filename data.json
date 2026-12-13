@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb00304bd9a1:0",
+    "name": "Pattom",
+    "address": "PMRAA/19, Mangannoorkonam Ln",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 15:26:57.053267"
+  },
+  {
+    "place_id": "0x3b05bb48b92b9d0b:0",
+    "name": "VIGNESWARA A1 TRAVELS",
+    "address": "TC 25, MANI TOWER MODEL SCHOOL JUNCTION, VIGNESWARA TRAVELS, 1088, opp. HOTEL HYCINTH East",
+    "category": "Travel agency",
+    "phone": "+91 94964 54830",
+    "website": null,
+    "discovered_at": "2026-12-13 15:26:55.562161"
+  },
+  {
     "place_id": "0x3b05beb8d395f07f:0",
     "name": "Gopakumar Maths Tuition - Trivandrum",
     "address": "Trivandrum",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 16:18:06.890786"
-  },
-  {
-    "place_id": "0x3b05c9002510f359:0",
-    "name": "Achutty chennanpara",
-    "address": "M35J+R84, Thiruvananthapuram - Ponmudi Rd",
-    "category": "Housing development",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 16:18:05.677703"
-  },
-  {
-    "place_id": "0x3b05bb004f8bf45f:0",
-    "name": "SHELL DESIGNER BOUTIQUE",
-    "address": "FWGP+XH8, Subash Nagar Road",
-    "category": "Boutique",
-    "phone": "+91 70129 11598",
-    "website": null,
-    "discovered_at": "2026-11-28 15:49:29.262596"
   }
 ]
