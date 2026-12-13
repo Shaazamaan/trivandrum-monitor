@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb8fae392f8b:0",
+    "name": "Mena Super Bazar",
+    "address": "Ali Tower, Ambalathara",
+    "category": "Supermarket",
+    "phone": "+91 99463 13512",
+    "website": null,
+    "discovered_at": "2026-12-13 17:08:55.911739"
+  },
+  {
     "place_id": "0x3b05bb03a7a88817:0",
     "name": "SQUADS GYM",
     "address": "opp. GG HOSPITAL",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 16:18:24.803445"
-  },
-  {
-    "place_id": "0x3b05cf6b9f52d5f1:0",
-    "name": "VAAMIZZ EDUCATION HUB",
-    "address": "SYMPHONY",
-    "category": "Education center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 16:18:23.587887"
   }
 ]
