@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb090b4d72a7:0",
+    "name": "Taj juz piyo",
+    "address": "FWHX+V93, Attakkulangara - Killippalam Bypass Rd",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 05:31:38.369944"
+  },
+  {
+    "place_id": "0x3b05bbb85bfec5af:0",
+    "name": "Bollywood Fancy",
+    "address": "Shop No. G 13, Saphallyam Complex",
+    "category": "Cosmetics store",
+    "phone": "+91 94461 77760",
+    "website": null,
+    "discovered_at": "2026-12-13 05:31:37.115551"
+  },
+  {
     "place_id": "0x3b05dd6dde4aee6f:0",
     "name": "AFSAL SALAM Physiotherapist(,B.P.T, M.P.T(ortho), M.I.A.F.T,CCT, CCDN, CCCT, CIASTM)",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": "+91 81296 15332",
     "website": null,
     "discovered_at": "2026-11-28 15:27:59.084507"
-  },
-  {
-    "place_id": "0x3b05ab5e1ab74963:0",
-    "name": "UDAYA ELECTRICALS PARASSALA",
-    "address": "",
-    "category": "Electronics store",
-    "phone": "+91 98952 85042",
-    "website": null,
-    "discovered_at": "2026-11-28 15:27:57.883820"
-  },
-  {
-    "place_id": "0x3b05ab3480860ce1:0",
-    "name": "Varsha V S",
-    "address": "Mobile City",
-    "category": "Cell phone store",
-    "phone": "+91 81118 94003",
-    "website": null,
-    "discovered_at": "2026-11-28 15:27:56.683673"
   }
 ]
