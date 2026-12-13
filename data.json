@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b399dceded13:0",
+    "name": "Neethi Medical Store",
+    "address": "F4W6+H4R, Chaikulam Rd",
+    "category": "Medical supply store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 19:06:49.369989"
+  },
+  {
     "place_id": "0x3b05af5564fd92fd:0",
     "name": "Agasthya Ayurveda Garden",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 16:18:30.883983"
-  },
-  {
-    "place_id": "0x3b05ce51e3b36289:0",
-    "name": "Mankayam Waterfalls",
-    "address": "",
-    "category": "Tourist attraction",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 16:18:29.681051"
   }
 ]
