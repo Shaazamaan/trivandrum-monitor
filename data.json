@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05beb5d408a375:0",
+    "name": "Loyola College of Social Sciences Sreekariyam",
+    "address": "",
+    "category": "College",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 10:56:23.902290"
+  },
+  {
+    "place_id": "0x3b05becb047f49b3:0",
+    "name": "ARTECH Alliance",
+    "address": "",
+    "category": "Apartment building",
+    "phone": "+91 98475 44211",
+    "website": null,
+    "discovered_at": "2026-12-13 10:56:22.646717"
+  },
+  {
     "place_id": "0x3b05bbdddc25c527:0",
     "name": "Niram Atelier",
     "address": "Press Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 15:28:18.517278"
-  },
-  {
-    "place_id": "0x3b05c1815c6071cd:0",
-    "name": "ALANKAR FRUITS & BAKERY",
-    "address": "JWC2+8GC",
-    "category": "Supermarket",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:17.281587"
-  },
-  {
-    "place_id": "0x3b05bf7bffb398ed:0",
-    "name": "RAMEZ BAKERS",
-    "address": "JV3H+96R, Pothencode - Pallippuram Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:16.065850"
   }
 ]
