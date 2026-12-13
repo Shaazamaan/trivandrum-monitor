@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb1184499617:0",
+    "name": "MY NAME BAKERY",
+    "address": "Juma Masjid, junction, near central",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 06:52:11.147424"
+  },
+  {
     "place_id": "0x3b05ebfac5cdefb9:0",
     "name": "Physiotherapy center & Ayurvedics",
     "address": "Old beverage building",
@@ -8989,14 +8998,5 @@
     "phone": "+91 95260 00515",
     "website": null,
     "discovered_at": "2026-11-28 15:28:01.777529"
-  },
-  {
-    "place_id": "0x3b05ad2d75bb2a43:0",
-    "name": "VADAKKETHIL MARKETING",
-    "address": "C57R+QP2, Parassala Vellarada Rd",
-    "category": "Grocery store",
-    "phone": "+91 81119 57474",
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:00.506385"
   }
 ]
