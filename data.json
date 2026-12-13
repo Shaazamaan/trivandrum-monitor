@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9001443c4bb:0",
+    "name": "Rubicon Mansions",
+    "address": "Rubicon Mansions, Medical College Ulloor Rd",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 23:29:07.393557"
+  },
+  {
     "place_id": "0x3b05bbce0a3f70bb:0",
     "name": "Third Wave Coffee - Terminal 2 Departure Trivandrum Airport",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 17:45:26.996053"
-  },
-  {
-    "place_id": "0x3b05af4c62425cbb:0",
-    "name": "Anandhu Hotel",
-    "address": "925H+V3G, Poovar - Vizhinjam Rd",
-    "category": "Kerala restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 17:45:25.690985"
   }
 ]
