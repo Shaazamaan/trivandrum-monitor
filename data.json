@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c17edd2ae531:0",
+    "name": "Star Supermarket",
+    "address": "JRXR+HV2",
+    "category": "Grocery store",
+    "phone": "+91 95399 82738",
+    "website": null,
+    "discovered_at": "2026-12-13 19:49:45.336394"
+  },
+  {
     "place_id": "0x3b05b900385b5587:0",
     "name": "Gopakumar S",
     "address": "KGRA E15, chempuvila veedu, kodunganoor, po, Vattiyoorkavu - Kulasekharam Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 16:47:33.049411"
-  },
-  {
-    "place_id": "0x3b05be91059e4ddd:0",
-    "name": "Aswalekshmi Ayurveda Clinic",
-    "address": "GVPP+XRF",
-    "category": "Alternative medicine practitioner",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 16:25:51.114543"
   }
 ]
