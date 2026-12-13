@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb007594dd5f:0",
+    "name": "Trivandrum Cafe",
+    "address": "FXX3+H2Q",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 02:57:35.902711"
+  },
+  {
+    "place_id": "0x3b05bb00669a67b1:0",
+    "name": "Anna cafe",
+    "address": "FWWW+FWF, GPO Ln",
+    "category": "Tiffin center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 02:57:34.572347"
+  },
+  {
     "place_id": "0x3b05c9115ae1e2eb:0",
     "name": "കൃഷ്ണ ജുവലറി വർക്സ്",
     "address": "M3FF+J6Q, Vithura - Palode Rd",
@@ -8980,23 +8998,5 @@
     "phone": "+91 73565 86220",
     "website": null,
     "discovered_at": "2026-11-28 15:27:54.196061"
-  },
-  {
-    "place_id": "0x3b05ab738fa646d3:0",
-    "name": "San Computers",
-    "address": "NH47",
-    "category": "Computer accessories store",
-    "phone": "+91 98953 83225",
-    "website": null,
-    "discovered_at": "2026-11-28 15:27:52.914182"
-  },
-  {
-    "place_id": "0x3b05ab7361ae4163:0",
-    "name": "Smart Tailoring Shop",
-    "address": "Temple Rd",
-    "category": "Tailor",
-    "phone": "+91 95263 93519",
-    "website": null,
-    "discovered_at": "2026-11-28 15:27:51.647183"
   }
 ]
