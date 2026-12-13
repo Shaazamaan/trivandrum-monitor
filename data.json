@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbce0a3f70bb:0",
+    "name": "Third Wave Coffee - Terminal 2 Departure Trivandrum Airport",
+    "address": "",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 23:21:43.171207"
+  },
+  {
     "place_id": "0x3b05bf38237bbadf:0",
     "name": "Bioproducts And Diagnostics Pvt Ltd",
     "address": "IDP 22 And 23 Manvila",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 17:45:25.690985"
-  },
-  {
-    "place_id": "0x3b05a904ba6da80b:0",
-    "name": "Ayush Ayurveda NHM PHC Poovar",
-    "address": "near to bhasuram fuels",
-    "category": "Government office",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 17:45:24.398255"
   }
 ]
