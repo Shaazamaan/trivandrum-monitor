@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05ad00666be88d:0",
+    "name": "NEW VISION EYE CARE",
+    "address": "Bright Tower, SM CSI, 7/99/4, Medical College Rd",
+    "category": "Eye care center",
+    "phone": "+91 82704 07292",
+    "website": null,
+    "discovered_at": "2026-12-13 14:06:15.788441"
+  },
+  {
+    "place_id": "0x3b05b100251565ab:0",
+    "name": "Luxe look unisex salon",
+    "address": "Luxe look unisex salon, bus stop, Velloorkonam - Chennivila Rd",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 14:06:14.501311"
+  },
+  {
+    "place_id": "0x3b05b169816ad22d:0",
+    "name": "Barber unisex Hair Style and Spa",
+    "address": "8 PM",
+    "category": "Closes soon",
+    "phone": "+91 81299 13779",
+    "website": null,
+    "discovered_at": "2026-12-13 14:06:13.292138"
+  },
+  {
     "place_id": "0x3b05bbb7f8d82b7b:0",
     "name": "CENTRE FOR MATHS",
     "address": "Gourisham Kuzhivila jn, ookode, vellayani, tvm 20, opposite thrinetra yoga centre, near rajyasooryam auditorium",
@@ -8971,32 +8998,5 @@
     "phone": "+91 94959 00242",
     "website": null,
     "discovered_at": "2026-11-28 15:28:26.620242"
-  },
-  {
-    "place_id": "0x3b05c0a33d4c4fcd:0",
-    "name": "Sobha Textiles",
-    "address": "JV9X+MGR",
-    "category": "Clothing store",
-    "phone": "+91 90480 84666",
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:25.422760"
-  },
-  {
-    "place_id": "0x3b05c15fb6ae5d35:0",
-    "name": "Golden bazar pothencode",
-    "address": "Closes 10 PM",
-    "category": "Open",
-    "phone": "+91 89215 95337",
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:24.242151"
-  },
-  {
-    "place_id": "0x3b05c7337f5c0641:0",
-    "name": "JUICIX",
-    "address": "Closes 12 AM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:22.908352"
   }
 ]
