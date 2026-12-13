@@ -1,5 +1,59 @@
 [
   {
+    "place_id": "0x3b05beb8d395f07f:0",
+    "name": "Gopakumar Maths Tuition - Trivandrum",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 94466 56565",
+    "website": null,
+    "discovered_at": "2026-12-13 15:19:41.414229"
+  },
+  {
+    "place_id": "0x3b05bf7a1819156b:0",
+    "name": "Genix Tuition Centre",
+    "address": "GVHP+VF8, Pullukad Rd",
+    "category": "Middle school",
+    "phone": "+91 97455 04215",
+    "website": null,
+    "discovered_at": "2026-12-13 15:19:40.197725"
+  },
+  {
+    "place_id": "0x3b05bfffca61b5b9:0",
+    "name": "DIVINE Tuition Center",
+    "address": "Manshi road, post, near KK 12",
+    "category": "Education center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-13 15:19:38.953730"
+  },
+  {
+    "place_id": "0x3b05bb10815dfc85:0",
+    "name": "Ajith Academy",
+    "address": "TC 6/1766(2), Ajith Academy",
+    "category": "Education center",
+    "phone": "+91 89213 45557",
+    "website": null,
+    "discovered_at": "2026-12-13 15:19:37.703040"
+  },
+  {
+    "place_id": "0x3b05bbdc22c10b5f:0",
+    "name": "Score Academy",
+    "address": "1st Floor, TC 4/2260, Bhagat Singh Nagar Rd, near College of Engineering CET",
+    "category": "Educational institution",
+    "phone": "+91 98959 75777",
+    "website": null,
+    "discovered_at": "2026-12-13 15:19:36.459770"
+  },
+  {
+    "place_id": "0x3b05bf1bb8eed8ff:0",
+    "name": "ASB Training Hub (ASBTH) - SAP Training Provider & SAP Server Access",
+    "address": "+91 87147 73304",
+    "category": "Open 24 hours",
+    "phone": "+91 87147 73304",
+    "website": null,
+    "discovered_at": "2026-12-13 15:19:35.135860"
+  },
+  {
     "place_id": "0x3b05bba40acc487b:0",
     "name": "Sawa mobile phone sales and service",
     "address": "Closes 10:30 PM",
@@ -8944,59 +8998,5 @@
     "phone": "+91 70129 11598",
     "website": null,
     "discovered_at": "2026-11-28 15:49:29.262596"
-  },
-  {
-    "place_id": "0x3b05bfe35e01eb87:0",
-    "name": "PLAYSTORE",
-    "address": "PLAYSTORE FANCY STORE",
-    "category": "Boutique",
-    "phone": "+91 97785 50400",
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:36.574586"
-  },
-  {
-    "place_id": "0x3b05c10000b5a7c3:0",
-    "name": "Bebe Fancy Pothencode",
-    "address": "JV9W+JMW",
-    "category": "Gift shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:35.186225"
-  },
-  {
-    "place_id": "0x3b05c19f3bde1659:0",
-    "name": "Abaya Souk & Fashion",
-    "address": "Kazhakoottam - Kilimanoor Road, NH Bypass Service Rd, opp. HK Cinemas",
-    "category": "Dress store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:33.960930"
-  },
-  {
-    "place_id": "0x3b05bf1c44f9b8dd:0",
-    "name": "Revathi Garments",
-    "address": "P O, Ayirooppara, Pothencode",
-    "category": "Clothing store",
-    "phone": "+91 77360 42640",
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:32.712791"
-  },
-  {
-    "place_id": "0x3b05c1fc3ec75eb7:0",
-    "name": "Babyhug",
-    "address": "Door numbers 332-C, NAIZ TOWER",
-    "category": "Baby store",
-    "phone": "+91 87939 62800",
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:31.446361"
-  },
-  {
-    "place_id": "0x3b05c154d5ec5195:0",
-    "name": "TRINAVA",
-    "address": "Medayil Building, Mangalapuram Rd",
-    "category": "Clothing store",
-    "phone": "+91 91885 94806",
-    "website": null,
-    "discovered_at": "2026-11-28 15:28:30.217935"
   }
 ]
