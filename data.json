@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c19758c65ee9:0",
+    "name": "HELIX UNISEX SALON & FAMILY SALON",
+    "address": "MANGALAPURAM, ROAD",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 03:23:40.172460"
+  },
+  {
     "place_id": "0x3b05b9a6c21959bd:0",
     "name": "Delish",
     "address": "Closes 10 PM",
@@ -8989,14 +8998,5 @@
     "phone": "+91 81290 10101",
     "website": null,
     "discovered_at": "2026-11-28 18:07:09.145083"
-  },
-  {
-    "place_id": "0x3b05bb004cf5a9b7:0",
-    "name": "Capt Ravi",
-    "address": "H1, Vattiyoorkavu - Kulasekharam Rd",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 18:07:07.906621"
   }
 ]
