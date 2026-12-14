@@ -1,5 +1,68 @@
 [
   {
+    "place_id": "0x3b05b1c075c4c849:0",
+    "name": "MEC Fitness",
+    "address": "",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 10:19:48.760212"
+  },
+  {
+    "place_id": "0x3b05b7035522467f:0",
+    "name": "The Gladiator Gym",
+    "address": "Akshaya E-Centre Building, 3rd Floor, Paruthippally, Road",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 10:19:47.620488"
+  },
+  {
+    "place_id": "0x3b05b750aa03a7ed:0",
+    "name": "Vigour fitness LADIES ONLY GYM",
+    "address": "Closes 10 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 10:19:46.445678"
+  },
+  {
+    "place_id": "0x3b05b14c675a2f4f:0",
+    "name": "Wholphin Gym",
+    "address": "F2RP+3M5, Malayinkeezhu - Ooruttambalam Rd",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 10:19:45.308057"
+  },
+  {
+    "place_id": "0x3b05b10030153997:0",
+    "name": "MY GYM FITNESS STUDIO (BRANCH 3) @MALAYANKEEZH",
+    "address": "Padmini complex, Malayinkeezhu - Ooruttambalam Rd",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 10:19:44.076889"
+  },
+  {
+    "place_id": "0x3b05b163d0983dc7:0",
+    "name": "Olympians Fight Club",
+    "address": "K.P 4/311-A, near swaram layam cinemas",
+    "category": "Martial arts school",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 10:19:42.122421"
+  },
+  {
+    "place_id": "0x3b05b1e798165333:0",
+    "name": "Samanwaya Yoga Fitness Studio",
+    "address": "Closes 7:30 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 10:19:40.917125"
+  },
+  {
     "place_id": "0x3b05e9f0c43c1ff1:0",
     "name": "Guru Builders",
     "address": "MRX7+J2V, Market Rd",
@@ -8935,68 +8998,5 @@
     "phone": "+91 94002 44756",
     "website": null,
     "discovered_at": "2026-11-28 22:45:07.699015"
-  },
-  {
-    "place_id": "0x3b05bec94da1883f:0",
-    "name": "JK DRESS MAKERS",
-    "address": "HW26+8JX, Aakkulam Rd",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 22:09:42.792333"
-  },
-  {
-    "place_id": "0x3b05bfe70000ee03:0",
-    "name": "Shree Devi Medicals",
-    "address": "",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 22:02:32.795745"
-  },
-  {
-    "place_id": "0x3b05bba84b311093:0",
-    "name": "Ammus Juice Shop",
-    "address": "FXM4+P65",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 21:55:41.092365"
-  },
-  {
-    "place_id": "0x3b05a5bfa37955fb:0",
-    "name": "Vizhinjam Port Working Men Hostel , Office Space for Rent",
-    "address": "Krishnamangalam, TC 64/1486, Vellar Junction",
-    "category": "Student dormitory",
-    "phone": "+91 98468 69009",
-    "website": null,
-    "discovered_at": "2026-11-28 20:07:36.329891"
-  },
-  {
-    "place_id": "0x3b05a527d8a53245:0",
-    "name": "Noorani Ayurveda Multi Speciality Hospital",
-    "address": "Sree Bhadra Nagar Rd",
-    "category": "Private hospital",
-    "phone": "+91 91429 14133",
-    "website": null,
-    "discovered_at": "2026-11-28 20:07:35.063427"
-  },
-  {
-    "place_id": "0x3b05ba2ec64b26c5:0",
-    "name": "Cordon Sreevalsam",
-    "address": "",
-    "category": "Construction company",
-    "phone": "+91 81570 72222",
-    "website": null,
-    "discovered_at": "2026-11-28 20:07:33.786595"
-  },
-  {
-    "place_id": "0x3b05ef863bedbb13:0",
-    "name": "Gods plan car rentals varkala",
-    "address": "+91 95266 21422",
-    "category": "Open 24 hours",
-    "phone": "+91 95266 21422",
-    "website": null,
-    "discovered_at": "2026-11-28 19:53:48.700676"
   }
 ]
