@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb0072334001:0",
+    "name": "Devi Bhavan,Nemom",
+    "address": "F233+7J7, Trivandrum - Nagercoil Hwy",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 10:48:32.837957"
+  },
+  {
+    "place_id": "0x3b05b141ae4b5e6b:0",
+    "name": "Oracle Infratech",
+    "address": "",
+    "category": "Construction company",
+    "phone": "+91 94468 88147",
+    "website": null,
+    "discovered_at": "2026-12-14 10:48:31.449711"
+  },
+  {
     "place_id": "0x3b05ab71e00b4545:0",
     "name": "MedoniX DIAGNOSTIC CENTRE",
     "address": "85W5+CXF, Parassala Vellarada Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 23:20:21.077754"
-  },
-  {
-    "place_id": "0x3b05acee591d749d:0",
-    "name": "CALIN'S PHYSIOTHERAPY & REHABILITATION CENTRE",
-    "address": "95Q7+Q3W, Amaravila-Karakonam Rd",
-    "category": "Medical clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 23:20:19.474265"
-  },
-  {
-    "place_id": "0x3b05bb00023c1021:0",
-    "name": "PalmWorld Juice",
-    "address": "GX9F+386, Sasthamangalam - Pipinmoodu Rd",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 23:06:07.429994"
   }
 ]
