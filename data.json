@@ -1,5 +1,50 @@
 [
   {
+    "place_id": "0x3b05bb2e6a163e87:0",
+    "name": "Parka Homes",
+    "address": "TC-25/3299, 2ND FLOOR, KOWDIAR P.O, SN Towers",
+    "category": "Construction company",
+    "phone": "+91 97478 61166",
+    "website": null,
+    "discovered_at": "2026-12-14 20:02:05.711348"
+  },
+  {
+    "place_id": "0x3b05b994d8f0cf65:0",
+    "name": "BRITFORT",
+    "address": "2nd floor, Veena Tower , Ambalamukku",
+    "category": "Educational institution",
+    "phone": "+91 97477 31444",
+    "website": null,
+    "discovered_at": "2026-12-14 20:02:03.985136"
+  },
+  {
+    "place_id": "0x3b05bb00725e8911:0",
+    "name": "Eye/Opthalmic department",
+    "address": "GX6F+VXR",
+    "category": "Eye care center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 20:02:02.661713"
+  },
+  {
+    "place_id": "0x3b05b9742f6f582d:0",
+    "name": "Dr. Thomas Kuttikandathil Chacko",
+    "address": "opp. Police Station",
+    "category": "Ophthalmologist",
+    "phone": "+91 80890 73298",
+    "website": null,
+    "discovered_at": "2026-12-14 20:02:01.435980"
+  },
+  {
+    "place_id": "0x3b05bbd04414e8cf:0",
+    "name": "RELCON PLAZA",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 20:02:00.120213"
+  },
+  {
     "place_id": "0x3b05bb7769c7dcf5:0",
     "name": "S.R. Cashews",
     "address": "Trivandrum Bakery Palayam Rd, near Arya Nivas",
@@ -8953,50 +8998,5 @@
     "phone": "+91 91274 48745",
     "website": null,
     "discovered_at": "2026-11-29 03:38:35.344021"
-  },
-  {
-    "place_id": "0x3b05a55bb0e641ad:0",
-    "name": "Network mobile",
-    "address": "Opens 10 AM",
-    "category": "Closed",
-    "phone": "+91 81130 95731",
-    "website": null,
-    "discovered_at": "2026-11-29 03:31:27.872589"
-  },
-  {
-    "place_id": "0x3b05af73ddb412f1:0",
-    "name": "Karunya Medicals",
-    "address": "92WF+2GP, Uchakkada - Nellimoodu Rd",
-    "category": "Pharmacy",
-    "phone": "+91 93874 64113",
-    "website": null,
-    "discovered_at": "2026-11-29 03:31:26.624631"
-  },
-  {
-    "place_id": "0x3b05b921da04c55b:0",
-    "name": "Ahaba mens studio",
-    "address": "Vallikode junction",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 03:31:25.391165"
-  },
-  {
-    "place_id": "0x3b05b91c54f63b2b:0",
-    "name": "Ajitha's Orange Makeover lounge",
-    "address": "ksrtc complex, Surya Rd",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 03:31:24.181407"
-  },
-  {
-    "place_id": "0x3b05b8042023677b:0",
-    "name": "niyon gents beutyparlour",
-    "address": "salthram Jungtion",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 03:31:22.936852"
   }
 ]
