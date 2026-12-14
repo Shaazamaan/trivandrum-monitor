@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ea56ffd02731:0",
+    "name": "Purple Beauty Spa",
+    "address": "MQ2Q+P97, Kadakom Rd",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 21:52:06.992114"
+  },
+  {
     "place_id": "0x3b05bf53743ca4f9:0",
     "name": "Salsa",
     "address": "GWX5+V4X, Sreekaryam - Kulathoor Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 03:45:51.450338"
-  },
-  {
-    "place_id": "0x3b05bb5281234a2f:0",
-    "name": "I.M.E Engineering Academy",
-    "address": "",
-    "category": "College",
-    "phone": "+91 85907 02090",
-    "website": null,
-    "discovered_at": "2026-11-29 03:38:36.608314"
   }
 ]
