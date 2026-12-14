@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c9a5d9a79157:0",
+    "name": "Alnoor Bakers",
+    "address": "M339+6XP, Thottumukku",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 11:10:14.808884"
+  },
+  {
     "place_id": "0x3b05bb0072334001:0",
     "name": "Devi Bhavan,Nemom",
     "address": "F233+7J7, Trivandrum - Nagercoil Hwy",
@@ -8989,14 +8998,5 @@
     "phone": "+91 90617 97226",
     "website": null,
     "discovered_at": "2026-11-28 23:20:22.376080"
-  },
-  {
-    "place_id": "0x3b05bc71c02ef0d7:0",
-    "name": "All Saints' Medicals",
-    "address": "",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 23:20:21.077754"
   }
 ]
