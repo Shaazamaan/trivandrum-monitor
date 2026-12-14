@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bba7cb9ed1c7:0",
+    "name": "Hotel Neyyattinkara",
+    "address": "Power House Rd, Near CP Sons",
+    "category": "Seafood restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 02:18:31.747915"
+  },
+  {
     "place_id": "0x3b05b9188f145fab:0",
     "name": "S&S ACCOUNT TAX CONSULTANT",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": "+91 98952 09825",
     "website": null,
     "discovered_at": "2026-11-28 18:07:06.723561"
-  },
-  {
-    "place_id": "0x3b05bb293b37c35d:0",
-    "name": "Spice and Crumb",
-    "address": "Opens 10 AM Mon",
-    "category": "Closed",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 18:07:05.440986"
   }
 ]
