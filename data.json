@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bba02487f82b:0",
+    "name": "Hindustan Shopping Bazar(Nighty Mela)",
+    "address": "",
+    "category": "Clothing store",
+    "phone": "+91 98473 67753",
+    "website": null,
+    "discovered_at": "2026-12-14 04:23:53.635863"
+  },
+  {
     "place_id": "0x3b05c19758c65ee9:0",
     "name": "HELIX UNISEX SALON & FAMILY SALON",
     "address": "MANGALAPURAM, ROAD",
@@ -8989,14 +8998,5 @@
     "phone": "+91 95448 54490",
     "website": null,
     "discovered_at": "2026-11-28 18:07:10.796518"
-  },
-  {
-    "place_id": "0x3b05bb6aa00ace61:0",
-    "name": "Aroma High Bloom",
-    "address": "",
-    "category": "Apartment building",
-    "phone": "+91 81290 10101",
-    "website": null,
-    "discovered_at": "2026-11-28 18:07:09.145083"
   }
 ]
