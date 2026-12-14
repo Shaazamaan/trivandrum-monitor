@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9a6c21959bd:0",
+    "name": "Delish",
+    "address": "Closes 10 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 03:16:09.100269"
+  },
+  {
     "place_id": "0x3b05bba7cb9ed1c7:0",
     "name": "Hotel Neyyattinkara",
     "address": "Power House Rd, Near CP Sons",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 18:07:07.906621"
-  },
-  {
-    "place_id": "0x3b05b9f25028bcfd:0",
-    "name": "KENT SPORTS SHOPEE",
-    "address": "+91 98952 09825",
-    "category": "Permanently closed",
-    "phone": "+91 98952 09825",
-    "website": null,
-    "discovered_at": "2026-11-28 18:07:06.723561"
   }
 ]
