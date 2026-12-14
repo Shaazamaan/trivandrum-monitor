@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e7004bf4bbd7:0",
+    "name": "Zeus Gym",
+    "address": "Aaradhana, factory junction",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 08:48:10.870406"
+  },
+  {
     "place_id": "0x3b05c381b61ded6b:0",
     "name": "CADPOINT KILIMANOOR",
     "address": "pazhayakunnumel MR building",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-28 19:46:40.551336"
-  },
-  {
-    "place_id": "0x3b05e8103fd1d443:0",
-    "name": "DANN PHARMACEUTICALS & SURGICALS",
-    "address": "QR87+Q5X, Kottalamukku",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-28 18:49:41.432141"
   }
 ]
