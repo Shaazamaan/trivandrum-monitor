@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c19ae2b3b2b9:0",
+    "name": "Care Dental Clinic",
+    "address": "Chempoor Jn, 726, SH 47",
+    "category": "Hospital",
+    "phone": "+91 91096 32621",
+    "website": null,
+    "discovered_at": "2026-12-14 22:15:19.605962"
+  },
+  {
     "place_id": "0x3b05ea56ffd02731:0",
     "name": "Purple Beauty Spa",
     "address": "MQ2Q+P97, Kadakom Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 89730 16706",
     "website": null,
     "discovered_at": "2026-11-29 03:45:52.644937"
-  },
-  {
-    "place_id": "0x3b05add00910da19:0",
-    "name": "Viswas community pharmacy, karakonam",
-    "address": "Closes 9:30 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 03:45:51.450338"
   }
 ]
