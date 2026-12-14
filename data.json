@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb7769c7dcf5:0",
+    "name": "S.R. Cashews",
+    "address": "Trivandrum Bakery Palayam Rd, near Arya Nivas",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 19:54:52.185207"
+  },
+  {
     "place_id": "0x3b05bfbb2851042b:0",
     "name": "Ayurveda panchakarma center",
     "address": "TC 98, 3094(1",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 03:31:22.936852"
-  },
-  {
-    "place_id": "0x3b05c8434b30a221:0",
-    "name": "Thekkummoottil Store",
-    "address": "Thekkummoodu Junction",
-    "category": "Grocery store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 03:31:21.667863"
   }
 ]
