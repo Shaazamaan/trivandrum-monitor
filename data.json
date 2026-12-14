@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bf81ad5c993b:0",
+    "name": "Smartpoint",
+    "address": "Smartpoint Educational Institute",
+    "category": "Private tutor",
+    "phone": "+91 99958 41573",
+    "website": null,
+    "discovered_at": "2026-12-14 16:55:19.898924"
+  },
+  {
+    "place_id": "0x3b05bf00705db0f7:0",
+    "name": "Bellora Dental Studio",
+    "address": "HVVQ+P43, Kazhakoottam - Thaikod Rd",
+    "category": "Dental clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-14 16:55:18.581033"
+  },
+  {
     "place_id": "0x3b05bb244aff6473:0",
     "name": "Event by moonlight",
     "address": "Punnakkamugal",
@@ -8980,23 +8998,5 @@
     "phone": "+91 88916 71232",
     "website": null,
     "discovered_at": "2026-11-29 02:55:19.331236"
-  },
-  {
-    "place_id": "0x3b05bef6d78fe913:0",
-    "name": "The Brickhouse Oven",
-    "address": "",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 02:18:56.502899"
-  },
-  {
-    "place_id": "0x3b05bfe14cb66055:0",
-    "name": "Juice o clock",
-    "address": "Technopark Trivandrum",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 02:18:55.264519"
   }
 ]
