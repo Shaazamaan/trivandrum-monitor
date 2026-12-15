@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b16ae813fa65:0",
+    "name": "KSRTC Kattakada Bus Depot",
+    "address": "",
+    "category": "Bus station",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 18:36:02.137362"
+  },
+  {
+    "place_id": "0x3b05b100290f5ecf:0",
+    "name": "Janaushadhi medical store, kattakode",
+    "address": "G37G+P37, Vilappilsala Malappanamcode Kattakkada Rd",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 18:36:00.147216"
+  },
+  {
     "place_id": "0x3b05b0f4889bfbad:0",
     "name": "LaBhAm SuPeR BaZaAr",
     "address": "F2QM+VQM",
@@ -8980,23 +8998,5 @@
     "phone": "+91 90370 39037",
     "website": null,
     "discovered_at": "2026-11-29 18:56:11.669138"
-  },
-  {
-    "place_id": "0x3b05efad9804744b:0",
-    "name": "Sweet stories varkala",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:10.409123"
-  },
-  {
-    "place_id": "0x3b05efb23edaf027:0",
-    "name": "Zostel Varkala",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 81296 26800",
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:09.154943"
   }
 ]
