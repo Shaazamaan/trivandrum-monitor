@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b0f4889bfbad:0",
+    "name": "LaBhAm SuPeR BaZaAr",
+    "address": "F2QM+VQM",
+    "category": "Discount supermarket",
+    "phone": "+91 97444 97344",
+    "website": null,
+    "discovered_at": "2026-12-15 18:28:46.761719"
+  },
+  {
+    "place_id": "0x3b05a5c4aaf03671:0",
+    "name": "Juice Land",
+    "address": "opposite Vijaya bank",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 18:28:45.309681"
+  },
+  {
+    "place_id": "0x3b05a524fed88ef5:0",
+    "name": "Juice tree",
+    "address": "9XMR+RH5, Vizhinjam Harbour Rd",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 18:28:43.997786"
+  },
+  {
     "place_id": "0x3b05bb8b4fce72f1:0",
     "name": "Sahakari Race Plus",
     "address": "Second floor, Axis Tower, SS Kovil Rd",
@@ -8971,32 +8998,5 @@
     "phone": "+91 81296 26800",
     "website": null,
     "discovered_at": "2026-11-29 18:56:09.154943"
-  },
-  {
-    "place_id": "0x3b05ef22c3d68851:0",
-    "name": "VIDYA Holidays (Varkala)",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 99951 06615",
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:07.982410"
-  },
-  {
-    "place_id": "0x3b05ef004b097611:0",
-    "name": "Faris",
-    "address": "PACHAMAMA HOME STAY, 28-257, near LVUPS School",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:06.642123"
-  },
-  {
-    "place_id": "0x3b05e938f4963471:0",
-    "name": "CHUNKZ JCB earthworks varkala",
-    "address": "PP8R+27X p o, ChunkzJCB vettoor",
-    "category": "Earth works company",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:05.438752"
   }
 ]
