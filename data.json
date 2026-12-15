@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbba93085085:0",
+    "name": "JUICE STICK",
+    "address": "ALSA BUILDING",
+    "category": "Restaurant",
+    "phone": "+91 94953 28546",
+    "website": null,
+    "discovered_at": "2026-12-15 02:45:55.822077"
+  },
+  {
     "place_id": "0x3b05bddd7eb921cf:0",
     "name": "Ponnu's Kitchen",
     "address": "bypass, near Athens motors",
@@ -8989,14 +8998,5 @@
     "phone": "+91 97468 89792",
     "website": null,
     "discovered_at": "2026-11-29 04:14:08.575632"
-  },
-  {
-    "place_id": "0x3b05bb090d38a3b3:0",
-    "name": "K Supreme Fashion Jewellery",
-    "address": "",
-    "category": "Jewelry store",
-    "phone": "+91 81389 99003",
-    "website": null,
-    "discovered_at": "2026-11-29 04:14:07.397964"
   }
 ]
