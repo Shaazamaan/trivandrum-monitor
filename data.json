@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05eed528fa6ca9:0",
+    "name": "Sk Fancy & Gift Center",
+    "address": "Varkala Kallambalam Rd",
+    "category": "Novelty store",
+    "phone": "+91 79024 68657",
+    "website": null,
+    "discovered_at": "2026-12-15 14:10:54.832194"
+  },
+  {
+    "place_id": "0x3b05cf6a0d85583d:0",
+    "name": "Mumthas Medicals",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 14:10:53.444574"
+  },
+  {
     "place_id": "0x3b05bfce9dc9cc6f:0",
     "name": "Ethereal Unisex salon",
     "address": "AnjanaBuilding, Near Infosys Gate 2, PO",
@@ -8980,23 +8998,5 @@
     "phone": "+91 85477 22144",
     "website": null,
     "discovered_at": "2026-11-29 13:06:21.755821"
-  },
-  {
-    "place_id": "0x3b05bb006f2d4a03:0",
-    "name": "Sparkle dental clinic",
-    "address": "",
-    "category": "Dental clinic",
-    "phone": "+91 88482 21500",
-    "website": null,
-    "discovered_at": "2026-11-29 13:06:20.497450"
-  },
-  {
-    "place_id": "0x3b05bf8cfe8b0a99:0",
-    "name": "Dr.Geetha Home clinic",
-    "address": "HRHX+H2W",
-    "category": "Occupational medical physician",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 12:59:31.417309"
   }
 ]
