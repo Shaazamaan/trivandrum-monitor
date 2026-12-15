@@ -1,5 +1,50 @@
 [
   {
+    "place_id": "0x3b05ae6a02e78d81:0",
+    "name": "B S Bakery",
+    "address": "C39J+222 66KV SubStation, Neyyattinkara, 1, Neyyattinkara Kattakkada Rd, Near CSI church",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 15:27:51.526252"
+  },
+  {
+    "place_id": "0x3b05afadbfcdd4ff:0",
+    "name": "ATHARVA PARAMBARYA VAIDYASHALA",
+    "address": "Atharva Parambarya Vaidyashala",
+    "category": "Ayurvedic clinic",
+    "phone": "+91 62821 40869",
+    "website": null,
+    "discovered_at": "2026-12-15 15:27:50.127129"
+  },
+  {
+    "place_id": "0x3b05aef400000001:0",
+    "name": "FAIZAL KHAN",
+    "address": "",
+    "category": "Social worker",
+    "phone": "+91 94471 23944",
+    "website": null,
+    "discovered_at": "2026-12-15 15:27:48.726756"
+  },
+  {
+    "place_id": "0x3b05afc97ca59b25:0",
+    "name": "Vimukthi Deaddiction Centre GH Neyyattinkara",
+    "address": "",
+    "category": "Hospital department",
+    "phone": "+91 62386 00247",
+    "website": null,
+    "discovered_at": "2026-12-15 15:27:47.436429"
+  },
+  {
+    "place_id": "0x3b05ae5cec67446f:0",
+    "name": "Government Homeo Hospital Neyyattinkara Municipality",
+    "address": "",
+    "category": "Hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 15:27:46.143050"
+  },
+  {
     "place_id": "0x3b05bb2d97a6ba7b:0",
     "name": "Label Iza",
     "address": "Akashvani road, opp. Hindi Prachar Sabha",
@@ -8953,50 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 16:23:29.965345"
-  },
-  {
-    "place_id": "0x3b05ef1acb10cb35:0",
-    "name": "Frosty'S Creamery Cafe",
-    "address": "Helipad, Varkala, Beach",
-    "category": "Ice cream shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 16:23:28.775297"
-  },
-  {
-    "place_id": "0x3b05bbb1a80fa46b:0",
-    "name": "Vibrant Tuition and evening study centre",
-    "address": "",
-    "category": "Studying center",
-    "phone": "+91 94954 92018",
-    "website": null,
-    "discovered_at": "2026-11-29 15:16:38.443643"
-  },
-  {
-    "place_id": "0x3b05a5d38f665817:0",
-    "name": "AMK Supermarket",
-    "address": "Government Hospital Road",
-    "category": "Grocery store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 14:11:59.159828"
-  },
-  {
-    "place_id": "0x3b05a596e8866409:0",
-    "name": "Little Triveni Super Store",
-    "address": "9XMR+JH7",
-    "category": "Supermarket",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 14:11:57.909689"
-  },
-  {
-    "place_id": "0x3b05ef06288dfa15:0",
-    "name": "Olive Greenblooms events varkala edava",
-    "address": "Parayil Rd",
-    "category": "Event planner",
-    "phone": "+91 99955 63054",
-    "website": null,
-    "discovered_at": "2026-11-29 13:49:01.723278"
   }
 ]
