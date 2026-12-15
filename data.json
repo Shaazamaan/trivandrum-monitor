@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b10006fd693f:0",
+    "name": "ICEBAY KSRTC COMPLEX KATTAKADA",
+    "address": "17/326, Thiruvananthapuram - Neyyar Dam Rd, opp. KSRTC Shopping Complex",
+    "category": "Ice cream shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 21:30:06.153490"
+  },
+  {
+    "place_id": "0x3b05b10038bc773d:0",
+    "name": "തണ്ണീർ Spot Juice shop",
+    "address": "G25G+7CQ, Thirumala Peyad Malayinkeezhu Rd",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 21:30:04.780518"
+  },
+  {
+    "place_id": "0x3b05b103a07979cb:0",
+    "name": "FOODIES FAMILY RESTAURANT",
+    "address": "F3V6+P77, Thiruvananthapuram - Neyyar Dam Rd",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 21:30:03.420102"
+  },
+  {
     "place_id": "0x3b05a9ee2ef826c3:0",
     "name": "GOVA COOLBAR",
     "address": "Trivandrum",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 19:10:55.679278"
-  },
-  {
-    "place_id": "0x3b05ae88f8539e1f:0",
-    "name": "Subash Restaurant",
-    "address": "93XQ+CF8",
-    "category": "Fast food restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 19:03:13.518173"
-  },
-  {
-    "place_id": "0x3b05e586127b20ad:0",
-    "name": "Vishram Village",
-    "address": "",
-    "category": "Wellness center",
-    "phone": "+91 80750 74341",
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:19.209160"
-  },
-  {
-    "place_id": "0x3b05ef15abfb6629:0",
-    "name": "Beach Oh! Beach Hostels",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 62388 38181",
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:17.987451"
   }
 ]
