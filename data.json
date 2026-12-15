@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c9002bc6ea03:0",
+    "name": "Rahim Vithura",
+    "address": "M3CF+JGV",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 19:51:34.358007"
+  },
+  {
+    "place_id": "0x3b05c95ff9740455:0",
+    "name": "Muthoot FinCorp Gold Loan",
+    "address": "",
+    "category": "Loan agency",
+    "phone": "+91 92892 58598",
+    "website": null,
+    "discovered_at": "2026-12-15 19:51:32.854296"
+  },
+  {
     "place_id": "0x3b05b16ae813fa65:0",
     "name": "KSRTC Kattakada Bus Depot",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 18:56:14.180593"
-  },
-  {
-    "place_id": "0x3b05efa7865a2bc9:0",
-    "name": "Molly's Hostel",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 62389 85429",
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:12.924390"
-  },
-  {
-    "place_id": "0x3b05efaa42532fad:0",
-    "name": "Soul Varkala Hostel",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 90370 39037",
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:11.669138"
   }
 ]
