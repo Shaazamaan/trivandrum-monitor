@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbe07d771591:0",
+    "name": "Santhi's Bakery",
+    "address": "GWFR+279",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 22:51:44.870715"
+  },
+  {
     "place_id": "0x3b05c35fc14039f1:0",
     "name": "TP Wedding Company",
     "address": "+91 95392 07952",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 20:14:54.221542"
-  },
-  {
-    "place_id": "0x3b05b1e42606c70f:0",
-    "name": "SALKARA NADAN THATTUKADA",
-    "address": "SALKARA NADAN THATTUKADA, near Christian College",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 19:17:43.981870"
   }
 ]
