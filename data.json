@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05af3a76acb729:0",
+    "name": "Mr Adams",
+    "address": "C32Q+357",
+    "category": "Clothing store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 09:33:49.307997"
+  },
+  {
     "place_id": "0x3b05eb2d6687d469:0",
     "name": "ചൈതന്യ ജംഗ്ഷൻ",
     "address": "MRJC+J55, Mamom Road",
@@ -8989,14 +8998,5 @@
     "phone": "+91 82810 03366",
     "website": null,
     "discovered_at": "2026-11-29 11:01:47.655916"
-  },
-  {
-    "place_id": "0x3b05bbb8832d8adb:0",
-    "name": "Sports Land",
-    "address": "FWMX+4C7",
-    "category": "Sportswear store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 11:01:46.407027"
   }
 ]
