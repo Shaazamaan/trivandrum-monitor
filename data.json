@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bfce9dc9cc6f:0",
+    "name": "Ethereal Unisex salon",
+    "address": "AnjanaBuilding, Near Infosys Gate 2, PO",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 14:03:06.991055"
+  },
+  {
     "place_id": "0x3b05bbbebaf43c7f:0",
     "name": "Beau World Beauty Parlour",
     "address": "AK Tower Arayalloor, Thiruvananthapuram - Neyyar Dam Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 12:59:31.417309"
-  },
-  {
-    "place_id": "0x3b05afc8b0ab9ee7:0",
-    "name": "Palazhy Bakers",
-    "address": "Kattakkada Kottoor Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 12:44:17.472632"
   }
 ]
