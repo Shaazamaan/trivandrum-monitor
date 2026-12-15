@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bbbebaf43c7f:0",
+    "name": "Beau World Beauty Parlour",
+    "address": "AK Tower Arayalloor, Thiruvananthapuram - Neyyar Dam Rd",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 12:48:33.220015"
+  },
+  {
+    "place_id": "0x3b05af03147a3dd9:0",
+    "name": "Akshaya Beauty Parlour",
+    "address": "Santhi Bhavan, near RC Church",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 12:48:31.536855"
+  },
+  {
+    "place_id": "0x3b05af85470ae545:0",
+    "name": "YouGlow Makeover",
+    "address": "",
+    "category": "Make-up artist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 12:48:29.746689"
+  },
+  {
+    "place_id": "0x3b05af123777b891:0",
+    "name": "Suvarna beauty parlour",
+    "address": "Convent Road",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 12:48:28.440442"
+  },
+  {
     "place_id": "0x3b05bff1e21de53b:0",
     "name": "Sathya Agencies, Kazhakootam - Electronics and Home Appliances Store",
     "address": "No.3287/1, Calista",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 12:44:17.472632"
-  },
-  {
-    "place_id": "0x3b05c39aa01b063b:0",
-    "name": "Arya vaidya pharmacy (coimbatore)",
-    "address": "",
-    "category": "Pharmacy",
-    "phone": "+91 94461 66340",
-    "website": null,
-    "discovered_at": "2026-11-29 12:44:16.152402"
-  },
-  {
-    "place_id": "0x3b05c7006130a28b:0",
-    "name": "Aswas Community Pharmacy",
-    "address": "Closes 11 PM",
-    "category": "Open",
-    "phone": "+91 70258 66996",
-    "website": null,
-    "discovered_at": "2026-11-29 12:44:14.940155"
-  },
-  {
-    "place_id": "0x3b05bbbaebf07013:0",
-    "name": "Transformers Fitness Studio Online - Ladies only",
-    "address": "aramada, p.o, Anaedavazhy, 1650, Parapotta Rd",
-    "category": "Fitness center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 12:44:13.709728"
-  },
-  {
-    "place_id": "0x3b05bbf4ede00819:0",
-    "name": "RINIYA salon & makeover studio",
-    "address": "Closes 7:30 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 12:44:12.509676"
   }
 ]
