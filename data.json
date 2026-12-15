@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b1ddc6d59829:0",
+    "name": "STUDY POINT",
+    "address": "Closes 8:30 PM",
+    "category": "Open",
+    "phone": "+91 97453 44127",
+    "website": null,
+    "discovered_at": "2026-12-15 09:56:28.365333"
+  },
+  {
     "place_id": "0x3b05b86d8af48353:0",
     "name": "ജനശ്രയ കമ്മ്യൂണിറ്റി ഫാർമസി മെഡിക്കൽ സ്റ്റോർ",
     "address": "JX2M+P7F, Vattappara Valikode Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 11:45:53.193544"
-  },
-  {
-    "place_id": "0x3b05bbf84bfe429f:0",
-    "name": "EBENEZER DENTAL CARE",
-    "address": "Ground Floor, V-Stab Apartments, Murinjapalam,, opposite GG Hospital",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 11:01:48.919740"
   }
 ]
