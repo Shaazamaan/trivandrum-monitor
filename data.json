@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05a9ee2ef826c3:0",
+    "name": "GOVA COOLBAR",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-15 21:22:50.649416"
+  },
+  {
+    "place_id": "0x3b05af54d332649f:0",
+    "name": "Thriphala Ayurveda Clinic",
+    "address": "9256+QVM",
+    "category": "Ayurvedic clinic",
+    "phone": "+91 97454 65298",
+    "website": null,
+    "discovered_at": "2026-12-15 21:22:49.299597"
+  },
+  {
     "place_id": "0x3b05bb1c12bbd1fd:0",
     "name": "zovaclothing",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": "+91 62388 38181",
     "website": null,
     "discovered_at": "2026-11-29 18:56:17.987451"
-  },
-  {
-    "place_id": "0x3b05efb933133cdf:0",
-    "name": "Miracle by the Bay Varkala",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 70344 66669",
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:16.692900"
-  },
-  {
-    "place_id": "0x3b05b98751c7683f:0",
-    "name": "Baba Luru's",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 88844 77250",
-    "website": null,
-    "discovered_at": "2026-11-29 18:56:15.473531"
   }
 ]
