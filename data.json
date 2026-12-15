@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c69a9f2c2743:0",
+    "name": "Jumaila SawMill",
+    "address": "Maruthumoodu, Mukkudil P.O, Venjaramoodu",
+    "category": "Saw mill",
+    "phone": "+91 94472 51508",
+    "website": null,
+    "discovered_at": "2026-12-15 03:08:06.191284"
+  },
+  {
     "place_id": "0x3b05baffd9a32a09:0",
     "name": "Mannadi Medicals",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 04:35:42.503777"
-  },
-  {
-    "place_id": "0x3b05bbcc06185533:0",
-    "name": "Attukal Gold and Silver",
-    "address": "Bhima Nivas",
-    "category": "Jewelry store",
-    "phone": "+91 98957 90801",
-    "website": null,
-    "discovered_at": "2026-11-29 04:14:10.133072"
   }
 ]
