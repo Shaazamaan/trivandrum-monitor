@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05be5b290aac1d:0",
+    "name": "CVN Ayurveda",
+    "address": "KINFRA Parks, Menamkulam, Kazhakuttom Rd",
+    "category": "Pharmaceutical company",
+    "phone": "+91 81297 05052",
+    "website": null,
+    "discovered_at": "2026-12-16 19:59:52.356309"
+  },
+  {
+    "place_id": "0x3b05bef30ac97f71:0",
+    "name": "CareStack",
+    "address": "",
+    "category": "Software company",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 19:59:50.495118"
+  },
+  {
     "place_id": "0x3b05bbb17dab7e6f:0",
     "name": "Pankajakasthuri life ayurvedic therapy center",
     "address": "Behind BSNL",
@@ -8980,23 +8998,5 @@
     "phone": "+91 81299 94858",
     "website": null,
     "discovered_at": "2026-11-30 13:07:14.463544"
-  },
-  {
-    "place_id": "0x3b05eb0053954771:0",
-    "name": "Baithul shawarma",
-    "address": "MRRC+5WP, NH 66",
-    "category": "Shawarma restaurant",
-    "phone": "+91 75103 30330",
-    "website": null,
-    "discovered_at": "2026-11-30 13:07:13.116617"
-  },
-  {
-    "place_id": "0x3b05ebe28397bb59:0",
-    "name": "ASOKA TEA SHOP",
-    "address": "No 10 Vishnu Lane Opposite Cake World Moonnumukku Junction Attingal Attingal, Road",
-    "category": "Restaurant",
-    "phone": "+91 94954 05199",
-    "website": null,
-    "discovered_at": "2026-11-30 13:07:11.732497"
   }
 ]
