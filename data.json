@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb65e4fa7b27:0",
+    "name": "OH MY FAVOURITE JUICE SHOP",
+    "address": "SHOP NO1, OH MY FAVOURITE JUICE SHOP, RAILWAY STATION, near THAMPANOOR",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 03:59:41.022791"
+  },
+  {
     "place_id": "0x3b05e9cc8cd21e67:0",
     "name": "ILA THATTUKADA",
     "address": "ILA THATTULADA VADASSERIKKONAM, Varkala Kallambalam Rd, near NAYARA PETROL PUMP",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 23:21:08.980687"
-  },
-  {
-    "place_id": "0x3b05bb22a5a65d13:0",
-    "name": "VA couture",
-    "address": "Chanakya Nirman PVT LTD",
-    "category": "Construction company",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 23:21:07.782684"
   }
 ]
