@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b139500887a1:0",
+    "name": "coopmart",
+    "address": "G37F+PQ6, Vilappilsala Malappanamcode Kattakkada Rd",
+    "category": "Grocery store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 23:55:03.985013"
+  },
+  {
     "place_id": "0x3b05bf0004198df1:0",
     "name": "Janakies Bridal Makeover Studio & Salon",
     "address": "HVXW+68V, Kazhakoottam - Thaikod Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-30 17:31:16.297529"
-  },
-  {
-    "place_id": "0x3b05bb0051d73793:0",
-    "name": "De Malabar Kitchen",
-    "address": "40A",
-    "category": "Kerala restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 17:16:24.844152"
   }
 ]
