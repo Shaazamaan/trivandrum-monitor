@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05ab9894c41905:0",
+    "name": "Hoofs n Paws Veterinary Laboratory",
+    "address": "Sree Parameswara Building",
+    "category": "Laboratory",
+    "phone": "+91 62381 35731",
+    "website": null,
+    "discovered_at": "2026-12-16 05:45:11.921992"
+  },
+  {
+    "place_id": "0x3b05a5519412d997:0",
+    "name": "SEA HOLIDAYS",
+    "address": "",
+    "category": "Travel agency",
+    "phone": "+91 94471 57880",
+    "website": null,
+    "discovered_at": "2026-12-16 05:45:10.679089"
+  },
+  {
     "place_id": "0x3b05af7c35a4c0db:0",
     "name": "olive Frash Juice Park",
     "address": "Avani Store, Niyyattinkara Road",
@@ -8980,23 +8998,5 @@
     "phone": "+91 62829 49144",
     "website": null,
     "discovered_at": "2026-11-29 23:21:12.590862"
-  },
-  {
-    "place_id": "0x3b05bbde1dfb16fb:0",
-    "name": "T E M Ayurveda Clinic",
-    "address": "GX25+GHP",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 23:21:11.360751"
-  },
-  {
-    "place_id": "0x3b05bb00396025f5:0",
-    "name": "Sports ayurveda medical unit",
-    "address": "Central Stadium, Junction",
-    "category": "Medical Center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 23:21:10.223471"
   }
 ]
