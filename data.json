@@ -1,5 +1,77 @@
 [
   {
+    "place_id": "0x3b05bf0004198df1:0",
+    "name": "Janakies Bridal Makeover Studio & Salon",
+    "address": "HVXW+68V, Kazhakoottam - Thaikod Rd",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 22:27:48.085663"
+  },
+  {
+    "place_id": "0x3b05bfe787b9ffdb:0",
+    "name": "Adam’s Makeover Studio",
+    "address": "near Aaryas Elite Restaurant",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 22:27:46.944859"
+  },
+  {
+    "place_id": "0xac58333fc06cf6fb:0",
+    "name": "Lakme Academy Kazhakootam",
+    "address": "4th floor, Delta Point, above Indian bank",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 22:27:45.810223"
+  },
+  {
+    "place_id": "0x3b05bff82af65d11:0",
+    "name": "Heavens",
+    "address": "",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 22:27:44.521744"
+  },
+  {
+    "place_id": "0x3b05bfa78b5ea32d:0",
+    "name": "Heaven's Salon & Makeover Studio",
+    "address": "High School Rd",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 22:27:43.321899"
+  },
+  {
+    "place_id": "0x3b05bf00227efc83:0",
+    "name": "FemStyle Unisex Salon Kazhakoottom",
+    "address": "Opens 9:30 AM",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 22:27:41.976652"
+  },
+  {
+    "place_id": "0x3b05e9b9c2312f05:0",
+    "name": "Thriloka Exports & Floorings",
+    "address": "Varkala Kallambalam Rd, Narikkal Mukku Thachod",
+    "category": "Tile store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 22:27:40.650747"
+  },
+  {
+    "place_id": "0x3b05afb4c8081c1b:0",
+    "name": "Sopanam Complex",
+    "address": "C394+475, Kallambalam, Neyatinkara Road",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 22:27:39.196300"
+  },
+  {
     "place_id": "0x3b05b9b0a9e68949:0",
     "name": "Bake O Clock Trivandrum",
     "address": "Devi Nagar Behind Concordia U P School Mannamoola",
@@ -8926,77 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-30 17:16:24.844152"
-  },
-  {
-    "place_id": "0x3b05bdc7de07e6d7:0",
-    "name": "Pharmacy VSSC ISRO",
-    "address": "GVFH+9M2 ISRO, Near SBI Thumba, VSSC, PO",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 17:16:23.574296"
-  },
-  {
-    "place_id": "0x3b05e994add26a05:0",
-    "name": "Pappaji Restaurant",
-    "address": "",
-    "category": "Indian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 17:01:27.712251"
-  },
-  {
-    "place_id": "0x3b05bbdc194edcaf:0",
-    "name": "M-Eight Homes",
-    "address": "2nd Floor, M-EIGHT Homes",
-    "category": "Apartment building",
-    "phone": "+91 93493 14372",
-    "website": null,
-    "discovered_at": "2026-11-30 16:18:28.443073"
-  },
-  {
-    "place_id": "0x3b05bb690eb86089:0",
-    "name": "The Dental Material Shop",
-    "address": "Hanumat Agencies PVT LTD, TC 10/1907",
-    "category": "Dental supply store",
-    "phone": "+91 89431 09396",
-    "website": null,
-    "discovered_at": "2026-11-30 16:18:27.104351"
-  },
-  {
-    "place_id": "0x3b05af00737f9797:0",
-    "name": "Bethsaida Praveen’s home",
-    "address": "C3FC+9CJ, Punnakkadu - Neyyattinkara Rd",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 15:41:44.336141"
-  },
-  {
-    "place_id": "0x3b05bbe2fa32783b:0",
-    "name": "Santhwanam Medicare",
-    "address": "TB Junction-Hospital Jct Rd",
-    "category": "Medical supply store",
-    "phone": "+91 94977 87277",
-    "website": null,
-    "discovered_at": "2026-11-30 15:41:42.999143"
-  },
-  {
-    "place_id": "0x3b05c128d628821b:0",
-    "name": "Sree Murali Medicals",
-    "address": "Sree Murali Medicals, Valiyakunnu Attingal, Po",
-    "category": "Pharmacy",
-    "phone": "+91 73061 61452",
-    "website": null,
-    "discovered_at": "2026-11-30 15:32:54.180318"
-  },
-  {
-    "place_id": "0x3b05e9b94679e9c5:0",
-    "name": "Dreams fast food",
-    "address": "QQ9Q+C7W",
-    "category": "Coffee shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 14:34:03.086113"
   }
 ]
