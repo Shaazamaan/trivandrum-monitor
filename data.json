@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c36e00e777e3:0",
+    "name": "Fried Chicken",
+    "address": "Near, Market.Main Road",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 06:35:33.521122"
+  },
+  {
     "place_id": "0x3b05bb571504d21b:0",
     "name": "VELMORA CAKES AND SWEETS",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-30 01:10:09.423318"
-  },
-  {
-    "place_id": "0x3b05c1823aba4bd3:0",
-    "name": "Devi Store",
-    "address": "Devi Store Valiya Kattakkal, Kattakkal Venjaramoodu, Road",
-    "category": "General store",
-    "phone": "+91 86063 12102",
-    "website": null,
-    "discovered_at": "2026-11-30 01:10:08.117084"
   }
 ]
