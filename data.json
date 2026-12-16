@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb3e6f12732f:0",
+    "name": "Janaseva Community Pharmacy Kaithamukku Trivandrum",
+    "address": "near OLD PASSPORT OFFICE",
+    "category": "Pharmacy",
+    "phone": "+91 94003 27732",
+    "website": null,
+    "discovered_at": "2026-12-16 08:57:25.870547"
+  },
+  {
+    "place_id": "0x3b05bb8ae2218d5d:0",
+    "name": "Manveedu Architects and Engineers",
+    "address": "Closes 6:30 PM",
+    "category": "Open",
+    "phone": "+91 98460 15564",
+    "website": null,
+    "discovered_at": "2026-12-16 08:57:24.059150"
+  },
+  {
     "place_id": "0x3b05ba4bba41dad3:0",
     "name": "Sitaram Ayurveda - Trivandrum Branch",
     "address": "Krishnasree, 44/565,566, EVRA NO 557, NK Achary Road",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-30 01:10:13.222919"
-  },
-  {
-    "place_id": "0x3b05b99e8874eb8b:0",
-    "name": "Physiotherapy Treatment",
-    "address": "Sivodayam East",
-    "category": "Physical therapist",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 01:10:12.003838"
-  },
-  {
-    "place_id": "0x3b05c1001179a741:0",
-    "name": "Valiyakattakkal",
-    "address": "MWH5+PC5",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 01:10:10.683349"
   }
 ]
