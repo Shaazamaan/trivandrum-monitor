@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05c1270220e7cb:0",
+    "name": "Santhigiri Siddha Medical College Canteen",
+    "address": "JWH3+224 Health Care Zone",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 02:45:34.968496"
+  },
+  {
+    "place_id": "0x3b05bfa0e0dd588d:0",
+    "name": "Food Factory",
+    "address": "",
+    "category": "Family restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 02:45:33.191010"
+  },
+  {
+    "place_id": "0x3b05bf002264e74b:0",
+    "name": "Thattil Puttukada",
+    "address": "HWM3+737, Sreekariyam - Pothencode Rd",
+    "category": "Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 02:45:31.779847"
+  },
+  {
     "place_id": "0x3b05efdd214fdced:0",
     "name": "J P STORE",
     "address": "Trivandrum",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-29 22:59:23.660092"
-  },
-  {
-    "place_id": "0x3b05bfa8f43e4a4b:0",
-    "name": "Sneha Medicals",
-    "address": "NH-47, near Bank of Baroda, opp. Bharath cycles",
-    "category": "Pharmacy",
-    "phone": "+91 94970 13101",
-    "website": null,
-    "discovered_at": "2026-11-29 22:52:17.261313"
-  },
-  {
-    "place_id": "0x3b05bf1dfa3d471b:0",
-    "name": "Physiotherapy",
-    "address": "HV76+G29, Junction",
-    "category": "Physical therapist",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 22:52:16.020292"
-  },
-  {
-    "place_id": "0x3b05e900281ac515:0",
-    "name": "NUTRI ICE KALLAMBALAM",
-    "address": "No 2 Nutri Lane, Trivandrum Road, near Akshya Centre",
-    "category": "Ice cream shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 22:52:14.752850"
   }
 ]
