@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb007499d99b:0",
+    "name": "Hotel Abhirami",
+    "address": "FX94+R85, Attukal Temple Rd",
+    "category": "Vegetarian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 03:07:18.350533"
+  },
+  {
     "place_id": "0x3b05c1270220e7cb:0",
     "name": "Santhigiri Siddha Medical College Canteen",
     "address": "JWH3+224 Health Care Zone",
@@ -8989,14 +8998,5 @@
     "phone": "+91 62822 66137",
     "website": null,
     "discovered_at": "2026-11-29 23:21:06.631914"
-  },
-  {
-    "place_id": "0x3b05bff08503489b:0",
-    "name": "HOME DE'CORE",
-    "address": "Market Road",
-    "category": "Interior designer",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-29 22:59:23.660092"
   }
 ]
