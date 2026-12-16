@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ef4f0469b6fb:0",
+    "name": "Trip b varkala",
+    "address": "Thiruvambadi Rd",
+    "category": "Travel agency",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 20:51:26.523713"
+  },
+  {
     "place_id": "0x3b05be5b290aac1d:0",
     "name": "CVN Ayurveda",
     "address": "KINFRA Parks, Menamkulam, Kazhakuttom Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-30 13:07:15.801145"
-  },
-  {
-    "place_id": "0x3b05e9eb72774449:0",
-    "name": "Baskin Robbins",
-    "address": "Bright Hotel Ventures, TB Junction",
-    "category": "Ice cream shop",
-    "phone": "+91 81299 94858",
-    "website": null,
-    "discovered_at": "2026-11-30 13:07:14.463544"
   }
 ]
