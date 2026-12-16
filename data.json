@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbe501f0b82d:0",
+    "name": "Nikunjam Rialto",
+    "address": "",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 20:58:48.418240"
+  },
+  {
+    "place_id": "0x3b05afc89a73b6f3:0",
+    "name": "Bismi Hotel",
+    "address": "",
+    "category": "Non vegetarian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 20:58:47.036188"
+  },
+  {
     "place_id": "0x3b05ef4f0469b6fb:0",
     "name": "Trip b varkala",
     "address": "Thiruvambadi Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-30 13:35:56.239330"
-  },
-  {
-    "place_id": "0x3b05ad17c7c6db59:0",
-    "name": "ORANGE Beauty parlour",
-    "address": "Marayamuttom, Poovankala",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 13:14:04.977647"
-  },
-  {
-    "place_id": "0x3b05eb8b5c5a8f47:0",
-    "name": "Zain Chappathikada",
-    "address": "SH 47",
-    "category": "Food court",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 13:07:15.801145"
   }
 ]
