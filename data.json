@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b8cb14275889:0",
+    "name": "Government Veterinary Hospital",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-16 09:19:47.452699"
+  },
+  {
     "place_id": "0x3b05bb3e6f12732f:0",
     "name": "Janaseva Community Pharmacy Kaithamukku Trivandrum",
     "address": "near OLD PASSPORT OFFICE",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-30 01:39:09.363470"
-  },
-  {
-    "place_id": "0x3b05bba4b46edc0d:0",
-    "name": "VV Health Club",
-    "address": "",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 01:10:13.222919"
   }
 ]
