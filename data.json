@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb005c9f5303:0",
+    "name": "Grove Interiors & Architecture",
+    "address": "Museum Bains compound Rd",
+    "category": "Interior designer",
+    "phone": "+91 94478 93223",
+    "website": null,
+    "discovered_at": "2026-12-16 06:06:32.052402"
+  },
+  {
     "place_id": "0x3b05b1aca1c75821:0",
     "name": "Thrissur Gold Palace",
     "address": "F2QM+WX9",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-30 01:03:04.191321"
-  },
-  {
-    "place_id": "0x3b05ea446607fbb3:0",
-    "name": "Rainbow",
-    "address": "MQ7W+7CX",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 00:55:38.948925"
   }
 ]
