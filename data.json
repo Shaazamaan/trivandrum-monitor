@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05afabb870b36b:0",
+    "name": "Green Veterinary medicals",
+    "address": "NMC 17/547",
+    "category": "Pet store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 12:13:07.669270"
+  },
+  {
     "place_id": "0x3b05ab4a8d06c1b9:0",
     "name": "Testing ground srto parassala",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-01 08:29:04.361061"
-  },
-  {
-    "place_id": "0x3b05bfc0b0593e19:0",
-    "name": "Seven Star Beauty Center",
-    "address": "Karimanal Rd, near NISH Road",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 06:28:48.516246"
   }
 ]
