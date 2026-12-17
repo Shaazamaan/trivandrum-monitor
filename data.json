@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05c15b0940b1a5:0",
+    "name": "Titancore Fitness Center",
+    "address": "",
+    "category": "Fitness center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 20:29:24.663168"
+  },
+  {
+    "place_id": "0x3b05bfb4733117b3:0",
+    "name": "Bro.Co Kulathoor (The Midnight Food Hub)",
+    "address": "",
+    "category": "Fast food restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 20:29:23.038762"
+  },
+  {
+    "place_id": "0x3b05bb219ed481e5:0",
+    "name": "Global Tuitions",
+    "address": "Tc-55/1932 vilayilveedu, Viswambharan Road",
+    "category": "Tutoring service",
+    "phone": "+91 94468 45828",
+    "website": null,
+    "discovered_at": "2026-12-17 20:29:21.211317"
+  },
+  {
     "place_id": "0x3b05af000d4f18d3:0",
     "name": "Juice Kada",
     "address": "C393+52G",
@@ -8971,32 +8998,5 @@
     "phone": "+91 87143 22622",
     "website": null,
     "discovered_at": "2026-12-01 12:39:54.651624"
-  },
-  {
-    "place_id": "0x3b05bd23bf3fd9dd:0",
-    "name": "Grandios Biriyani",
-    "address": "",
-    "category": "Biryani restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 12:24:42.975132"
-  },
-  {
-    "place_id": "0x3b05c149049977bf:0",
-    "name": "Aswathy Fancy",
-    "address": "Closes 9 PM",
-    "category": "Open",
-    "phone": "+91 94471 74035",
-    "website": null,
-    "discovered_at": "2026-12-01 12:24:41.520228"
-  },
-  {
-    "place_id": "0x3b05aba8e7530581:0",
-    "name": "Prakrithi Physio Care",
-    "address": "282 Pavara , Kakkavila, KDP XII, PO",
-    "category": "Wellness center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 11:41:06.389408"
   }
 ]
