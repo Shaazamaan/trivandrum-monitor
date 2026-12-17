@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bb4ee065a177:0",
+    "name": "Amaram Restaurant",
+    "address": "",
+    "category": "Seafood restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 06:26:20.631067"
+  },
+  {
+    "place_id": "0x3b05bbb1211ddb45:0",
+    "name": "Ajwa Biriyani",
+    "address": "",
+    "category": "Biryani restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 06:26:19.452625"
+  },
+  {
+    "place_id": "0x3b05bb95c5980719:0",
+    "name": "AStar by Azad",
+    "address": "",
+    "category": "South Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 06:26:18.280707"
+  },
+  {
     "place_id": "0x3b05e9c7532c676d:0",
     "name": "BAKERS CORNER",
     "address": "Trivandrum",
@@ -8971,32 +8998,5 @@
     "phone": "+91 75103 49677",
     "website": null,
     "discovered_at": "2026-12-01 05:45:46.322072"
-  },
-  {
-    "place_id": "0x3b05e9294a495d3b:0",
-    "name": "Sivagiri Travels & Program Agency",
-    "address": "PPHR+78F",
-    "category": "Travel agency",
-    "phone": "+91 94472 82042",
-    "website": null,
-    "discovered_at": "2026-12-01 05:22:36.585679"
-  },
-  {
-    "place_id": "0x3b05bbbb5ac63791:0",
-    "name": "PETER ENGLAND SHOWROOM- PULIMOODU, THIRUVANANTHAPURAM",
-    "address": "",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 04:39:36.350117"
-  },
-  {
-    "place_id": "0x3b05bfbac7e547cb:0",
-    "name": "M Squared Training Center",
-    "address": "Technopark Trivandrum",
-    "category": "Software training institute",
-    "phone": "+91 81138 69999",
-    "website": null,
-    "discovered_at": "2026-12-01 04:39:34.978749"
   }
 ]
