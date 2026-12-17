@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbb5f6eb0bbd:0",
+    "name": "Cotton Hill Heights",
+    "address": "",
+    "category": "Apartment complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 14:10:04.983417"
+  },
+  {
     "place_id": "0x3b05bb0003f9a84b:0",
     "name": "Pattom Junction",
     "address": "Near SUT Main gate, Pattom Kumarapuram Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 99474 24165",
     "website": null,
     "discovered_at": "2026-12-01 11:26:14.170245"
-  },
-  {
-    "place_id": "0x3b05a562bec4cec1:0",
-    "name": "Mystique Bridal Makeover Studio And Beauty Saloon",
-    "address": "Road, near Government LP school, near KPN Building",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 11:26:13.006938"
   }
 ]
