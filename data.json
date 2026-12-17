@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bdfdad376075:0",
+    "name": "Uma Tuition Centre",
+    "address": "Udayadhityapuram nayar samajam hall",
+    "category": "Education center",
+    "phone": "+91 98477 19653",
+    "website": null,
+    "discovered_at": "2026-12-17 01:37:51.771486"
+  },
+  {
+    "place_id": "0x3b05b9f01905e79f:0",
+    "name": "Sujalayam Mathematics Tuition centre",
+    "address": "Tuition Centre Sujalayam, Mathematics, Kannottukonam Bhasi nagar",
+    "category": "Coaching center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 01:37:50.553625"
+  },
+  {
+    "place_id": "0x3b05b950baa17103:0",
+    "name": "Nokia",
+    "address": "GWJH+9HG, Kanyakumari - Panvel Rd",
+    "category": "Cell phone store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 01:37:49.297190"
+  },
+  {
+    "place_id": "0x3b05b957e422b2d5:0",
+    "name": "Calicut Bakery",
+    "address": "GWGH+3FW",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 01:37:48.035613"
+  },
+  {
     "place_id": "0x3b05b9d66cf44823:0",
     "name": "Tuition for Commerce +1 ,+2, B.Com, M.Com, MBA",
     "address": "Beena Complex",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-11-30 20:51:34.557143"
-  },
-  {
-    "place_id": "0x3b05bbd169574fcd:0",
-    "name": "RK Supermarket",
-    "address": "GX94+GX9, PMG TTC Rd",
-    "category": "Supermarket",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 20:08:32.076051"
-  },
-  {
-    "place_id": "0x3b05b98286aa7d1d:0",
-    "name": "Elixyre CA Coaching Centre",
-    "address": "Masjid Ln, opp. Mosque",
-    "category": "Educational institution",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 18:55:46.666260"
-  },
-  {
-    "place_id": "0x3b05af55476b760b:0",
-    "name": "Saraswathy Jewellery",
-    "address": "Revathy Building, Convent Road",
-    "category": "Jewelry store",
-    "phone": "+91 85473 03521",
-    "website": null,
-    "discovered_at": "2026-11-30 18:18:29.732998"
-  },
-  {
-    "place_id": "0x3b05bf0fd9553763:0",
-    "name": "Frootle - A House of Global Electronic Brands",
-    "address": "Ground floor, Thaj Heights, 1612/2, CET College Road",
-    "category": "Appliance store",
-    "phone": "+91 79943 51269",
-    "website": null,
-    "discovered_at": "2026-11-30 18:03:19.869043"
   }
 ]
