@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b98dd600cccd:0",
+    "name": "Shanil Unni",
+    "address": "House no 7,Priya, N V NAGAR",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 23:12:04.523701"
+  },
+  {
+    "place_id": "0x3b05b99e89005f57:0",
+    "name": "Silver Castle Bliss",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 94470 60008",
+    "website": null,
+    "discovered_at": "2026-12-17 23:12:03.148318"
+  },
+  {
     "place_id": "0x3b05a520e75a042f:0",
     "name": "Ayyursree Ayyursree",
     "address": "67",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-01 13:10:54.893709"
-  },
-  {
-    "place_id": "0x3b05bb8650d6ecc1:0",
-    "name": "Bechoos Renovation & Maintenance Company",
-    "address": "TC 24/3088, Ushasandya Building, Dotspace Business Center",
-    "category": "Construction company",
-    "phone": "+91 90612 33156",
-    "website": null,
-    "discovered_at": "2026-12-01 13:10:53.697997"
-  },
-  {
-    "place_id": "0x3b05bb004ee3bf6f:0",
-    "name": "KJP House",
-    "address": "House no. 1, KJP House, Kowdiar Ave",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 13:10:52.448793"
   }
 ]
