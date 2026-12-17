@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb006279f94f:0",
+    "name": "Cafe Shubhangam",
+    "address": "",
+    "category": "Vegetarian restaurant",
+    "phone": "+91 97783 42507",
+    "website": null,
+    "discovered_at": "2026-12-17 17:00:26.977020"
+  },
+  {
     "place_id": "0x3b05c84d21597509:0",
     "name": "TMJ Medicals",
     "address": "J3W4+24W",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-01 11:41:04.081558"
-  },
-  {
-    "place_id": "0x3b05b1c95e81f341:0",
-    "name": "Pooram Driving School",
-    "address": "F367+823, Oortumbalam - Maranalloor Rd",
-    "category": "Driving school",
-    "phone": "+91 94972 65252",
-    "website": null,
-    "discovered_at": "2026-12-01 11:41:02.921718"
   }
 ]
