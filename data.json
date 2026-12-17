@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05b10054c5137d:0",
+    "name": "Creative Interior by Hari",
+    "address": "F3P3+RG5",
+    "category": "Manufacturer",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 04:57:19.300249"
+  },
+  {
+    "place_id": "0x3b05b1d6348b06fd:0",
+    "name": "Cognito Abacus - Trivandrum (Kattakada)",
+    "address": "Aavilyam, Onamcode, Po",
+    "category": "Education center",
+    "phone": "+91 96564 64909",
+    "website": null,
+    "discovered_at": "2026-12-17 04:57:17.944331"
+  },
+  {
+    "place_id": "0x3b05b16a8e76b1d5:0",
+    "name": "Sree Murukan Stores",
+    "address": "Main Road, near Bus Stop",
+    "category": "General store",
+    "phone": "+91 94467 95073",
+    "website": null,
+    "discovered_at": "2026-12-17 04:57:16.582496"
+  },
+  {
+    "place_id": "0x3b05b16a93b8f05d:0",
+    "name": "Siddhasramam Sivananda Vijayam Oushadasala",
+    "address": "G34J+WGV",
+    "category": "Herbal medicine store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 04:57:15.312303"
+  },
+  {
     "place_id": "0x3b05bc01958c3c1b:0",
     "name": "ADRIKA'S COLLECTIONS",
     "address": "Pulayanarkotta Jn, Ulloor - Akkulam Rd",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-01 02:25:59.372476"
-  },
-  {
-    "place_id": "0x3b05ef0049d0c1cf:0",
-    "name": "The Clift - A Boutique Inn",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 89212 19443",
-    "website": null,
-    "discovered_at": "2026-12-01 02:10:43.542602"
-  },
-  {
-    "place_id": "0x3b05efb449153b67:0",
-    "name": "Tides & Tales",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 02:10:42.136558"
-  },
-  {
-    "place_id": "0x3b05e9b8a5087247:0",
-    "name": "Veterinary Dispensary Anchuthengu",
-    "address": "MPRR+M2J",
-    "category": "Veterinary pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 02:10:40.880748"
-  },
-  {
-    "place_id": "0x3b05efe58c8d080f:0",
-    "name": "Vayalarikath Ayurveda wellness & Nursing Home, Varkala",
-    "address": "",
-    "category": "Medical clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 02:10:39.626061"
   }
 ]
