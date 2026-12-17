@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05e9c7532c676d:0",
+    "name": "BAKERS CORNER",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 05:56:44.855456"
+  },
+  {
+    "place_id": "0x3b05e9db73f62c93:0",
+    "name": "Rawabi Bakers",
+    "address": "QQ6P+PWC, Varkala Kallambalam Rd",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 05:56:43.610279"
+  },
+  {
     "place_id": "0x3b05bbae648fc7fd:0",
     "name": "F&S Associates (Tax Consultant)",
     "address": "First Flooor, opposite Ahlan Hospital",
@@ -8980,23 +8998,5 @@
     "phone": "+91 81138 69999",
     "website": null,
     "discovered_at": "2026-12-01 04:39:34.978749"
-  },
-  {
-    "place_id": "0x3b05befae80f2379:0",
-    "name": "Techzmatrix Software Technologies",
-    "address": "",
-    "category": "Training center",
-    "phone": "+91 99956 02526",
-    "website": null,
-    "discovered_at": "2026-12-01 04:39:33.648480"
-  },
-  {
-    "place_id": "0x3b05bf0028e1013f:0",
-    "name": "जिम Smart Fit - Technopark Campus",
-    "address": "HV5J+2GJ",
-    "category": "Gymnastics center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 04:39:32.423607"
   }
 ]
