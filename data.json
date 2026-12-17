@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb0003f9a84b:0",
+    "name": "Pattom Junction",
+    "address": "Near SUT Main gate, Pattom Kumarapuram Rd",
+    "category": "Historical landmark",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 13:55:28.803091"
+  },
+  {
+    "place_id": "0x3b05bbe6754cead3:0",
+    "name": "Cosmopolitan Laboratory Services",
+    "address": "2/1200, Pottakuzhy Rd",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 13:55:27.551931"
+  },
+  {
     "place_id": "0x3b05c10054f059cf:0",
     "name": "IRON PARADISE FITNESS CLUB",
     "address": "MW35+XPG",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-01 11:26:13.006938"
-  },
-  {
-    "place_id": "0x3b05ba4518ce228b:0",
-    "name": "INTIMATE REAL ESTATE OFFICE",
-    "address": "Poojappura Main Rd",
-    "category": "Industrial real estate agency",
-    "phone": "+91 96333 05323",
-    "website": null,
-    "discovered_at": "2026-12-01 11:26:11.136214"
-  },
-  {
-    "place_id": "0x3b05b80428fc4f0d:0",
-    "name": "Lakshya PSC Nedumangad",
-    "address": "",
-    "category": "Educational institution",
-    "phone": "+91 95399 55595",
-    "website": null,
-    "discovered_at": "2026-12-01 11:26:09.836879"
   }
 ]
