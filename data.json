@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb9517722ddb:0",
+    "name": "Devi Supermarket",
+    "address": "Karikulangara Rd",
+    "category": "Grocery store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 15:38:48.417107"
+  },
+  {
+    "place_id": "0x3b05bb0015439d09:0",
+    "name": "ERA-122 KS",
+    "address": "TC 43/257, Irumkulangara Rd",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 15:38:47.091326"
+  },
+  {
     "place_id": "0x3b05bb128f4ff7e7:0",
     "name": "Dr Hakeem Shakir's Modern Health Centre SEXOLOGIST in Trivandrum",
     "address": "2nd Floor, CDRC Building, near Manacaud Market",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-01 11:33:32.594465"
-  },
-  {
-    "place_id": "0x3b05af34e8949bcd:0",
-    "name": "Hybrid Education Institute",
-    "address": "Kodinada, near Rethnakala Fashion Jewellery",
-    "category": "Educational institution",
-    "phone": "+91 97478 71087",
-    "website": null,
-    "discovered_at": "2026-12-01 11:26:17.832943"
-  },
-  {
-    "place_id": "0x3b05a57e51fc18af:0",
-    "name": "STPI COLLEGE",
-    "address": "STPI COLLEGE OF TECHNICAL EDUCATION THEATRE JUNCTION",
-    "category": "Educational institution",
-    "phone": "+91 77366 90430",
-    "website": null,
-    "discovered_at": "2026-12-01 11:26:16.670600"
   }
 ]
