@@ -1,5 +1,50 @@
 [
   {
+    "place_id": "0x3b05c3a30aced2c1:0",
+    "name": "ADITHYA A J",
+    "address": "AJ STORE, KIZHAIKONAM KAZHAKOOTTAM, MC Rd",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 13:18:41.498538"
+  },
+  {
+    "place_id": "0x3b05c190050b2ff5:0",
+    "name": "SVS hot Chips",
+    "address": "MW96+HGP",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 13:18:40.082321"
+  },
+  {
+    "place_id": "0x3b05c149db1cd3f1:0",
+    "name": "LEELA BAKERY",
+    "address": "Samanwaya junction, Thycaud - Aalumanoor Rd",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 13:18:38.314532"
+  },
+  {
+    "place_id": "0x3b05ef1c253a63d5:0",
+    "name": "West Bay Palm Tree Beach Resort",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 81379 94513",
+    "website": null,
+    "discovered_at": "2026-12-17 13:18:36.662592"
+  },
+  {
+    "place_id": "0x3b05c0a30243a26f:0",
+    "name": "MT Cineplex 4K 3D",
+    "address": "",
+    "category": "Movie theater",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 13:18:35.280316"
+  },
+  {
     "place_id": "0x3b05c7c64700ebb9:0",
     "name": "The Coffee Club",
     "address": "Sanam Nivas, karipoor, po",
@@ -8953,50 +8998,5 @@
     "phone": "+91 79943 93453",
     "website": null,
     "discovered_at": "2026-12-01 11:11:31.168000"
-  },
-  {
-    "place_id": "0x3b05bba77cb9b3a3:0",
-    "name": "Av Gold",
-    "address": "Sha Shopping Complex, Balaji Ln",
-    "category": "Jewelry store",
-    "phone": "+91 74030 00916",
-    "website": null,
-    "discovered_at": "2026-12-01 10:41:12.007566"
-  },
-  {
-    "place_id": "0x3b05bb53d54a4717:0",
-    "name": "Grace Restaurant Pattom",
-    "address": "",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 10:26:30.673030"
-  },
-  {
-    "place_id": "0x3b05c3996c43bfd9:0",
-    "name": "Essence beauty salon",
-    "address": "Closes 8 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 10:11:56.558201"
-  },
-  {
-    "place_id": "0x3b05ab3f654d8353:0",
-    "name": "MFM Juice Palace",
-    "address": "CHENKAVILA",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 09:07:42.082713"
-  },
-  {
-    "place_id": "0x3b05aba6ef51ee01:0",
-    "name": "Vazhachettan's",
-    "address": "near Mahadeva Temple",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 09:07:40.771801"
   }
 ]
