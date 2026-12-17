@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05af000d4f18d3:0",
+    "name": "Juice Kada",
+    "address": "C393+52G",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 17:30:06.445508"
+  },
+  {
+    "place_id": "0x3b05af005df3fd35:0",
+    "name": "Khalbile kadikal (tea cafe )",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 17:30:05.161022"
+  },
+  {
     "place_id": "0x3b05bb006279f94f:0",
     "name": "Cafe Shubhangam",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-01 11:41:06.389408"
-  },
-  {
-    "place_id": "0x3b05b10073af40bb:0",
-    "name": "intime Weddings",
-    "address": "Trivandrum Road, opp. Pradhan Mantri Janaushadi",
-    "category": "Event management company",
-    "phone": "+91 94968 16156",
-    "website": null,
-    "discovered_at": "2026-12-01 11:41:05.228727"
-  },
-  {
-    "place_id": "0x3b05b14138fa98d5:0",
-    "name": "MK AGENCIES",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 11:41:04.081558"
   }
 ]
