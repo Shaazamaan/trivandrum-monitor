@@ -1,5 +1,68 @@
 [
   {
+    "place_id": "0x3b05cdc4f92ceaff:0",
+    "name": "Ponmudi",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 00:46:34.398307"
+  },
+  {
+    "place_id": "0x3b05c9d2283e1ccf:0",
+    "name": "AFNA BEAUTY CARE KOPPAM VITHURA",
+    "address": "Mele koppam",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 00:46:33.055098"
+  },
+  {
+    "place_id": "0x3b05bfe7475ca69d:0",
+    "name": "VIVA Beauty parlour & Makeup studio",
+    "address": "",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 00:46:31.561390"
+  },
+  {
+    "place_id": "0x3b05b7bba5050563:0",
+    "name": "ESS TEE Furniture Mart",
+    "address": "H3JJ+Q7X ESS TEE FURNITURE MART",
+    "category": "Furniture store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 00:46:30.312114"
+  },
+  {
+    "place_id": "0x3b05bbf3d2ddb465:0",
+    "name": "LE LUNA For Women",
+    "address": "NH Bypass Service Rd",
+    "category": "Clothing store",
+    "phone": "+91 93606 76216",
+    "website": null,
+    "discovered_at": "2026-12-17 00:46:28.955573"
+  },
+  {
+    "place_id": "0x3b05c96d8d21cc5b:0",
+    "name": "FOR YOU THE COMPLETE MENS WEAR ,palode road , vithura.",
+    "address": "+91 97477 36431",
+    "category": "Permanently closed",
+    "phone": "+91 97477 36431",
+    "website": null,
+    "discovered_at": "2026-12-17 00:46:27.680406"
+  },
+  {
+    "place_id": "0x3b05bb5f11081777:0",
+    "name": "KARMA DENTAL CLINIC",
+    "address": "CWVV+9HP",
+    "category": "Dental clinic",
+    "phone": "+91 88483 82455",
+    "website": null,
+    "discovered_at": "2026-12-17 00:46:26.220978"
+  },
+  {
     "place_id": "0x3b05b139500887a1:0",
     "name": "coopmart",
     "address": "G37F+PQ6, Vilappilsala Malappanamcode Kattakkada Rd",
@@ -8935,68 +8998,5 @@
     "phone": "+91 82818 60665",
     "website": null,
     "discovered_at": "2026-11-30 17:47:10.063529"
-  },
-  {
-    "place_id": "0x3b05bb71c3c42633:0",
-    "name": "Attakulangara kethel chicken Rahmaniya Restaurant",
-    "address": "",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 17:47:08.797507"
-  },
-  {
-    "place_id": "0x3b05bb7c1cf4b7e9:0",
-    "name": "SP Well Fort",
-    "address": "",
-    "category": "Private hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 17:47:07.535803"
-  },
-  {
-    "place_id": "0x3b05bb00263b9735:0",
-    "name": "Kowdiar",
-    "address": "BNRA 122A STREET C 8",
-    "category": "Housing development",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 17:31:21.476090"
-  },
-  {
-    "place_id": "0x3b05bb0017c8294f:0",
-    "name": "Pr.Raju Kawdiar",
-    "address": "SCNRA I - 109, Pipeline Rd",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 17:31:20.307166"
-  },
-  {
-    "place_id": "0x3b05bb22a4f2b425:0",
-    "name": "Personal training",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 17:31:19.036496"
-  },
-  {
-    "place_id": "0x3b05bbd4957b7e83:0",
-    "name": "Heritage Skin and Hair Care",
-    "address": "Sai Kripa, NNRA 20, Museum - Nanthencode Rd, near Crest photography",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 17:31:17.656687"
-  },
-  {
-    "place_id": "0x3b05b9ab04651733:0",
-    "name": "The Chinese Box",
-    "address": "",
-    "category": "Chinese restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 17:31:16.297529"
   }
 ]
