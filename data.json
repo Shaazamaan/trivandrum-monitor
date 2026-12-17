@@ -1,5 +1,50 @@
 [
   {
+    "place_id": "0x3b05c9db500e3855:0",
+    "name": "Shreya",
+    "address": "Kpsm Jn, Shreya Store, Thiruvananthapuram - Ponmudi Rd, near Bevco",
+    "category": "General store",
+    "phone": "+91 89439 97122",
+    "website": null,
+    "discovered_at": "2026-12-17 03:13:34.327739"
+  },
+  {
+    "place_id": "0x3b05c9000288b399:0",
+    "name": "Dinu D Mishta",
+    "address": "M3CP+56Q, SH45",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 03:13:33.140310"
+  },
+  {
+    "place_id": "0x3b05c9006f6b6533:0",
+    "name": "VITHURA KALUNG",
+    "address": "M3CM+2J9, SH45",
+    "category": "Coffee shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 03:13:31.541341"
+  },
+  {
+    "place_id": "0x3b05c1361ff8de0b:0",
+    "name": "Alco Electricals Standard Gallery",
+    "address": "venjaramoodu",
+    "category": "Electrical supply store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 03:13:29.970541"
+  },
+  {
+    "place_id": "0x3b05c740ea3c3e47:0",
+    "name": "Zam Zam Medicals",
+    "address": "JWJP+9Q9, Vattappara - Thattathumala Rd",
+    "category": "Pharmacy",
+    "phone": "+91 80757 34725",
+    "website": null,
+    "discovered_at": "2026-12-17 03:13:28.755688"
+  },
+  {
     "place_id": "0x3b05bdfdad376075:0",
     "name": "Uma Tuition Centre",
     "address": "Udayadhityapuram nayar samajam hall",
@@ -8953,50 +8998,5 @@
     "phone": "+91 99473 82225",
     "website": null,
     "discovered_at": "2026-11-30 23:23:39.288593"
-  },
-  {
-    "place_id": "0x3b05af2d684cc3dd:0",
-    "name": "Physiocare",
-    "address": "PHYSIO CARE PHYSIOTHERAPY CENTRE, MM Building",
-    "category": "Physical therapist",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 23:16:10.069233"
-  },
-  {
-    "place_id": "0x3b05bb0e12e7596f:0",
-    "name": "Triple i Commerce Academy",
-    "address": "",
-    "category": "Educational institution",
-    "phone": "+91 90201 23466",
-    "website": null,
-    "discovered_at": "2026-11-30 22:47:02.332173"
-  },
-  {
-    "place_id": "0x3b05cd96f9d6a973:0",
-    "name": "Puzhayoram",
-    "address": "P459+RRM, SH45",
-    "category": "Fast food restaurant",
-    "phone": "+91 94465 63745",
-    "website": null,
-    "discovered_at": "2026-11-30 21:56:00.192280"
-  },
-  {
-    "place_id": "0x3b05afa6e95471b3:0",
-    "name": "Aiswarya furniture",
-    "address": "home school, Mudavoorpara Near nazarath",
-    "category": "Furniture store",
-    "phone": "+91 70349 59486",
-    "website": null,
-    "discovered_at": "2026-11-30 20:58:49.838365"
-  },
-  {
-    "place_id": "0x3b05bf2a65980acf:0",
-    "name": "Unityspace - Co-working Space | Rashaj Iris , Near Infosys , Trivandrum",
-    "address": "3rd Floor, Rashaj Iris, NH Bypass Road",
-    "category": "Coworking space",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-11-30 20:51:34.557143"
   }
 ]
