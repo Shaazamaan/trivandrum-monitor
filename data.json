@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ab4a8d06c1b9:0",
+    "name": "Testing ground srto parassala",
+    "address": "",
+    "category": "Corporate office",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-17 07:32:49.574362"
+  },
+  {
     "place_id": "0x3b05bb4ee065a177:0",
     "name": "Amaram Restaurant",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-01 06:28:48.516246"
-  },
-  {
-    "place_id": "0x3b05afddaf5f07ad:0",
-    "name": "Dr Habsitha's Homeopathic Multispeciality Clinic & Pharmacy",
-    "address": "near SBI",
-    "category": "Homeopath",
-    "phone": "+91 75103 49677",
-    "website": null,
-    "discovered_at": "2026-12-01 05:45:46.322072"
   }
 ]
