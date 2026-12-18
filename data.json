@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb2ddd57de9d:0",
+    "name": "Osteon Advanced Physiotherapy &Rehab Centre",
+    "address": "Ground floor, Powerlink Building, Vellayambalam - Vazhuthacaud Rd",
+    "category": "Physical therapy clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-18 14:34:10.060496"
+  },
+  {
     "place_id": "0x3b05b1c2cc68a603:0",
     "name": "Safe Taxi &Rent",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-02 05:15:19.670681"
-  },
-  {
-    "place_id": "0x3b05bb0066b5bc1d:0",
-    "name": "The Muffin House",
-    "address": "",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 05:15:18.442491"
   }
 ]
