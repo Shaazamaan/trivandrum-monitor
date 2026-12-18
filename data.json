@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b1c2cc68a603:0",
+    "name": "Safe Taxi &Rent",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-18 14:27:07.094666"
+  },
+  {
     "place_id": "0x3b05e8d266804a95:0",
     "name": "Greeshmam driving school",
     "address": "PPVP+5RP, Sivagiri Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-02 05:15:18.442491"
-  },
-  {
-    "place_id": "0x3b05bbd0036a0d57:0",
-    "name": "Vyshak Bakers",
-    "address": "",
-    "category": "Cake shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 05:15:17.268926"
   }
 ]
