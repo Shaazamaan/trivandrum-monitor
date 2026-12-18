@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05e9b68afd767d:0",
+    "name": "Hotel AmmachiVeedu",
+    "address": "QQ4H+GPV",
+    "category": "Family restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-18 15:26:20.287401"
+  },
+  {
+    "place_id": "0x3b05b1ad5cafa83f:0",
+    "name": "Ponnus beauty parlour",
+    "address": "G259+68V",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-18 15:26:19.075561"
+  },
+  {
+    "place_id": "0x3b05b100740110d9:0",
+    "name": "MOBYTREE MOBILE SOLUTIONS",
+    "address": "F2X6+56M, Thachottukavu - Thirumala Rd",
+    "category": "Cell phone store",
+    "phone": "+91 81389 19866",
+    "website": null,
+    "discovered_at": "2026-12-18 15:26:17.596824"
+  },
+  {
     "place_id": "0x3b05c924e1f44c89:0",
     "name": "Aasraya Communiy Medicals",
     "address": "Chullimanoor",
@@ -8971,32 +8998,5 @@
     "phone": "+91 97440 87720",
     "website": null,
     "discovered_at": "2026-12-02 06:24:15.241104"
-  },
-  {
-    "place_id": "0x3b05b1c6f66d2103:0",
-    "name": "Souhridham Boutique",
-    "address": "Closes 6:30 PM",
-    "category": "Open",
-    "phone": "+91 89217 95972",
-    "website": null,
-    "discovered_at": "2026-12-02 06:24:13.864085"
-  },
-  {
-    "place_id": "0x3b05b100719bff65:0",
-    "name": "Saraswathi Vidyalaya Preschool, Kattakada",
-    "address": "Closes 5 PM",
-    "category": "Open",
-    "phone": "+91 97444 00609",
-    "website": null,
-    "discovered_at": "2026-12-02 06:24:12.627177"
-  },
-  {
-    "place_id": "0x3b05b16ad22830d3:0",
-    "name": "Arun Homeo Clinic",
-    "address": "Main Rd, near Supriya",
-    "category": "Doctor",
-    "phone": "+91 93494 55528",
-    "website": null,
-    "discovered_at": "2026-12-02 06:24:11.411053"
   }
 ]
