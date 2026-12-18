@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b912e0ea64cd:0",
+    "name": "Artech Varsha",
+    "address": "",
+    "category": "Apartment complex",
+    "phone": "+91 98476 00600",
+    "website": null,
+    "discovered_at": "2026-12-18 19:07:27.875333"
+  },
+  {
     "place_id": "0x3b05bb1c8c01d30b:0",
     "name": "The Curry Lounge Restaurant",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-02 06:38:38.705380"
-  },
-  {
-    "place_id": "0x3b05af75952cda1b:0",
-    "name": "Dr Divyalekshmi's \"Vaishnavam \"Ayurveda and panchakarma clinic",
-    "address": "Bus Stop, Kallummoodu Junction, Balaramapuram - Poovar Rd",
-    "category": "Ayurvedic clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 06:31:31.255229"
   }
 ]
