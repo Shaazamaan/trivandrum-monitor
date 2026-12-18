@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb2bc6c51231:0",
+    "name": "Tryambakam Boutique",
+    "address": "Bava tower, Market Road",
+    "category": "Clothing store",
+    "phone": "+91 97444 57288",
+    "website": null,
+    "discovered_at": "2026-12-18 14:55:29.045839"
+  },
+  {
+    "place_id": "0x3b05bb4a3b2c24a5:0",
+    "name": "The Bow Story",
+    "address": "First Floor, Opp: to Peter England Store, Mall of Travancore, The Bow Story",
+    "category": "Jewelry store",
+    "phone": "+91 94006 72022",
+    "website": null,
+    "discovered_at": "2026-12-18 14:55:27.512287"
+  },
+  {
     "place_id": "0x3b05b900237cf443:0",
     "name": "peroorkada trivandrum Kerala India",
     "address": "Latha bhavan, vadakekara ayoorkonam",
@@ -8980,23 +8998,5 @@
     "phone": "+91 70259 05261",
     "website": null,
     "discovered_at": "2026-12-02 06:24:10.197394"
-  },
-  {
-    "place_id": "0x3b05b1b96d290c53:0",
-    "name": "Chaitanya Multi-speciality Dental clinic",
-    "address": "opposite to KSEB Office",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 06:24:08.829716"
-  },
-  {
-    "place_id": "0x3b05becbfb8188cf:0",
-    "name": "Cute Beads",
-    "address": "Kochillam Tower",
-    "category": "Boutique",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 05:43:36.847422"
   }
 ]
