@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bb000c4cfe93:0",
+    "name": "Cott",
+    "address": "192, Evra Hostel Rd",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-18 00:26:39.944219"
+  },
+  {
+    "place_id": "0x3b05b9caf181bd3b:0",
+    "name": "Kerala Wings",
+    "address": "2,4, TC22, 2801, Sankar Ln",
+    "category": "Taxi service",
+    "phone": "+91 90375 02502",
+    "website": null,
+    "discovered_at": "2026-12-18 00:26:38.760760"
+  },
+  {
+    "place_id": "0x3b05bbb40ae94179:0",
+    "name": "Comsol",
+    "address": "",
+    "category": "Cell phone store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-18 00:26:37.505202"
+  },
+  {
     "place_id": "0x3b05bb57b03c89e3:0",
     "name": "RIYAS SOUNDS& EVENTS",
     "address": "Manacaud Valiyapalli Rd",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-01 15:23:26.558961"
-  },
-  {
-    "place_id": "0x3b05a5ee92decad3:0",
-    "name": "Haifa Gold Covering",
-    "address": "Pachalloor juma masjid",
-    "category": "Jewelry store",
-    "phone": "+91 72933 69629",
-    "website": null,
-    "discovered_at": "2026-12-01 15:23:25.298373"
-  },
-  {
-    "place_id": "0x3b05bd642a7481cf:0",
-    "name": "UK fitness GYM",
-    "address": "91/2517Usha Nivas karikkakom po",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 15:23:23.898085"
-  },
-  {
-    "place_id": "0x3b05b99ec0f385cd:0",
-    "name": "Muthoot Green Valley Mist",
-    "address": "GXV9+JF2",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-01 14:45:58.043811"
   }
 ]
