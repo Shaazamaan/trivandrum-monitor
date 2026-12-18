@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb1c8c01d30b:0",
+    "name": "The Curry Lounge Restaurant",
+    "address": "",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-18 18:14:41.927004"
+  },
+  {
     "place_id": "0x3b05ba2dead5e283:0",
     "name": "Mohan & Mohan Associates",
     "address": "A, 21, Jawahar Nagar Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-02 06:31:31.255229"
-  },
-  {
-    "place_id": "0x3b05b10e3bccc635:0",
-    "name": "Online events and catering servic",
-    "address": "milk product, near Muraliya",
-    "category": "Catering food and drink supplier",
-    "phone": "+91 90482 26690",
-    "website": null,
-    "discovered_at": "2026-12-02 06:24:17.690505"
   }
 ]
