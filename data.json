@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c924e1f44c89:0",
+    "name": "Aasraya Communiy Medicals",
+    "address": "Chullimanoor",
+    "category": "Pharmacy",
+    "phone": "+91 94461 83307",
+    "website": null,
+    "discovered_at": "2026-12-18 15:18:18.777356"
+  },
+  {
     "place_id": "0x3b05bb2bc6c51231:0",
     "name": "Tryambakam Boutique",
     "address": "Bava tower, Market Road",
@@ -8989,14 +8998,5 @@
     "phone": "+91 93494 55528",
     "website": null,
     "discovered_at": "2026-12-02 06:24:11.411053"
-  },
-  {
-    "place_id": "0x3b05b150c5b3ea17:0",
-    "name": "Crown dental clinic",
-    "address": "Closes 7 PM",
-    "category": "Open",
-    "phone": "+91 70259 05261",
-    "website": null,
-    "discovered_at": "2026-12-02 06:24:10.197394"
   }
 ]
