@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05afbee29443fb:0",
+    "name": "J L Textiles",
+    "address": "Neyyattinkara Kattakkada Rd, Thozhukkal",
+    "category": "Clothing store",
+    "phone": "+91 95674 71231",
+    "website": null,
+    "discovered_at": "2026-12-19 18:46:40.564472"
+  },
+  {
+    "place_id": "0x3b05ad0048ef7c4b:0",
+    "name": "ASWAS COMMUNITY PHARMACY",
+    "address": "Marayamuttom, Amaravila Ottasekharamangalam Rd",
+    "category": "Pharmacy",
+    "phone": "+91 70123 78098",
+    "website": null,
+    "discovered_at": "2026-12-19 18:46:39.312782"
+  },
+  {
     "place_id": "0x3b05bbbb4ed3ffff:0",
     "name": "Spa Relux Kerala",
     "address": "3rd floor, Al Rawda Tower, opp. TRINS School",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-02 22:35:21.592175"
-  },
-  {
-    "place_id": "0x3b05b9e3955af87b:0",
-    "name": "Zeenath Fried Chicken (ZFC)",
-    "address": "Valicode",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 22:14:10.736507"
-  },
-  {
-    "place_id": "0x3b05e865e67af2d1:0",
-    "name": "URBAN MOBILES",
-    "address": "QQ7R+23H, Varkala Kallambalam Rd",
-    "category": "Cell phone store",
-    "phone": "+91 90372 79797",
-    "website": null,
-    "discovered_at": "2026-12-02 20:54:37.236937"
   }
 ]
