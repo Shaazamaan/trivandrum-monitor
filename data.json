@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb9f2c3b277b:0",
+    "name": "Robert Cafe",
+    "address": "Robert Cafe",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-19 20:29:45.588580"
+  },
+  {
     "place_id": "0x3b05c12487010f13:0",
     "name": "Maysa mini mart",
     "address": "Nannattukavu Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-02 22:35:24.242780"
-  },
-  {
-    "place_id": "0x3b05abaa167da087:0",
-    "name": "FASHION POINT",
-    "address": "S 89, FASHION POINT, INCHIVILA, opposite A R BULLET WORKSHOP",
-    "category": "Clothing store",
-    "phone": "+91 98951 44402",
-    "website": null,
-    "discovered_at": "2026-12-02 22:35:22.884632"
   }
 ]
