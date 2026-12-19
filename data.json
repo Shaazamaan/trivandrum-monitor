@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbe57f8d3efd:0",
+    "name": "Unicorn Holiday",
+    "address": "Opens 10 AM Mon",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-19 23:32:02.383636"
+  },
+  {
     "place_id": "0x3b05b90040e1ef2b:0",
     "name": "Basket Bite",
     "address": "GWG9+6M2, Ulloor - Akkulam Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 94475 66097",
     "website": null,
     "discovered_at": "2026-12-02 22:35:30.722400"
-  },
-  {
-    "place_id": "0x3b05c1ef7bbde597:0",
-    "name": "Medizone Hospital",
-    "address": "",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 22:35:29.292277"
   }
 ]
