@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbb6b9295d35:0",
+    "name": "STUDIO MOON",
+    "address": "STUDIO MOON, USRA 151, Udarasiromani Rd",
+    "category": "Design engineer",
+    "phone": "+91 94963 73400",
+    "website": null,
+    "discovered_at": "2026-12-19 15:42:32.126390"
+  },
+  {
+    "place_id": "0x3b05bb579ad58bb7:0",
+    "name": "Esar Deepam",
+    "address": "GX39+46V",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-19 15:42:30.943407"
+  },
+  {
     "place_id": "0x3b05b18a4dc054cb:0",
     "name": "pankajakasthuri Ayurveda Medical College & PG Centre",
     "address": "PANKAJAKASTHURI AYURVEDA MEDICAL COLLEGE & PG CENTRE",
@@ -8980,23 +8998,5 @@
     "phone": "+91 63583 26927",
     "website": null,
     "discovered_at": "2026-12-02 14:06:55.605684"
-  },
-  {
-    "place_id": "0x3b05afca9cd4ec47:0",
-    "name": "Popys Restaurant",
-    "address": "",
-    "category": "Eclectic restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 13:50:07.773264"
-  },
-  {
-    "place_id": "0x3b05b95e8ba2c17f:0",
-    "name": "Apsara Textiles",
-    "address": "Kedaram Shopping Complex",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 13:34:24.397449"
   }
 ]
