@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b121d683c0bb:0",
+    "name": "Neethi Medical Lab",
+    "address": "Taluk Hospital, opp. Malayinkeezhu - Ooruttambalam Road",
+    "category": "Medical laboratory",
+    "phone": "+91 85929 64777",
+    "website": null,
+    "discovered_at": "2026-12-19 06:38:34.628684"
+  },
+  {
+    "place_id": "0x3b05bb687e3069c5:0",
+    "name": "The Beauty & Wellness Spa",
+    "address": "Brigadier Road, Vikas Bhavan Rd",
+    "category": "Spa",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-19 06:38:33.027168"
+  },
+  {
     "place_id": "0x697507ab32edd1e5:0",
     "name": "Planet Seller",
     "address": "Closes 7 PM",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-02 10:03:08.609438"
-  },
-  {
-    "place_id": "0x3b05c100027dd183:0",
-    "name": "Luxe N Glam",
-    "address": "Closes 9 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 09:12:31.650194"
-  },
-  {
-    "place_id": "0x3b05c0a2feac7dff:0",
-    "name": "FLORA Boutique",
-    "address": "JV9X+53M, Kazhakoottam - Thaikod Rd",
-    "category": "Boutique",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 09:12:30.295722"
   }
 ]
