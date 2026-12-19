@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9a40044c17d:0",
+    "name": "SFS Avenue",
+    "address": "",
+    "category": "Apartment building",
+    "phone": "+91 79947 77945",
+    "website": null,
+    "discovered_at": "2026-12-19 22:04:14.061778"
+  },
+  {
     "place_id": "0x3b05bb9f2c3b277b:0",
     "name": "Robert Cafe",
     "address": "Robert Cafe",
@@ -8989,14 +8998,5 @@
     "phone": "+91 95620 86011",
     "website": null,
     "discovered_at": "2026-12-02 22:35:25.479024"
-  },
-  {
-    "place_id": "0x3b05ab82bc841477:0",
-    "name": "R.S HOLIDAYS",
-    "address": "942X+73J",
-    "category": "Tour agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 22:35:24.242780"
   }
 ]
