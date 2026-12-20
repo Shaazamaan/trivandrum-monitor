@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bf70d2a174d1:0",
+    "name": "Vibe house cafe",
+    "address": "Thumba Aarattuvazhi kadal Purampok",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-20 20:29:38.413007"
+  },
+  {
     "place_id": "0x3b05ba0f9a104e03:0",
     "name": "KRISHNA MEDICALS",
     "address": "Kunnumpara Jn, Vattiyoorkavu - Kulasekharam Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-03 10:56:38.576690"
-  },
-  {
-    "place_id": "0x3b05bbc43e22e34b:0",
-    "name": "India Bulls Housing Finance Limited",
-    "address": "Tc 11/36-2, Sai Krishna Building PMG, Junction, Pattom Rd",
-    "category": "Financial institution",
-    "phone": "+91 99996 47514",
-    "website": null,
-    "discovered_at": "2026-12-03 10:20:22.484696"
   }
 ]
