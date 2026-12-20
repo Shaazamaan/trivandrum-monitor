@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05efbcc481bd41:0",
+    "name": "Bike Rental shop",
+    "address": "Odayam Beach Road",
+    "category": "Tour operator",
+    "phone": "+91 99958 81760",
+    "website": null,
+    "discovered_at": "2026-12-20 22:17:52.035457"
+  },
+  {
     "place_id": "0x3b05bb6dc2fc3149:0",
     "name": "Rental Kings",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-03 10:56:43.712862"
-  },
-  {
-    "place_id": "0x3b05ef002672c529:0",
-    "name": "Cinnamon",
-    "address": "N Cliff Rd, opposite Garden Bay Resorts and Hotel, beside Darjeeling Cafe",
-    "category": "Eclectic restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-03 10:56:42.316639"
   }
 ]
