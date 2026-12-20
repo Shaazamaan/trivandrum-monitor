@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bb6dc2fc3149:0",
+    "name": "Rental Kings",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 98460 99900",
+    "website": null,
+    "discovered_at": "2026-12-20 20:37:17.615673"
+  },
+  {
+    "place_id": "0x3b05c84d2878315f:0",
+    "name": "Ayurjeni Ayurvedic Clinic",
+    "address": "J3V4+W7X, Thiruvananthapuram - Ponmudi Rd",
+    "category": "Hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-20 20:37:16.441102"
+  },
+  {
+    "place_id": "0x3b05b757b951de07:0",
+    "name": "Rathna Supermarket",
+    "address": "Opens 8:30 AM",
+    "category": "Closed",
+    "phone": "+91 94463 14223",
+    "website": null,
+    "discovered_at": "2026-12-20 20:37:15.213394"
+  },
+  {
     "place_id": "0x3b05bf70d2a174d1:0",
     "name": "Vibe house cafe",
     "address": "Thumba Aarattuvazhi kadal Purampok",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-03 10:56:42.316639"
-  },
-  {
-    "place_id": "0x3b05ef20444a937f:0",
-    "name": "ARABIAN GRILL",
-    "address": "Closes 10:30 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-03 10:56:41.032277"
-  },
-  {
-    "place_id": "0x3b05efe2dfd7e7ad:0",
-    "name": "Zeit Restaurant",
-    "address": "Varkala-Thazhevettoor Road",
-    "category": "Family restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-03 10:56:39.813582"
-  },
-  {
-    "place_id": "0x3b05ef478d4b2c5b:0",
-    "name": "HOTEL ARYAS PURE VEG",
-    "address": "Temple Rd, near Taluk Hospital",
-    "category": "Vegetarian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-03 10:56:38.576690"
   }
 ]
