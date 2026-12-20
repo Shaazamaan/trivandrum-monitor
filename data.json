@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05ef2951d4a8bd:0",
+    "name": "Rajesh & Associates",
+    "address": "Prapancham, near Modern Clinic",
+    "category": "Tax consultant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-20 18:40:19.380475"
+  },
+  {
+    "place_id": "0x3b05e92934fafc7f:0",
+    "name": "Krishnapillai Associates",
+    "address": "second floor, No 17/349, P.S.M. Chambers",
+    "category": "Tax consultant",
+    "phone": "+91 99463 15001",
+    "website": null,
+    "discovered_at": "2026-12-20 18:40:18.165169"
+  },
+  {
+    "place_id": "0x3b05ef00184268fb:0",
+    "name": "MY TAXI VARKALA",
+    "address": "Beach Rd",
+    "category": "Taxi service",
+    "phone": "+91 98959 50293",
+    "website": null,
+    "discovered_at": "2026-12-20 18:40:16.893548"
+  },
+  {
+    "place_id": "0x3b05efed40ddd1bd:0",
+    "name": "WELLNEST SPA Varkala",
+    "address": "Black Beach, Thiruvambadi Rd",
+    "category": "Spa",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-20 18:40:15.598714"
+  },
+  {
     "place_id": "0x3b05b9005064210f:0",
     "name": "Eka Thara",
     "address": "GXJ9+X23",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-03 10:20:19.840464"
-  },
-  {
-    "place_id": "0x3b05bbfb33bcf943:0",
-    "name": "Kids Dent",
-    "address": "",
-    "category": "Dental clinic",
-    "phone": "+91 94963 43206",
-    "website": null,
-    "discovered_at": "2026-12-03 10:20:18.564646"
-  },
-  {
-    "place_id": "0x3b05bbfe46ee3549:0",
-    "name": "Ambrosia The Classic Bake House",
-    "address": "Closes 9:30 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-03 09:29:08.253025"
-  },
-  {
-    "place_id": "0x3b05bb13e4343613:0",
-    "name": "Grand Bakers",
-    "address": "",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-03 09:29:06.917366"
-  },
-  {
-    "place_id": "0x3b05bb006bb95843:0",
-    "name": "Paradise Holidays",
-    "address": "Closes 8 PM",
-    "category": "Open",
-    "phone": "+91 81380 23023",
-    "website": null,
-    "discovered_at": "2026-12-03 09:07:06.713447"
   }
 ]
