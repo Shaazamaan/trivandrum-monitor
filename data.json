@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05ba2d7499b5bd:0",
+    "name": "INDIMATE EXPERIENCES PVT LTD",
+    "address": "G1, Shyla Manor",
+    "category": "Travel agency",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-20 11:54:11.782939"
+  },
+  {
+    "place_id": "0x3b05bbe5c1a307f9:0",
+    "name": "Vision House Opticians",
+    "address": "GW8M+7PF Medical, College Rd",
+    "category": "Eye care center",
+    "phone": "+91 94000 87216",
+    "website": null,
+    "discovered_at": "2026-12-20 11:54:10.379755"
+  },
+  {
     "place_id": "0x3b05c3540d234b19:0",
     "name": "Devi scans and laboratories",
     "address": "PVJX+X7H, SH 1",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-03 07:07:38.361152"
-  },
-  {
-    "place_id": "0x3b05bb8f81616631:0",
-    "name": "WOW Chicken",
-    "address": "Ward No 73, Ground Floor",
-    "category": "Chicken restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-03 06:46:02.262963"
-  },
-  {
-    "place_id": "0x3b05af11fe54c38d:0",
-    "name": "Familymart Hypermarket Kalliyoor",
-    "address": "Higher Secondary school, Kalliyoor - Punnamoodu Road, Post, near Punnamoodu",
-    "category": "Hypermarket",
-    "phone": "+91 99473 99777",
-    "website": null,
-    "discovered_at": "2026-12-03 06:46:01.011447"
   }
 ]
