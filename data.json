@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb00599dea8f:0",
+    "name": "Cintaner cafe",
+    "address": "FX5X+5P5",
+    "category": "Coffee shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-20 03:05:54.767937"
+  },
+  {
     "place_id": "0x3b05b7f57204e225:0",
     "name": "TEA & JUICE",
     "address": "H2V6+MH5 Mancha",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-02 23:25:40.526646"
-  },
-  {
-    "place_id": "0x3b05bb476a3f8793:0",
-    "name": "Aster Labs Thirumala",
-    "address": "P.O, TC 48/2676, Annoor Bhagavathy Vilasom NSS Karayogam No: 233 Building, Mangattukadavu Thirumala Rd, near CSI Church Mangad",
-    "category": "Diagnostic center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-02 23:18:21.172217"
   }
 ]
