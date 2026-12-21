@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e9f91ef634d1:0",
+    "name": "Siv@s Internet",
+    "address": "MRW9+9C3",
+    "category": "Internet cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 00:51:43.202453"
+  },
+  {
     "place_id": "0x3b05bfd7408afe7f:0",
     "name": "Shilpa Medicals",
     "address": "Maple Square, Kariyil Rd, opp. Favourite Homes Tech square",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-03 12:09:09.296937"
-  },
-  {
-    "place_id": "0x3b05c3f53840c64f:0",
-    "name": "Hotel Kanniampuram",
-    "address": "QVCJ+49G",
-    "category": "Kerala restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-03 12:09:07.921382"
   }
 ]
