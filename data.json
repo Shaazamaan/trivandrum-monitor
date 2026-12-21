@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb3a535447c1:0",
+    "name": "Sadako Veterinary Hospital and Boarding facility",
+    "address": "Nalumukku-Kaithamukku Rd",
+    "category": "Veterinarian",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 09:39:05.978433"
+  },
+  {
     "place_id": "0x3b05b981cf4932c3:0",
     "name": "REJATH LAB, CPT, Vattiyoorkavu",
     "address": "CPT Junction, near Sree Kailasapathi Temple",
@@ -8989,14 +8998,5 @@
     "phone": "+91 90480 77602",
     "website": null,
     "discovered_at": "2026-12-04 03:05:29.677897"
-  },
-  {
-    "place_id": "0x3b05b15af1b100ed:0",
-    "name": "LIFE CARE HOSPITAL",
-    "address": "",
-    "category": "Hospital",
-    "phone": "+91 94951 02666",
-    "website": null,
-    "discovered_at": "2026-12-04 03:05:28.392972"
   }
 ]
