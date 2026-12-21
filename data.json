@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05c30071b4969b:0",
+    "name": "Kilimanoor",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 20:17:51.627132"
+  },
+  {
+    "place_id": "0x3b05c30001a20487:0",
+    "name": "Pulimath",
+    "address": "Thiruvananthapuram - Kilimanoor Rd",
+    "category": "Family restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 20:17:50.473506"
+  },
+  {
+    "place_id": "0x3b05c375809a68d5:0",
+    "name": "Naalukettu Hotel.",
+    "address": "PVQX+J8P",
+    "category": "South Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 20:17:49.323328"
+  },
+  {
+    "place_id": "0x3b05c35f17acf895:0",
+    "name": "MeenChola Restaurant",
+    "address": "PW53+W85, Kazhakoottam - Kilimanoor Rd",
+    "category": "Butcher shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 20:17:48.091304"
+  },
+  {
     "place_id": "0x3b05b7d37e1acae1:0",
     "name": "Al arafa events",
     "address": "Kattakkada Kottoor Rd",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-04 15:44:18.005633"
-  },
-  {
-    "place_id": "0x3b05b9018c78d6c1:0",
-    "name": "FITNESS FORMULA GYM",
-    "address": "Pallimukku, Vazhayila - Kallayam Rd, near Nirmalyam auditorium",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 15:44:16.759970"
-  },
-  {
-    "place_id": "0x3b05e9f0a2a13c39:0",
-    "name": "Community Pharmacy",
-    "address": "Closes 11:30 PM",
-    "category": "Open",
-    "phone": "+91 90488 48897",
-    "website": null,
-    "discovered_at": "2026-12-04 15:44:15.565299"
-  },
-  {
-    "place_id": "0x3b05b1fd02e88441:0",
-    "name": "Petz and Potz",
-    "address": "victory boys school, Bus Stop, near Nemom",
-    "category": "Aquarium shop",
-    "phone": "+91 94963 64649",
-    "website": null,
-    "discovered_at": "2026-12-04 14:58:44.573229"
-  },
-  {
-    "place_id": "0x3b05b90072dd0ca9:0",
-    "name": "Peroorkada",
-    "address": "GCN, 19, G C Nagar 1st St",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 14:58:43.372614"
   }
 ]
