@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b95e9a7a9c13:0",
+    "name": "Oman Opticals",
+    "address": "Ebenezer Building, National Highway 47",
+    "category": "Optician",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 16:13:13.857812"
+  },
+  {
+    "place_id": "0x3b05b93c2a895e59:0",
+    "name": "Amar Jyoti Eye Care & Opticals Center",
+    "address": "1011-B Anand Nahar Gwalior 474012 M.P",
+    "category": "Eye care center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 16:13:12.623362"
+  },
+  {
     "place_id": "0x3b05b9bee1511879:0",
     "name": "Dr Akhila G Nair - Dermatologist- Home consulatation",
     "address": "C3, Vaisakham, KNRA, behind LIC office",
@@ -8980,23 +8998,5 @@
     "phone": "+91 95444 84468",
     "website": null,
     "discovered_at": "2026-12-04 04:14:56.840326"
-  },
-  {
-    "place_id": "0x3b05bbec47fe50c5:0",
-    "name": "P R EXPORT",
-    "address": "opposite SP fort hospital",
-    "category": "Clothing store",
-    "phone": "+91 94469 67620",
-    "website": null,
-    "discovered_at": "2026-12-04 03:36:07.271999"
-  },
-  {
-    "place_id": "0x3b05bbe2ce14d97d:0",
-    "name": "Nachiyaar Pharma",
-    "address": "T C 2/663 Chalakuzhy Road,Opp New Busstand Medical College Junction Trivandrum Kerala, 663, Chalakuzhy Rd, opp. New Busstand Medical College Junction",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 03:05:32.323448"
   }
 ]
