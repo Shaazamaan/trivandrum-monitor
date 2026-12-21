@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b92c5fd86bfd:0",
+    "name": "Heavens Greens Saloon",
+    "address": "Ulloor - Akkulam Rd, near sv TVs",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 03:10:30.208957"
+  },
+  {
+    "place_id": "0x3b05bb2b52ef0cc1:0",
+    "name": "mobilee",
+    "address": "TC 57/3175, opposite Janaki Auditiorium P.O",
+    "category": "Cell phone accessory store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 03:10:28.820698"
+  },
+  {
+    "place_id": "0x3b05bbc311ad8ad3:0",
+    "name": "Super Saloon",
+    "address": "",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 03:10:27.489581"
+  },
+  {
     "place_id": "0x3b05bbe22928ef01:0",
     "name": "Collections Of Indira",
     "address": "appartments TC2/3031(5, Chalakuzhy Rd",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-04 00:09:43.899568"
-  },
-  {
-    "place_id": "0x3b05c345142b7647:0",
-    "name": "MAGIC MIRROR",
-    "address": "Magic Mirror, Attigal Road, opposite Cashew Factory",
-    "category": "Barber shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-03 23:25:16.384732"
-  },
-  {
-    "place_id": "0x3b05a52986c62a01:0",
-    "name": "Lakshmi Ayurveda Retreat",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 97472 05046",
-    "website": null,
-    "discovered_at": "2026-12-03 22:35:20.621563"
-  },
-  {
-    "place_id": "0x3b05c7ce684b7359:0",
-    "name": "Orotti Kada",
-    "address": "",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-03 20:16:03.824691"
   }
 ]
