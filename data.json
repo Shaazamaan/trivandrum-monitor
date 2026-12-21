@@ -1,5 +1,59 @@
 [
   {
+    "place_id": "0x3b05b9006c84eae1:0",
+    "name": "Thppuvilakam Veedu",
+    "address": "58, Neerazhi Ln",
+    "category": "Housing society",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 18:40:57.225186"
+  },
+  {
+    "place_id": "0x3b05b953d46f8cd7:0",
+    "name": "Sivodayam Residence",
+    "address": "NLRA 42, Neerazhi Ln",
+    "category": "Housing society",
+    "phone": "+91 90202 02228",
+    "website": null,
+    "discovered_at": "2026-12-21 18:40:55.979319"
+  },
+  {
+    "place_id": "0x3b05bc7dce933971:0",
+    "name": "Uday Sky Kitchen",
+    "address": "Usk, Watts Ln",
+    "category": "Catering food and drink supplier",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 18:40:54.675613"
+  },
+  {
+    "place_id": "0x3b05bbfd35691677:0",
+    "name": "Vishnu Lab and ECG",
+    "address": "Medical College, Medical College Ulloor Rd",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 18:40:53.376344"
+  },
+  {
+    "place_id": "0x3b05bbe501efb02d:0",
+    "name": "Smile Care Dental Clinic",
+    "address": "Shine Towers, Pazhaya Rd",
+    "category": "Dental clinic",
+    "phone": "+91 97464 11233",
+    "website": null,
+    "discovered_at": "2026-12-21 18:40:52.135804"
+  },
+  {
+    "place_id": "0x3b05bbe1f7cd5cab:0",
+    "name": "Active Lifestyle Wellness & Nutrition | Zumba & Yoga",
+    "address": "Jpn-5, JP Nagar Rd",
+    "category": "Dietitian",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 18:40:50.898095"
+  },
+  {
     "place_id": "0x3b05bb62d2efac4f:0",
     "name": "AUREVIA CONSULTING GROUP",
     "address": "1st floor, unison tower, opposite sbi",
@@ -8944,59 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-04 12:23:35.815298"
-  },
-  {
-    "place_id": "0x3b05bb45deb6b4d7:0",
-    "name": "JOHN'S FITNESS",
-    "address": "",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 08:02:12.045719"
-  },
-  {
-    "place_id": "0x3b05af13f714317d:0",
-    "name": "Aralumoodu",
-    "address": "C394+5VH",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 06:48:50.916415"
-  },
-  {
-    "place_id": "0x3b05bdefb805155b:0",
-    "name": "Balu Medicals",
-    "address": "FWP5+85X, Veli Sanghumugham Rd",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 05:27:55.636469"
-  },
-  {
-    "place_id": "0x3b05c1006015b1cd:0",
-    "name": "HAP Daily Arun Ice Cream",
-    "address": "MWQ4+G99",
-    "category": "Ice cream shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 05:20:15.865266"
-  },
-  {
-    "place_id": "0x3b05bf0059683a6f:0",
-    "name": "Raz Milano Juice Hub",
-    "address": "HVVM+2W4",
-    "category": "Coffee shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 04:44:03.843712"
-  },
-  {
-    "place_id": "0x3b05bbcbe7ab1ca1:0",
-    "name": "WeArch Developers Trivandrum",
-    "address": "Udayagiri Building, Museum - Nanthencode Rd",
-    "category": "Architect",
-    "phone": "+91 63574 44111",
-    "website": null,
-    "discovered_at": "2026-12-04 04:14:58.241648"
   }
 ]
