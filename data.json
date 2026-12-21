@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e91de39a1073:0",
+    "name": "Aswas community pharmacy, Varkala road kallambalm",
+    "address": "Varkala Kallambalam Rd",
+    "category": "Drug store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-21 20:41:54.490224"
+  },
+  {
     "place_id": "0x3b05c30071b4969b:0",
     "name": "Kilimanoor",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-04 15:44:19.460300"
-  },
-  {
-    "place_id": "0x3b05e93bfe8f038b:0",
-    "name": "TRAVELIZO",
-    "address": "Travelizo travels, near SB LAND",
-    "category": "Travel agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 15:44:18.005633"
   }
 ]
