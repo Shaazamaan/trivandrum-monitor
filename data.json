@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05c90022068591:0",
+    "name": "Royal gardens Market junction vithura",
+    "address": "M3FQ+FHP, SH45",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 01:42:37.650901"
+  },
+  {
+    "place_id": "0x3b05b105b7232247:0",
+    "name": "GR Supermarket",
+    "address": "62/B, Kattuvila, Peyad P.O., Vilappil",
+    "category": "Supermarket",
+    "phone": "+91 98959 88148",
+    "website": null,
+    "discovered_at": "2026-12-22 01:42:36.391913"
+  },
+  {
+    "place_id": "0x3b05c9c26ff8edf7:0",
+    "name": "Janasraya",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 90723 31677",
+    "website": null,
+    "discovered_at": "2026-12-22 01:42:35.171839"
+  },
+  {
     "place_id": "0x3b05ad5394037e47:0",
     "name": "LATHA MEDICALS",
     "address": "45, Parasuvaikkal, Manivilla",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-04 19:49:50.051077"
-  },
-  {
-    "place_id": "0x3b05ab2c8eba199b:0",
-    "name": "BLACK BEARD HAIR STUDIO",
-    "address": "Opens 9 AM",
-    "category": "Closed",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 19:49:48.755675"
-  },
-  {
-    "place_id": "0x3b05ab643874b92f:0",
-    "name": "D. S Beautyparlour Treatment",
-    "address": "9537+FPH, Parassala Vellarada Rd",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 19:49:47.492286"
-  },
-  {
-    "place_id": "0x3b05ab83da3dfd11:0",
-    "name": "NITHYA makeover BEAUTY & HAIR",
-    "address": "943V+RW4",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 19:49:46.027172"
   }
 ]
