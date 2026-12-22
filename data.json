@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb00733be033:0",
+    "name": "princes phone",
+    "address": "Near, Masjid Rd",
+    "category": "Mobile phone repair shop",
+    "phone": "+91 95266 00075",
+    "website": null,
+    "discovered_at": "2026-12-22 03:48:07.841887"
+  },
+  {
     "place_id": "0x3b05af67d29e32a9:0",
     "name": "Dr. Smile Dental Lounge",
     "address": "C2J9+W48, Kaliyoor - Punnamoodu Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-04 19:50:01.007293"
-  },
-  {
-    "place_id": "0x3b05ab00618f8a4b:0",
-    "name": "Sudha beauty care",
-    "address": "85PC+3MM, R.C St Rd",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 19:49:59.665506"
   }
 ]
