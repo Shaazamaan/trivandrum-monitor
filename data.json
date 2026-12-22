@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb09a8a7b229:0",
+    "name": "Belly's Cafe",
+    "address": "Closes 12 AM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 09:57:42.538257"
+  },
+  {
     "place_id": "0x3b05e9b34c6a6817:0",
     "name": "Kallambalam Junction",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": "+91 93881 00090",
     "website": null,
     "discovered_at": "2026-12-05 09:55:22.068384"
-  },
-  {
-    "place_id": "0x48e847912a76d14b:0",
-    "name": "Scinome Consulting and Training Services",
-    "address": "Fourth Floor, Capital Towers, Mahatma Gandhi Rd",
-    "category": "Biotechnology company",
-    "phone": "+91 85474 80296",
-    "website": null,
-    "discovered_at": "2026-12-05 09:55:20.865019"
   }
 ]
