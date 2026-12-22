@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb29c85fea4d:0",
+    "name": "GC CAFE",
+    "address": "opposite irani restaurant",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 19:28:16.882189"
+  },
+  {
+    "place_id": "0x3b05bbe645b8d451:0",
+    "name": "Amma Medicals",
+    "address": "Karamana Neeramkara, opp. Tvs",
+    "category": "Pharmacy",
+    "phone": "+91 96334 00128",
+    "website": null,
+    "discovered_at": "2026-12-22 19:28:15.356471"
+  },
+  {
     "place_id": "0x3b05bbca1cc74e97:0",
     "name": "La Gracia by wefa",
     "address": "Symphony Building, Kuravankonam - Maruthoor Rd",
@@ -8980,23 +8998,5 @@
     "phone": "+91 90201 41514",
     "website": null,
     "discovered_at": "2026-12-05 13:44:12.067869"
-  },
-  {
-    "place_id": "0x3b05bb00302b3aad:0",
-    "name": "KFC",
-    "address": "Ground Floor, Trivandrum Vizhinjam Rd",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-05 13:44:10.715699"
-  },
-  {
-    "place_id": "0x3b05bb72764c80bf:0",
-    "name": "Natural Ayurveda Therapi clinic",
-    "address": "My G shop, opposite side",
-    "category": "Medical clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-05 13:44:09.294043"
   }
 ]
