@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05e93987ef5d09:0",
+    "name": "Tenzing Entrance Coaching Centre",
+    "address": "Kailasam Arcade, BTS Rd, near Kalyan Jewellers",
+    "category": "Educational consultant",
+    "phone": "+91 99953 32826",
+    "website": null,
+    "discovered_at": "2026-12-22 10:43:06.255832"
+  },
+  {
+    "place_id": "0x3b05e989df3245a1:0",
+    "name": "Veto Psc Coaching Center",
+    "address": "Palace Rd, near Amman Kovil",
+    "category": "Coaching center",
+    "phone": "+91 90204 22722",
+    "website": null,
+    "discovered_at": "2026-12-22 10:43:04.861811"
+  },
+  {
     "place_id": "0x3b05bb09a8a7b229:0",
     "name": "Belly's Cafe",
     "address": "Closes 12 AM",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-05 11:01:04.012979"
-  },
-  {
-    "place_id": "0x3b05a58a59e6c745:0",
-    "name": "Geethanjali Hospital",
-    "address": "",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-05 10:32:16.992816"
-  },
-  {
-    "place_id": "0x3b05bb9100057667:0",
-    "name": "Innovate Designers & Builders",
-    "address": "P.O, Krishna Flat, TC 93/1944 KRA 111A, Railway Station Rd",
-    "category": "Home builder",
-    "phone": "+91 93881 00090",
-    "website": null,
-    "discovered_at": "2026-12-05 09:55:22.068384"
   }
 ]
