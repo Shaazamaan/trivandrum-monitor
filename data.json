@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e9f9a3436cad:0",
+    "name": "Polimel Tower",
+    "address": "MRW8+MMM, Behind Montana Tower, Main Rd",
+    "category": "Apartment complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 13:20:50.594948"
+  },
+  {
     "place_id": "0x3b05b914e079b9e9:0",
     "name": "Cafe Roastory",
     "address": "Cafe Roastory",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-05 12:44:16.446350"
-  },
-  {
-    "place_id": "0x3b05ef2830b3032f:0",
-    "name": "Aysha Jewellery",
-    "address": "Temple Rd",
-    "category": "Jeweler",
-    "phone": "+91 99953 83963",
-    "website": null,
-    "discovered_at": "2026-12-05 12:44:15.199684"
   }
 ]
