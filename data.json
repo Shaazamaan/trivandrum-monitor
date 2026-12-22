@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c3e6c529f745:0",
+    "name": "Tea Shop, Chaya Kadi",
+    "address": "near police station",
+    "category": "Coffee shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 04:02:26.973184"
+  },
+  {
     "place_id": "0x3b05af55028aa9c3:0",
     "name": "AHALYA GOLDPARK",
     "address": "9352+QMW, Road",
@@ -8989,14 +8998,5 @@
     "phone": "+91 98464 04097",
     "website": null,
     "discovered_at": "2026-12-05 03:10:26.206424"
-  },
-  {
-    "place_id": "0x3b05bba83ec4e69d:0",
-    "name": "Xclusive Care",
-    "address": "CR Complex, Plamoodu - Thekkamoodu Rd, opposite HP Petrol Pump",
-    "category": "Mobile phone repair shop",
-    "phone": "+91 99955 76992",
-    "website": null,
-    "discovered_at": "2026-12-05 02:05:47.480415"
   }
 ]
