@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bf00235f26c9:0",
+    "name": "Cozy Kitchen Times",
+    "address": "HVC3+67H",
+    "category": "Coffee shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 08:25:05.626806"
+  },
+  {
     "place_id": "0x3b05b95738aa1aab:0",
     "name": "Nakshathra Takeaway & Fast food",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-05 09:40:42.783110"
-  },
-  {
-    "place_id": "0x3b05bbbb486133ad:0",
-    "name": "Careerline Travel Consultant",
-    "address": "Mullasseri Tower, Gandhari Amman Kovil Rd",
-    "category": "Travel agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-05 09:40:41.393229"
   }
 ]
