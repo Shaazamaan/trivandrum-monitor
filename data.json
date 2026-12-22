@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e9b34c6a6817:0",
+    "name": "Kallambalam Junction",
+    "address": "",
+    "category": "Historical landmark",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 09:32:17.135311"
+  },
+  {
     "place_id": "0x3b05bf00235f26c9:0",
     "name": "Cozy Kitchen Times",
     "address": "HVC3+67H",
@@ -8989,14 +8998,5 @@
     "phone": "+91 85474 80296",
     "website": null,
     "discovered_at": "2026-12-05 09:55:20.865019"
-  },
-  {
-    "place_id": "0x3b05bbd3e075f1ef:0",
-    "name": "AndThen Travels",
-    "address": "Aspinwall House, Pattom - Kowdiar Rd",
-    "category": "Travel agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-05 09:40:42.783110"
   }
 ]
