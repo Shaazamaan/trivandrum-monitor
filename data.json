@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05af67d29e32a9:0",
+    "name": "Dr. Smile Dental Lounge",
+    "address": "C2J9+W48, Kaliyoor - Punnamoodu Rd",
+    "category": "Dental clinic",
+    "phone": "+91 99467 47750",
+    "website": null,
+    "discovered_at": "2026-12-22 03:41:07.627507"
+  },
+  {
     "place_id": "0x3b05b97a71405725:0",
     "name": "Silver Castle Green Woods",
     "address": "Closes 5 PM",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-04 19:49:59.665506"
-  },
-  {
-    "place_id": "0x3b05ab003f75afbb:0",
-    "name": "Royal Touch makeovar",
-    "address": "85V8+X84",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 19:49:58.335681"
   }
 ]
