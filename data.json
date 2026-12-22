@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbdb1311f833:0",
+    "name": "Amma Royal Family Restaurant",
+    "address": "opposite public health lab",
+    "category": "Kerala restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 02:27:21.730742"
+  },
+  {
     "place_id": "0x3b05bff3bef77a77:0",
     "name": "Surabhi Bakery And Stores",
     "address": "GWJ5+F6F, Chalakuzhy Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-04 19:49:56.960935"
-  },
-  {
-    "place_id": "0x3b05ab00661864b9:0",
-    "name": "Royal Touch Makeovar freelancer Vidhya Trivandrum",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 19:49:55.587492"
   }
 ]
