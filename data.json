@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bbb68be8146d:0",
+    "name": "Wizzmoni Financial Services Ltd, Trivandrum - Vazhuthacaud Branch",
+    "address": "TC 14/1727/3, Lakshmi Chambers, Ganapathy Temple Rd",
+    "category": "Travel agency",
+    "phone": "+91 75940 01909",
+    "website": null,
+    "discovered_at": "2026-12-22 04:54:50.503355"
+  },
+  {
+    "place_id": "0x3b05bba6a6778603:0",
+    "name": "Canberra Pharma",
+    "address": "Vth Floor, Carmel Towers, Thiruvananthapuram - Neyyar Dam Rd",
+    "category": "Pharmaceutical products wholesaler",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 04:54:49.271975"
+  },
+  {
+    "place_id": "0x3b05ba33406b1eef:0",
+    "name": "Zidaan Medical Center",
+    "address": "1 &2, ZM ENCLAVE, TC 44/909, Junction",
+    "category": "Medical certificate service",
+    "phone": "+91 62823 90451",
+    "website": null,
+    "discovered_at": "2026-12-22 04:54:48.070561"
+  },
+  {
     "place_id": "0x3b05bef960213c3f:0",
     "name": "Clinipace Clinical Research Private Limited",
     "address": "B16,",
@@ -8971,32 +8998,5 @@
     "phone": "+91 92072 18022",
     "website": null,
     "discovered_at": "2026-12-05 05:49:04.903388"
-  },
-  {
-    "place_id": "0x3b05bb66656037bb:0",
-    "name": "Maple Creek Infra Spaces – Trivandrum",
-    "address": "TC 25, Kurunganoor Jn, Suffis Arcade, 704 (1",
-    "category": "Construction company",
-    "phone": "+91 79008 20052",
-    "website": null,
-    "discovered_at": "2026-12-05 04:37:01.962036"
-  },
-  {
-    "place_id": "0x3b05bb4d560bdbcb:0",
-    "name": "NADAN FOOD STORIES",
-    "address": "RAJ BHAVAN, PRA 72, POTTAKUZHI, Gowreesapattom Rd",
-    "category": "Takeout Restaurant",
-    "phone": "+91 70124 47716",
-    "website": null,
-    "discovered_at": "2026-12-05 04:37:00.618521"
-  },
-  {
-    "place_id": "0x3b05b9fb155bacef:0",
-    "name": "Sahasra Boutique",
-    "address": "near Bus Stop",
-    "category": "Boutique",
-    "phone": "+91 89219 57020",
-    "website": null,
-    "discovered_at": "2026-12-05 03:52:57.056008"
   }
 ]
