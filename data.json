@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c7005e2e9067:0",
+    "name": "SANA Medicare pharmacy",
+    "address": "JX9W+8XV",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 06:54:56.450705"
+  },
+  {
     "place_id": "0x3b05bb767b77b545:0",
     "name": "Dr. Stanley's Siddha Clinic",
     "address": "ENRA - 103, Junction, Attakulangara - Enchakkal Rd, near Bank Of Baroda",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-05 06:48:09.179920"
-  },
-  {
-    "place_id": "0x290c39e5aa494243:0",
-    "name": "Realme Exclusive Service Center Thiruvananthapuram",
-    "address": "",
-    "category": "Phone repair service",
-    "phone": "+91 73066 75886",
-    "website": null,
-    "discovered_at": "2026-12-05 06:10:59.519164"
   }
 ]
