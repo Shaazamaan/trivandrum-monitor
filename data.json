@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bff3bef77a77:0",
+    "name": "Surabhi Bakery And Stores",
+    "address": "GWJ5+F6F, Chalakuzhy Rd",
+    "category": "Bakery",
+    "phone": "+91 99952 11154",
+    "website": null,
+    "discovered_at": "2026-12-22 02:12:24.794705"
+  },
+  {
+    "place_id": "0x3b05bbe07d446d07:0",
+    "name": "Shanti's Bakery",
+    "address": "RS Complex",
+    "category": "Bakery",
+    "phone": "+91 99471 10057",
+    "website": null,
+    "discovered_at": "2026-12-22 02:12:23.564756"
+  },
+  {
+    "place_id": "0x3b05bbde9cc949b5:0",
+    "name": "Kichoos Family Restaurant",
+    "address": "",
+    "category": "Family restaurant",
+    "phone": "+91 90377 94415",
+    "website": null,
+    "discovered_at": "2026-12-22 02:12:22.321104"
+  },
+  {
     "place_id": "0x3b05b1d31f7c834b:0",
     "name": "Phoenix Special Tuition Centre",
     "address": "F39C+QJQ",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-04 19:49:55.587492"
-  },
-  {
-    "place_id": "0x3b05ab77c5a3f5a1:0",
-    "name": "Muruga HAIR DRESSING",
-    "address": "84XX+4QP",
-    "category": "Hair salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 19:49:54.228671"
-  },
-  {
-    "place_id": "0x3b05ad017e0279fd:0",
-    "name": "Grace Apartment",
-    "address": "Grace Apt, Karakadu Jn Parusuvaikal",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 19:49:52.676122"
-  },
-  {
-    "place_id": "0x3b05ab5297792bef:0",
-    "name": "Hairways Men Salon KALIYAKAVILLAI",
-    "address": "85JF+PQC, Ottamaram, near Sree Ambal granites and tiles",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-04 19:49:51.338284"
   }
 ]
