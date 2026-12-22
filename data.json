@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05a50029b041e3:0",
+    "name": "Ambadi",
+    "address": "92X2+84H",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-22 00:37:22.164246"
+  },
+  {
     "place_id": "0x3b05af96ac9d85cb:0",
     "name": "Lavanya Bakery and Restaurant",
     "address": "Kanjiramkulam Pulluvila Road",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-04 19:06:20.299846"
-  },
-  {
-    "place_id": "0x3b05b950448443e3:0",
-    "name": "Dr Bhatia Medical Coaching Institute,Trivandrum",
-    "address": "",
-    "category": "Coaching center",
-    "phone": "+91 75111 76888",
-    "website": null,
-    "discovered_at": "2026-12-04 19:06:18.966335"
   }
 ]
