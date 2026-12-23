@@ -1,5 +1,68 @@
 [
   {
+    "place_id": "0x3b05e900349b51af:0",
+    "name": "Dr Shyam D Gopal Clinic Varkala.",
+    "address": "PPHR+798, Marakkada Road, Junction, Varkala Kallambalam Rd",
+    "category": "Medical clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 16:48:14.383787"
+  },
+  {
+    "place_id": "0x3b05e92ba096a173:0",
+    "name": "City Speciality Dental Centre",
+    "address": "PPHP+QMC",
+    "category": "Hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 16:48:13.136264"
+  },
+  {
+    "place_id": "0x3b05e900c77410a5:0",
+    "name": "Dr Geethu's Orthodontic Speciality Dental Clinic",
+    "address": "Rm no. 288c, Bismi Complex, 288d",
+    "category": "Dental clinic",
+    "phone": "+91 81290 23805",
+    "website": null,
+    "discovered_at": "2026-12-23 16:48:11.682650"
+  },
+  {
+    "place_id": "0x3b05bf000f2d4ec1:0",
+    "name": "Newroma Tours and Resorts Pvt Ltd Head office",
+    "address": "HW36+F3R",
+    "category": "Corporate office",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 16:48:10.441201"
+  },
+  {
+    "place_id": "0x3b05beced23c9b99:0",
+    "name": "GIFT",
+    "address": "",
+    "category": "Research institute",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 16:48:09.138690"
+  },
+  {
+    "place_id": "0x3b05bf7fea7d62b9:0",
+    "name": "BTeach Learning Academy",
+    "address": "Bteach Learning Academy",
+    "category": "Learning center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 16:48:07.889683"
+  },
+  {
+    "place_id": "0x3b05bf7a89391f11:0",
+    "name": "TRAYATHI AYURVEDICS",
+    "address": "near nambikkal sreekrishna temple",
+    "category": "Ayurvedic clinic",
+    "phone": "+91 62824 58812",
+    "website": null,
+    "discovered_at": "2026-12-23 16:48:06.404637"
+  },
+  {
     "place_id": "0x3b05bb68494a8b0f:0",
     "name": "Glambrush Bridal Studio & Salon",
     "address": "opposite to KSEB",
@@ -8935,68 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-06 08:31:33.994897"
-  },
-  {
-    "place_id": "0x3b05b998ce6605a3:0",
-    "name": "Angel homes",
-    "address": "",
-    "category": "Apartment building",
-    "phone": "+91 80899 35545",
-    "website": null,
-    "discovered_at": "2026-12-06 08:31:32.779208"
-  },
-  {
-    "place_id": "0x3b05bfbaca468f2d:0",
-    "name": "Pulimoottil Veedu Edavacode Sreekaryam",
-    "address": "HW28+J5P",
-    "category": "Housing development",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 08:31:31.463295"
-  },
-  {
-    "place_id": "0x3b05bf24bc72377d:0",
-    "name": "T K Babu",
-    "address": "M - 64, Maithri Nagar Rd",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 08:31:30.236148"
-  },
-  {
-    "place_id": "0x3b05b9005031d859:0",
-    "name": "Ambily Nilayam",
-    "address": "Ambily Nilayam, Kariyam - Parottukonam Rd",
-    "category": "Housing development",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 08:31:29.004350"
-  },
-  {
-    "place_id": "0x3b05bb0063f29fd3:0",
-    "name": "A37, vaishnavam",
-    "address": "vaishnavam, A-37, Venchavode Lane",
-    "category": "Housing complex",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 08:31:27.617870"
-  },
-  {
-    "place_id": "0x3b05bf1290577a43:0",
-    "name": "Vikas nagar sreekariyam",
-    "address": "HW57+84M",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 08:31:26.321139"
-  },
-  {
-    "place_id": "0x3b05bb74c149fecd:0",
-    "name": "Physical Medicine and Rehabilitation (PMR) Department of Sree Chitra Tirunal Institute for Medical Sciences and Technology",
-    "address": "",
-    "category": "Physical therapist",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 08:31:24.960783"
   }
 ]
