@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb007e486741:0",
+    "name": "Jawahar Nagar",
+    "address": "Nikunjam Fortune, Jawahar Nagar Rd",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 12:36:35.565235"
+  },
+  {
     "place_id": "0x3b05c96be32fc8af:0",
     "name": "Meharin restaurant",
     "address": "High school junction",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-06 08:31:23.722592"
-  },
-  {
-    "place_id": "0x3b05bb7a500085fb:0",
-    "name": "Bodhi-The Reading Room",
-    "address": "",
-    "category": "Studying center",
-    "phone": "+91 80896 95014",
-    "website": null,
-    "discovered_at": "2026-12-06 08:09:46.433262"
   }
 ]
