@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05cf5560cd87b3:0",
+    "name": "Agasthyarmadam vaidhyasala",
+    "address": "P226+F79",
+    "category": "Hospital",
+    "phone": "+91 94468 50232",
+    "website": null,
+    "discovered_at": "2026-12-23 09:26:37.058920"
+  },
+  {
+    "place_id": "0x3b05c5f3d8d4a511:0",
+    "name": "Kochuvila furniture",
+    "address": "PWXM+M5X",
+    "category": "Furniture store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 09:26:35.818609"
+  },
+  {
     "place_id": "0x3b05b9e0a306a3eb:0",
     "name": "Vaidyaratnam Oushadhasala | Tanmatra Ayurveda Pharmacy",
     "address": "Mayur Plaza",
@@ -8980,23 +8998,5 @@
     "phone": "+91 94470 08470",
     "website": null,
     "discovered_at": "2026-12-06 05:52:58.165354"
-  },
-  {
-    "place_id": "0x3b05bf7a0708d439:0",
-    "name": "Viswas Community Pharmacy",
-    "address": "GWGH+9F6 DDRC Laboratory, Medical College Ulloor Rd",
-    "category": "Medical Center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 05:52:56.941657"
-  },
-  {
-    "place_id": "0x3b05bb2f484113cd:0",
-    "name": "NG Pharmaceutical & Surgical Distributors",
-    "address": "Medical College, PO",
-    "category": "Surgical products wholesaler",
-    "phone": "+91 88483 17117",
-    "website": null,
-    "discovered_at": "2026-12-06 05:52:55.676133"
   }
 ]
