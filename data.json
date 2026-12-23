@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb002dd099b5:0",
+    "name": "Achayans Restaurant",
+    "address": "GXF4+4RV, Pattom - Kowdiar Rd",
+    "category": "Restaurant",
+    "phone": "+91 92495 51729",
+    "website": null,
+    "discovered_at": "2026-12-23 04:22:12.564398"
+  },
+  {
     "place_id": "0x3b05ea56efbc4f33:0",
     "name": "Savithri stores",
     "address": "MQ2Q+QHQ, Kadakom Sarkara Road",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-06 03:01:25.587639"
-  },
-  {
-    "place_id": "0x3b05bbe2d211dc7b:0",
-    "name": "Aswas Community Pharmacy",
-    "address": "Shop No. ALC 01/166, Chalakuzhy Road, Medical College",
-    "category": "Pharmacy",
-    "phone": "+91 90374 88784",
-    "website": null,
-    "discovered_at": "2026-12-06 02:47:15.224949"
   }
 ]
