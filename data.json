@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b9e0a306a3eb:0",
+    "name": "Vaidyaratnam Oushadhasala | Tanmatra Ayurveda Pharmacy",
+    "address": "Mayur Plaza",
+    "category": "Pharmacy",
+    "phone": "+91 85909 06699",
+    "website": null,
+    "discovered_at": "2026-12-23 08:48:24.970384"
+  },
+  {
+    "place_id": "0x3b05b99cd93034b9:0",
+    "name": "M.G.M. MEDICALS",
+    "address": "Akhilam Commercial Complex, SH 2",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 08:48:23.805470"
+  },
+  {
     "place_id": "0x3b05bf7f8325c9ed:0",
     "name": "Seven plus smartphones",
     "address": "P.O, Krishna bhavan near panchayat office pothencode",
@@ -8980,23 +8998,5 @@
     "phone": "+91 88483 17117",
     "website": null,
     "discovered_at": "2026-12-06 05:52:55.676133"
-  },
-  {
-    "place_id": "0x3b05bb5b88c84d03:0",
-    "name": "August",
-    "address": "Stationery Shop, PMRA-C3, Pattom Pottakuzhy Rd, opposite to Smile Design Dental Clinic",
-    "category": "Stationery store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 05:23:55.825351"
-  },
-  {
-    "place_id": "0x3b05bb1d92a52247:0",
-    "name": "Mothers Cakes",
-    "address": "Closes 5 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 04:34:52.554537"
   }
 ]
