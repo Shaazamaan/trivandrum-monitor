@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05c96be32fc8af:0",
+    "name": "Meharin restaurant",
+    "address": "High school junction",
+    "category": "Biryani restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 11:55:28.884974"
+  },
+  {
+    "place_id": "0x3b05c149064593b9:0",
+    "name": "HR Digital Studio",
+    "address": "",
+    "category": "Photography studio",
+    "phone": "+91 92077 73030",
+    "website": null,
+    "discovered_at": "2026-12-23 11:55:27.538948"
+  },
+  {
+    "place_id": "0x3b05b967ec6a5ced:0",
+    "name": "Adonai Grace",
+    "address": "Kesavadasapuram - Venjaramoodu Rd",
+    "category": "Condominium complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 11:55:26.181858"
+  },
+  {
+    "place_id": "0x3b05c72fb099f1f7:0",
+    "name": "PM Jan dhan Medical Store",
+    "address": "SH 1, opp. CSB Bank",
+    "category": "Medical supply store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 11:55:24.814389"
+  },
+  {
     "place_id": "0x3b05cf5560cd87b3:0",
     "name": "Agasthyarmadam vaidhyasala",
     "address": "P226+F79",
@@ -8962,41 +8998,5 @@
     "phone": "+91 80896 95014",
     "website": null,
     "discovered_at": "2026-12-06 08:09:46.433262"
-  },
-  {
-    "place_id": "0x3b05bb0eaadef73f:0",
-    "name": "Lumos Reading Space - Reading Room",
-    "address": "",
-    "category": "Studying center",
-    "phone": "+91 97461 32649",
-    "website": null,
-    "discovered_at": "2026-12-06 08:09:44.625121"
-  },
-  {
-    "place_id": "0x3b05b13eac5a9a05:0",
-    "name": "SUN EDUCATION KATTAKADA",
-    "address": "Krishnagiri, opposite mamal hospital",
-    "category": "Educational institution",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 06:36:50.908942"
-  },
-  {
-    "place_id": "0x3b05b923a71ba509:0",
-    "name": "M2K Musik Studio",
-    "address": "+91 79073 57015",
-    "category": "Temporarily closed",
-    "phone": "+91 79073 57015",
-    "website": null,
-    "discovered_at": "2026-12-06 05:52:59.448268"
-  },
-  {
-    "place_id": "0x3b05b94e2c961165:0",
-    "name": "Triode Collections",
-    "address": "GWPG+9PJ kerala Water Authority, near KERALA WATER AUTHORITY WATER WORKS SECTION PONGUMMOODU",
-    "category": "Dress store",
-    "phone": "+91 94470 08470",
-    "website": null,
-    "discovered_at": "2026-12-06 05:52:58.165354"
   }
 ]
