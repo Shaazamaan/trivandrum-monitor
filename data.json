@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b16dde2985f9:0",
+    "name": "Kulathinkara vaidyashala",
+    "address": "G25H+G2G, Kulathinkara Rd",
+    "category": "Ayurvedic clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 17:19:01.195213"
+  },
+  {
+    "place_id": "0x3b05b10058daca65:0",
+    "name": "MK's Ayurvedic Orthopaedic & Ano-Rectal Speciality Clinic",
+    "address": "Opens 9:30 AM Thu",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 17:18:59.976560"
+  },
+  {
+    "place_id": "0x3b05a9001df86345:0",
+    "name": "Poovar Cottage",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-23 17:18:58.644833"
+  },
+  {
     "place_id": "0x3b05ba0c78345853:0",
     "name": "Neyyattinkara Marketing Co-operative Society Ltd No:T-730",
     "address": "Kundamonkadavu Brg",
@@ -8971,32 +8998,5 @@
     "phone": "+91 94977 68602",
     "website": null,
     "discovered_at": "2026-12-06 11:18:14.811871"
-  },
-  {
-    "place_id": "0x3b05bb865badaaf5:0",
-    "name": "Toni&Guy Hairdressing, Paruthikuzhi",
-    "address": "",
-    "category": "Beauty salon",
-    "phone": "+91 92490 37979",
-    "website": null,
-    "discovered_at": "2026-12-06 10:06:03.154633"
-  },
-  {
-    "place_id": "0x3b05bb0048cb4a7d:0",
-    "name": "Mobile hub",
-    "address": "Junction",
-    "category": "Cell phone store",
-    "phone": "+91 92078 82872",
-    "website": null,
-    "discovered_at": "2026-12-06 09:58:52.951279"
-  },
-  {
-    "place_id": "0x3b05ab0012aa37a1:0",
-    "name": "Ansar Fast Food",
-    "address": "Jalal Arcade ... Ppm Junction. Kaliyakkavila Parassala Post",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 09:08:46.275563"
   }
 ]
