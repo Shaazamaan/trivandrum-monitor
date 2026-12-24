@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e90024a55c77:0",
+    "name": "Meet up juice Bar & Shakes",
+    "address": "PQF4+RHG",
+    "category": "Ice cream shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 00:39:09.582456"
+  },
+  {
     "place_id": "0x3b05ea4cc5555555:0",
     "name": "Inner Peace Spa Varkala",
     "address": "MQ7J+467, junction",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-06 13:57:41.315067"
-  },
-  {
-    "place_id": "0x3b05e900065ee77f:0",
-    "name": "Queen Bakers",
-    "address": "PPHR+WG9, Varkala Kallambalam Rd",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 13:35:35.359170"
   }
 ]
