@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb591c0f7be1:0",
+    "name": "Fernways Travel Consultants Pvt. Ltd.",
+    "address": "Closes 5:30 PM",
+    "category": "Open",
+    "phone": "+91 96452 00931",
+    "website": null,
+    "discovered_at": "2026-12-24 09:23:27.932468"
+  },
+  {
+    "place_id": "0x3b05bbfd90f44ceb:0",
+    "name": "glam&fair ladies, beauty parlour",
+    "address": "near pothys hyper market",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 09:23:26.688908"
+  },
+  {
     "place_id": "0x3b05affb8ab6c719:0",
     "name": "HomeStyle Interiors",
     "address": "Ground floor, Joy plaza, Trivandrum - Nagercoil Hwy",
@@ -8980,23 +8998,5 @@
     "phone": "+91 85471 22730",
     "website": null,
     "discovered_at": "2026-12-06 19:51:21.103496"
-  },
-  {
-    "place_id": "0x3b05b11346951d7b:0",
-    "name": "Sai Multispeciality Dental Clinic Anchuthenginmoodu kattakada",
-    "address": "Sai Multispeciality Dental Clinic",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 19:01:34.171662"
-  },
-  {
-    "place_id": "0x3b05bf939dc66e2b:0",
-    "name": "Trinket Dazz",
-    "address": "GIE majestic",
-    "category": "Jewelry store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 18:32:21.183523"
   }
 ]
