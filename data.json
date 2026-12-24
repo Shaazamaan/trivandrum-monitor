@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05eff03f9bc87d:0",
+    "name": "Sab’s Boutique Homestay",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 91431 21815",
+    "website": null,
+    "discovered_at": "2026-12-24 05:49:49.202257"
+  },
+  {
     "place_id": "0x3b05b9002316ea41:0",
     "name": "Peroorkada",
     "address": "3, NPP Nagar Lane 1",
@@ -8989,14 +8998,5 @@
     "phone": "+91 82899 80930",
     "website": null,
     "discovered_at": "2026-12-06 16:16:01.249082"
-  },
-  {
-    "place_id": "0x3b05af00672373d1:0",
-    "name": "M SQUARE MOBILES",
-    "address": "Shop no g4, KSRTC COMPLEX, NEYYATINKARA",
-    "category": "Cell phone store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-06 16:15:59.914011"
   }
 ]
