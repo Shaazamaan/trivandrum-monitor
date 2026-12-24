@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bf0012be9531:0",
+    "name": "AARIYAS",
+    "address": "Sreekaryam Rd",
+    "category": "Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 23:00:18.082284"
+  },
+  {
     "place_id": "0x3b05b91f20bf3d0b:0",
     "name": "Vismaya Events",
     "address": "HW8V+4M4, Near Sooryaprabha Convention Centre",
@@ -8989,14 +8998,5 @@
     "phone": "+91 75588 88265",
     "website": null,
     "discovered_at": "2026-12-07 04:39:13.598030"
-  },
-  {
-    "place_id": "0x3b05b98b7085ba2b:0",
-    "name": "English Bridal Trivandrum",
-    "address": "medical college p.o, Sebia Tower NH-66",
-    "category": "Boutique",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 04:15:51.976517"
   }
 ]
