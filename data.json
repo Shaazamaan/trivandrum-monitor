@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b1a13418f8cf:0",
+    "name": "ARORA boutique and Stiching centre",
+    "address": "altara Junction",
+    "category": "Tailor",
+    "phone": "+91 89215 94368",
+    "website": null,
+    "discovered_at": "2026-12-24 11:30:49.593589"
+  },
+  {
     "place_id": "0x3b05a580e102551f:0",
     "name": "Aswas Community Pharmacy",
     "address": "Junction",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-06 21:53:40.913125"
-  },
-  {
-    "place_id": "0x3b05a92f8f2c9847:0",
-    "name": "Poovar Hub",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 94876 58181",
-    "website": null,
-    "discovered_at": "2026-12-06 21:25:19.205535"
   }
 ]
