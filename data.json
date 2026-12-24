@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9002316ea41:0",
+    "name": "Peroorkada",
+    "address": "3, NPP Nagar Lane 1",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 04:06:54.788012"
+  },
+  {
     "place_id": "0x3b05bb0005f01e95:0",
     "name": "A1 Travels and Speed Parcel Service (TRIVANDRUM-EAST)",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-06 16:15:59.914011"
-  },
-  {
-    "place_id": "0x3b05b924e8ae33ab:0",
-    "name": "Ram Square",
-    "address": "HDFC bank, TC 8/1225, near Petol Pump, opposite pongumoodu",
-    "category": "Boutique",
-    "phone": "+91 74034 17098",
-    "website": null,
-    "discovered_at": "2026-12-06 16:01:04.930005"
   }
 ]
