@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b5cd3dbd4845:0",
+    "name": "Tuition Center",
+    "address": "H4G8+597, Kuttichal - Kottoor Rd",
+    "category": "Tutoring service",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 19:17:31.254823"
+  },
+  {
     "place_id": "0x3b05b9d10dddef75:0",
     "name": "Violet Designs",
     "address": "Violet designs",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-07 01:06:29.669708"
-  },
-  {
-    "place_id": "0x3b05bf03b21e1d41:0",
-    "name": "QUICKMED PHARMA",
-    "address": "Panvel - Kochi - Kanyakumari Hwy, near CSI Mission Hospital",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 01:06:28.397294"
   }
 ]
