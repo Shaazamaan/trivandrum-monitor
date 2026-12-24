@@ -1,5 +1,68 @@
 [
   {
+    "place_id": "0x3b05b9004be1ec1b:0",
+    "name": "Meghamalhar Home (Kiran P)",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 21:15:26.001905"
+  },
+  {
+    "place_id": "0x3b05b9006cd88b4f:0",
+    "name": "Cane Villas Sreekaryam",
+    "address": "HW3F+2FF",
+    "category": "Housing society",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 21:15:24.380186"
+  },
+  {
+    "place_id": "0x3b05bf0061df4ab3:0",
+    "name": "Malhaar",
+    "address": "HW33+76C",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 21:15:23.167550"
+  },
+  {
+    "place_id": "0x3b05bf0004cef8b3:0",
+    "name": "Shafeek &Nazeeba",
+    "address": "3, Kailas Gardens Rd",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 21:15:21.982089"
+  },
+  {
+    "place_id": "0x3b05bf00652d5c9b:0",
+    "name": "Jyothirgamaya",
+    "address": "GWW6+38G",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 21:15:20.811590"
+  },
+  {
+    "place_id": "0x3b05bf006d2075d1:0",
+    "name": "Rose nagar.sreekariam",
+    "address": "41, Rose Nagar Road",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 21:15:19.485189"
+  },
+  {
+    "place_id": "0x3b05bf0029e8e23d:0",
+    "name": "SKR THIRSTY CAFE",
+    "address": "HW43+P5G",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-24 21:15:18.168457"
+  },
+  {
     "place_id": "0x3b05bb19b58f6953:0",
     "name": "AASHIQ STORE",
     "address": "FX73+MP6, Kalippankulam Rd",
@@ -8935,68 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-07 03:33:07.700532"
-  },
-  {
-    "place_id": "0x3b05e88aaa5243fb:0",
-    "name": "SS Stores",
-    "address": "President Junction Vadasserikonam PO, Varkala Kallambalam Rd",
-    "category": "General store",
-    "phone": "+91 62826 92612",
-    "website": null,
-    "discovered_at": "2026-12-07 03:33:06.438742"
-  },
-  {
-    "place_id": "0x3b05c3006c7d7361:0",
-    "name": "Indian Coffee House",
-    "address": "Indian Coffee House, Jn",
-    "category": "Indian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 03:10:22.470629"
-  },
-  {
-    "place_id": "0x3b05bb1de0281707:0",
-    "name": "Santha Bakery",
-    "address": "",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 02:49:13.289290"
-  },
-  {
-    "place_id": "0x3b05c3f2e817bfb5:0",
-    "name": "Regal Mart",
-    "address": "Poikamukku Junction, REGAL MART, 695/A, near Galleria Complex",
-    "category": "Supermarket",
-    "phone": "+91 88484 91481",
-    "website": null,
-    "discovered_at": "2026-12-07 02:05:46.948050"
-  },
-  {
-    "place_id": "0x3b05eb7125544deb:0",
-    "name": "GENZVESTIDO",
-    "address": "Pallimukku-Thinavila-Vilayilmoola Road",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 02:05:45.710881"
-  },
-  {
-    "place_id": "0x3b05bbf88d530e41:0",
-    "name": "ALMA and Co LLP",
-    "address": "GWCV+39G, Road",
-    "category": "Certified public accountant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 01:21:02.716331"
-  },
-  {
-    "place_id": "0x3b05bb4223af13bd:0",
-    "name": "Anna Bhavan Veg Restaurant",
-    "address": "FWVX+22P, Mahatma Gandhi Rd",
-    "category": "Vegetarian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 01:13:37.641588"
   }
 ]
