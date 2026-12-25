@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e8f26a7c9393:0",
+    "name": "Government Hospital",
+    "address": "",
+    "category": "Government hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 22:14:35.010281"
+  },
+  {
     "place_id": "0x3b05ef9b55c64d1b:0",
     "name": "MELT",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": "+91 94969 70102",
     "website": null,
     "discovered_at": "2026-12-08 14:37:18.797107"
-  },
-  {
-    "place_id": "0x3b05b100249b02c5:0",
-    "name": "Pink petals lingerie&inner store",
-    "address": "Rohini building, behind kseb",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 14:15:18.843936"
   }
 ]
