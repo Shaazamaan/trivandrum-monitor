@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bff4712bcb11:0",
+    "name": "aswas community pharmacy",
+    "address": "chengottukonam thushara building, opposite to Kripa Clinic",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 05:40:27.869405"
+  },
+  {
+    "place_id": "0x3b05c1d819c2719d:0",
+    "name": "Viswas Community Fair Price Medical Services",
+    "address": "Closes 10 PM",
+    "category": "Open",
+    "phone": "+91 70348 97858",
+    "website": null,
+    "discovered_at": "2026-12-25 05:40:26.537940"
+  },
+  {
     "place_id": "0x3b05a977fbe728f7:0",
     "name": "OK Events",
     "address": "Poovar - Uchakada Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-07 11:00:54.505056"
-  },
-  {
-    "place_id": "0x3b05bb96aca9b05d:0",
-    "name": "Hope cloting store tvm",
-    "address": "Closes 10 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 08:26:31.250364"
-  },
-  {
-    "place_id": "0x3b05c9b36d97f773:0",
-    "name": "Whitemart ANIZHAM SHOPPING PLAZA",
-    "address": "kalung, jn",
-    "category": "Electronics store",
-    "phone": "+91 94470 03534",
-    "website": null,
-    "discovered_at": "2026-12-07 08:26:29.920875"
   }
 ]
