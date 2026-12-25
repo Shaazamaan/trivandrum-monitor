@@ -1,5 +1,59 @@
 [
   {
+    "place_id": "0x3b05c9737ac4834f:0",
+    "name": "Bharat Petroleum Corporation Limited",
+    "address": "",
+    "category": "Gas station",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 03:48:15.103971"
+  },
+  {
+    "place_id": "0x3b05c9f87d2c5063:0",
+    "name": "Yogi Narayana Vilasom",
+    "address": "M3FR+GCW",
+    "category": "Ayurvedic clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 03:48:13.887349"
+  },
+  {
+    "place_id": "0x3b05c94ef6c9718f:0",
+    "name": "Parbatya vaidya shaala",
+    "address": "M3FH+F58, Vithura - Palode Rd",
+    "category": "Ayurvedic clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 03:48:12.664612"
+  },
+  {
+    "place_id": "0x3b05c73eb726ba45:0",
+    "name": "Zara Beauty Parlour & Stitching Centre",
+    "address": "1 FLOOR, SBI",
+    "category": "Beauty salon",
+    "phone": "+91 94955 82172",
+    "website": null,
+    "discovered_at": "2026-12-25 03:48:11.417328"
+  },
+  {
+    "place_id": "0x3b05c136b07cf707:0",
+    "name": "Everest Agencies Venjaramoodu",
+    "address": "Vayyettu junction",
+    "category": "Home goods store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 03:48:10.206808"
+  },
+  {
+    "place_id": "0x3b05c77d34e97d7f:0",
+    "name": "Viswas Community Fair Price Medical Service",
+    "address": "Kesavadasapuram - Venjaramoodu Rd",
+    "category": "Pharmacy",
+    "phone": "+91 86065 83918",
+    "website": null,
+    "discovered_at": "2026-12-25 03:48:08.960183"
+  },
+  {
     "place_id": "0x3b05bb0017a90ff7:0",
     "name": "Ambadi vattiyoorkavu",
     "address": "GXFQ+JH2, Kesavan Nair Ln",
@@ -8944,59 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-07 07:13:21.395096"
-  },
-  {
-    "place_id": "0x3b05bb83a7f4081b:0",
-    "name": "Trueway International",
-    "address": "Logtech Tower",
-    "category": "Certification agency",
-    "phone": "+91 83276 26262",
-    "website": null,
-    "discovered_at": "2026-12-07 06:07:01.418167"
-  },
-  {
-    "place_id": "0x3b05e92f077f5491:0",
-    "name": "ഉപ്പും മുളകും",
-    "address": "Varkala Kallambalam Rd",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 05:59:26.816929"
-  },
-  {
-    "place_id": "0x3b05b9ffd3b0e857:0",
-    "name": "LIFE SUPER MART",
-    "address": "Closes 9:30 PM",
-    "category": "Open",
-    "phone": "+91 81370 09111",
-    "website": null,
-    "discovered_at": "2026-12-07 05:51:36.380141"
-  },
-  {
-    "place_id": "0x3b05bc2a21d9ae51:0",
-    "name": "Robin's Dental Clinic",
-    "address": "Valiya, Veli - Perumathura Rd",
-    "category": "Dental clinic",
-    "phone": "+91 96330 82750",
-    "website": null,
-    "discovered_at": "2026-12-07 05:51:35.119620"
-  },
-  {
-    "place_id": "0x3b05b9f27eef36f7:0",
-    "name": "PREMIER FURNISHING WORKS",
-    "address": "Tc 10/1471, near Govt. H.S.S",
-    "category": "Upholstery shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 05:15:40.847414"
-  },
-  {
-    "place_id": "0x3b05bb001f4d990d:0",
-    "name": "VMC HOSPITAL (VATTIYOORKAVU MEDICAL CENTRE)",
-    "address": "GXGQ+2QW",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 05:15:39.610459"
   }
 ]
