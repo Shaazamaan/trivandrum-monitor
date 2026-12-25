@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c2e9e07367bf:0",
+    "name": "Niveditha community pharmacy",
+    "address": "Closes 8:30 PM",
+    "category": "Open",
+    "phone": "+91 81569 23632",
+    "website": null,
+    "discovered_at": "2026-12-25 06:31:35.941026"
+  },
+  {
     "place_id": "0x3b05bff4712bcb11:0",
     "name": "aswas community pharmacy",
     "address": "chengottukonam thushara building, opposite to Kripa Clinic",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-07 14:44:17.161491"
-  },
-  {
-    "place_id": "0x3b05c10f191f8779:0",
-    "name": "Government Ayurvedic Dispensary",
-    "address": "5 PM",
-    "category": "Closes soon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 11:00:54.505056"
   }
 ]
