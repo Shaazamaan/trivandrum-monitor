@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e96c476d41ef:0",
+    "name": "Al Taizz Restaurant",
+    "address": "President Junction, Varkala Kallambalam Rd",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 09:28:48.908694"
+  },
+  {
     "place_id": "0x3b05c97db99e30d9:0",
     "name": "Anugrahavaithiyasala",
     "address": "Mannoorkonam - Kulappada Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 80751 11106",
     "website": null,
     "discovered_at": "2026-12-07 17:28:14.211713"
-  },
-  {
-    "place_id": "0x3b05e900039228e9:0",
-    "name": "Cousins cafe & restuarent",
-    "address": "PPQX+CP8, P.O. Varkala, Varkala Kallambalam Rd Thadam junction, opposite hundai showroom Narikkal Mukku Thachod, Palachira - Karathala -Thettikulam Rd",
-    "category": "Indian restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 16:36:44.223036"
   }
 ]
