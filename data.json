@@ -1,5 +1,50 @@
 [
   {
+    "place_id": "0x3b05bb164cb4f7db:0",
+    "name": "Kasim Store",
+    "address": "",
+    "category": "Indian grocery store",
+    "phone": "+91 94477 97472",
+    "website": null,
+    "discovered_at": "2026-12-25 15:56:56.092434"
+  },
+  {
+    "place_id": "0x3b05bb07696cbcd3:0",
+    "name": "CHEMPAKAVALLY JEWELLERY",
+    "address": "jn, near killipalam",
+    "category": "Jewelry store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 15:56:54.875088"
+  },
+  {
+    "place_id": "0x3b05b9801ec09f95:0",
+    "name": "Veto Psc Coaching Centre",
+    "address": "Opens 9 AM Sat",
+    "category": "Closed",
+    "phone": "+91 75105 22722",
+    "website": null,
+    "discovered_at": "2026-12-25 15:56:53.614120"
+  },
+  {
+    "place_id": "0x3b05b9384ac66907:0",
+    "name": "CHAKRAPANI CLASSES 2.0",
+    "address": "",
+    "category": "Education center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 15:56:52.251290"
+  },
+  {
+    "place_id": "0x3b05b7b5916bedb7:0",
+    "name": "Dzynmall",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 15:56:50.860903"
+  },
+  {
     "place_id": "0x3b05bb63e1041f93:0",
     "name": "Artech Rainforest",
     "address": "",
@@ -8953,50 +8998,5 @@
     "phone": "+91 94950 43595",
     "website": null,
     "discovered_at": "2026-12-08 05:13:38.535548"
-  },
-  {
-    "place_id": "0x3b05b9fbf3b604f5:0",
-    "name": "Madshark Gym",
-    "address": "",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 04:58:52.867034"
-  },
-  {
-    "place_id": "0x3b05b9001602e423:0",
-    "name": "OUT LOOK GARMENTS",
-    "address": "Civil Station Road",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 04:22:31.160482"
-  },
-  {
-    "place_id": "0x3b05ab3d91ff9561:0",
-    "name": "JEYALA FASHION JEWELLERY",
-    "address": "85MC+3VX, Ppm Junction Main Road Kaliakkavilai",
-    "category": "Jewelry store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 04:08:40.326858"
-  },
-  {
-    "place_id": "0x3b05bb95b55b51ef:0",
-    "name": "DREAM HOME",
-    "address": "St. Ignatious Knanaya Centre",
-    "category": "Furniture store",
-    "phone": "+91 97444 84000",
-    "website": null,
-    "discovered_at": "2026-12-08 02:53:58.531255"
-  },
-  {
-    "place_id": "0x3b05bb299e7cdadf:0",
-    "name": "Devi clinical laboratory",
-    "address": "FWPR+JCH, Thakaraparambu Rd",
-    "category": "Diagnostic center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 02:01:40.253362"
   }
 ]
