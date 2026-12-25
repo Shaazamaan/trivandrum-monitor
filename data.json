@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c97db99e30d9:0",
+    "name": "Anugrahavaithiyasala",
+    "address": "Mannoorkonam - Kulappada Rd",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 09:21:10.509085"
+  },
+  {
     "place_id": "0x3b05c2e9e07367bf:0",
     "name": "Niveditha community pharmacy",
     "address": "Closes 8:30 PM",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-07 16:36:44.223036"
-  },
-  {
-    "place_id": "0x3b05ef9e69ebea87:0",
-    "name": "OYO 41708 Cliff N Clouds",
-    "address": "cliff 'n' clouds, Varkala-Thazhevettoor Road",
-    "category": "Hotel",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 14:44:17.161491"
   }
 ]
