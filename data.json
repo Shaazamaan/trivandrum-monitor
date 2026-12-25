@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05a977fbe728f7:0",
+    "name": "OK Events",
+    "address": "Poovar - Uchakada Rd",
+    "category": "Event management company",
+    "phone": "+91 97471 68506",
+    "website": null,
+    "discovered_at": "2026-12-25 05:25:58.479862"
+  },
+  {
+    "place_id": "0x3b05bbf9e9eff993:0",
+    "name": "Anju raj",
+    "address": "MSP Nagar, Vattavila Road, Guruvandanam, 28, AKG Rd",
+    "category": "Dermatologist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 05:25:57.213854"
+  },
+  {
     "place_id": "0x3b05c9737ac4834f:0",
     "name": "Bharat Petroleum Corporation Limited",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": "+91 94470 03534",
     "website": null,
     "discovered_at": "2026-12-07 08:26:29.920875"
-  },
-  {
-    "place_id": "0x3b05c388334f05dd:0",
-    "name": "Maths Special Tuition Centre",
-    "address": "Malayamadom - Pappala Rd",
-    "category": "Educational institution",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 08:18:34.428731"
-  },
-  {
-    "place_id": "0x3b05ba929aaaaaab:0",
-    "name": "Pappanamcode Industrial Estate",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 07:13:21.395096"
   }
 ]
