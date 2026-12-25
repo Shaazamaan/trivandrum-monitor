@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb8f7a68dbcb:0",
+    "name": "Avittam Ayurvedic Center",
+    "address": "Akshara Veedi",
+    "category": "Hospital",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 12:42:52.355465"
+  },
+  {
     "place_id": "0x3b05bbdf537eac85:0",
     "name": "ARTECH SAMRUDHI ENCLAVE",
     "address": "",
@@ -8989,14 +8998,5 @@
     "phone": "+91 81570 13533",
     "website": null,
     "discovered_at": "2026-12-07 17:35:16.994771"
-  },
-  {
-    "place_id": "0x3b05ef5abca3d7a9:0",
-    "name": "Kairali Restaurant",
-    "address": "",
-    "category": "Family restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 17:35:15.638905"
   }
 ]
