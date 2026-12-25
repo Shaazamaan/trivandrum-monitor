@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bbdf537eac85:0",
+    "name": "ARTECH SAMRUDHI ENCLAVE",
+    "address": "",
+    "category": "Apartment building",
+    "phone": "+91 98476 00600",
+    "website": null,
+    "discovered_at": "2026-12-25 12:28:13.116958"
+  },
+  {
     "place_id": "0x3b05e96c476d41ef:0",
     "name": "Al Taizz Restaurant",
     "address": "President Junction, Varkala Kallambalam Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-07 17:35:15.638905"
-  },
-  {
-    "place_id": "0x3b05b95e898c54ef:0",
-    "name": "Sathya Cool Bar & Coffee Bar",
-    "address": "Sathya Coolbar And Coffee Bar, near Kedharam Shopping Complex",
-    "category": "Coffee shop",
-    "phone": "+91 80751 11106",
-    "website": null,
-    "discovered_at": "2026-12-07 17:28:14.211713"
   }
 ]
