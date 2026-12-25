@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bd0065802eb7:0",
+    "name": "Black & Gold Pets",
+    "address": "+91 85471 34202",
+    "category": "Open 24 hours",
+    "phone": "+91 85471 34202",
+    "website": null,
+    "discovered_at": "2026-12-25 22:58:43.090832"
+  },
+  {
+    "place_id": "0x3b05bb50ee0e1e6b:0",
+    "name": "Hotel Ganesh bhavan",
+    "address": "Padmavilasam Rd",
+    "category": "South Indian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 22:58:41.819621"
+  },
+  {
+    "place_id": "0x3b05bb9fc713d72b:0",
+    "name": "Dr.Aseem's AJUS Multispeciality Dental Clinic",
+    "address": "Anayara Road, Junction, Pettah - Venpalavattom Rd",
+    "category": "Dentist",
+    "phone": "+91 98479 66669",
+    "website": null,
+    "discovered_at": "2026-12-25 22:58:40.560566"
+  },
+  {
     "place_id": "0x3b05e8f26a7c9393:0",
     "name": "Government Hospital",
     "address": "",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-08 15:56:50.724389"
-  },
-  {
-    "place_id": "0x3b05c1d471d52b2f:0",
-    "name": "Pradhan Mantri Bhartiya Janaushadhi Kendra",
-    "address": "CRPF Camp, A/501, opp. Pallipuram Post Office",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 15:27:56.582737"
-  },
-  {
-    "place_id": "0x3b05bb25612f64bd:0",
-    "name": "Theen cafe bistro",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 14:45:04.090943"
-  },
-  {
-    "place_id": "0x3b05babcc1a581b7:0",
-    "name": "Dr Zayya's DENTAL CARE",
-    "address": "FX5X+H28, Vellayani Jn.",
-    "category": "Dentist",
-    "phone": "+91 94969 70102",
-    "website": null,
-    "discovered_at": "2026-12-08 14:37:18.797107"
   }
 ]
