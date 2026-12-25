@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bb63e1041f93:0",
+    "name": "Artech Rainforest",
+    "address": "",
+    "category": "Apartment building",
+    "phone": "+91 98476 00600",
+    "website": null,
+    "discovered_at": "2026-12-25 15:05:08.148582"
+  },
+  {
+    "place_id": "0x3b05bb9b050e26c1:0",
+    "name": "Kowdiar Gardens B",
+    "address": "GXF8+87X",
+    "category": "Housing society",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 15:05:06.867558"
+  },
+  {
+    "place_id": "0x3b05bb001ece220d:0",
+    "name": "Belhaven Gardens, Kowdiar, Thiruvananthapuram",
+    "address": "No. 23 MAYDAYIL",
+    "category": "Housing society",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-25 15:05:05.576165"
+  },
+  {
     "place_id": "0x3b05bd80cface0d7:0",
     "name": "VALIYAVILAKOM - The Heritage House",
     "address": "Valiyavilakom Bungalow, OERA 22, Doctors village road",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-08 02:01:40.253362"
-  },
-  {
-    "place_id": "0x3b05baa770a1dd23:0",
-    "name": "Thiruvananthapuram South (Nemom)",
-    "address": "",
-    "category": "Train station",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 01:54:53.888131"
-  },
-  {
-    "place_id": "0x3b05b90059dff9ad:0",
-    "name": "AS furniture",
-    "address": "A. S. Furniture pathamkallu, Ambanad - Plankonam Rd",
-    "category": "Furniture store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 01:19:13.493562"
-  },
-  {
-    "place_id": "0x3b05e900096f8507:0",
-    "name": "Paravur",
-    "address": "QQ3F+7H5",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 00:06:43.428342"
   }
 ]
