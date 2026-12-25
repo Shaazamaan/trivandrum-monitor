@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ad005a49933b:0",
+    "name": "Arya Furniture Mart",
+    "address": "C59V+6XF, Parassala Vellarada Rd",
+    "category": "Furniture store",
+    "phone": "+91 96568 18366",
+    "website": null,
+    "discovered_at": "2026-12-25 13:44:13.762451"
+  },
+  {
     "place_id": "0x3b05e90070c0c729:0",
     "name": "ATTINGAL",
     "address": "PARKING AREA, Near TALUK OFFICE KSRA, 41, Vaisakha-Sr Road",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-07 17:59:19.008740"
-  },
-  {
-    "place_id": "0x3b05efb2f68b360d:0",
-    "name": "Ayurveda Herbal Spa",
-    "address": "28/225, Thiruvambadi Rd",
-    "category": "Health spa",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-07 17:35:18.294361"
   }
 ]
