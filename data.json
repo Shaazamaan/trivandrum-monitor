@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ef92027fb04f:0",
+    "name": "Sherly's kitchen",
+    "address": "PPJ6+7MV, Temple Rd",
+    "category": "Kerala restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 01:50:54.792222"
+  },
+  {
     "place_id": "0x3b05c900148e73eb:0",
     "name": "ANAND",
     "address": "M357+FX2",
@@ -8989,14 +8998,5 @@
     "phone": "+91 97474 82021",
     "website": null,
     "discovered_at": "2026-12-08 17:14:15.228462"
-  },
-  {
-    "place_id": "0x3b05acd9d2ad8989:0",
-    "name": "J.S STORE",
-    "address": "C52J+PW5, Parassala Vellarada Rd",
-    "category": "Grocery store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 17:14:13.930506"
   }
 ]
