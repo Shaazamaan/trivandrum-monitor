@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbd7e67cb387:0",
+    "name": "Elements Architects",
+    "address": "BHAGEERATHAM, TC NO 1283-1, MARKET JUNCTION, Kuravankonam Ambalamukku Rd",
+    "category": "Architect",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 03:50:38.959183"
+  },
+  {
+    "place_id": "0x3b05bbd1058a8a3d:0",
+    "name": "Surya Hotel",
+    "address": "",
+    "category": "Non vegetarian restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 03:50:37.681806"
+  },
+  {
     "place_id": "0x3b05b89293f59483:0",
     "name": "Ashraya Community Pharmacy",
     "address": "HXR2+PM2",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-08 20:01:39.389917"
-  },
-  {
-    "place_id": "0x3b05b9005489063f:0",
-    "name": "Food Star restaurant",
-    "address": "JX5X+V86",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 19:46:37.829525"
-  },
-  {
-    "place_id": "0x3b05ae63d6e87b23:0",
-    "name": "Devu JUICE HUB",
-    "address": "C33P+Q59, Neyyattinkara Kattakkada Rd",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 19:46:36.583381"
   }
 ]
