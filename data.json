@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bbb392fe3f0d:0",
+    "name": "NAS CAFE",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 00:10:39.560750"
+  },
+  {
+    "place_id": "0x3b05bbbbd1ca0525:0",
+    "name": "Aastha Ayurveda",
+    "address": "Beemapally - Poonthura, road, near Noorul Islam Arabic College",
+    "category": "Medical clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 00:10:38.111592"
+  },
+  {
     "place_id": "0x3b05bd0065802eb7:0",
     "name": "Black & Gold Pets",
     "address": "+91 85471 34202",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-08 16:51:42.923300"
-  },
-  {
-    "place_id": "0x3b05bbc46ce839b9:0",
-    "name": "Derik Mart Apparels (Thiruvananthapuram)",
-    "address": "NH 66, NH47, PMG Rd, near Lourde Church",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 16:04:11.169376"
-  },
-  {
-    "place_id": "0x3b05bb0022b73429:0",
-    "name": "Tangerine Restocafe",
-    "address": "GX85+7Q, Keston Rd",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 15:56:50.724389"
   }
 ]
