@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb30d32fde6f:0",
+    "name": "Taluk hospital, attingal",
+    "address": "",
+    "category": "Community health center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 20:57:02.108243"
+  },
+  {
+    "place_id": "0x3b05eb880ed68351:0",
+    "name": "UGO Generic Pharmacy - Thiruvananthapuram",
+    "address": "Opens 8 AM",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 20:57:00.794602"
+  },
+  {
     "place_id": "0x3b05aff1fb5bf86f:0",
     "name": "Cake Garden",
     "address": "PRA 58, Balarmapuram, Vadakkevila Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-09 12:24:51.722579"
-  },
-  {
-    "place_id": "0x3b05bb30d4871dff:0",
-    "name": "Fareeda Medicals",
-    "address": "SM Lock Rd",
-    "category": "Pharmacy",
-    "phone": "+91 73563 88399",
-    "website": null,
-    "discovered_at": "2026-12-09 11:47:28.416286"
-  },
-  {
-    "place_id": "0x3b05adabaecc935d:0",
-    "name": "RAMLOOM INCORPORATION (Sparrow Lifestyle)",
-    "address": "Taurus Building, 3rd Floor, Main Road",
-    "category": "Boutique",
-    "phone": "+91 75590 00918",
-    "website": null,
-    "discovered_at": "2026-12-09 11:19:10.977499"
   }
 ]
