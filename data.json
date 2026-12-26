@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ab007e3e97d5:0",
+    "name": "Parassala",
+    "address": "Graceland, Hospital Junction, Party Office Rd",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 22:55:20.959663"
+  },
+  {
     "place_id": "0x3b05bbfd3770d65d:0",
     "name": "Namaste Innovations",
     "address": "3/2727-1, T.C, Marappalam Rd, opposite of Union Bank",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-09 15:27:18.360363"
-  },
-  {
-    "place_id": "0x3b05bbe62f088967:0",
-    "name": "Artech Florenza",
-    "address": "",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-09 15:27:16.931034"
   }
 ]
