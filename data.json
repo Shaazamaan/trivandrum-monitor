@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bea502e1efb3:0",
+    "name": "Rajesh Stores",
+    "address": "",
+    "category": "Indian grocery store",
+    "phone": "+91 94478 91403",
+    "website": null,
+    "discovered_at": "2026-12-26 04:19:53.778555"
+  },
+  {
     "place_id": "0x3b05bbd7e67cb387:0",
     "name": "Elements Architects",
     "address": "BHAGEERATHAM, TC NO 1283-1, MARKET JUNCTION, Kuravankonam Ambalamukku Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 96338 28676",
     "website": null,
     "discovered_at": "2026-12-08 22:39:32.677544"
-  },
-  {
-    "place_id": "0x3b05b7d435cc0535:0",
-    "name": "Burnzone Cafe",
-    "address": "Urban Street, PO",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 20:01:39.389917"
   }
 ]
