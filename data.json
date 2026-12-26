@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c900148e73eb:0",
+    "name": "ANAND",
+    "address": "M357+FX2",
+    "category": "Housing society",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 00:40:46.826644"
+  },
+  {
+    "place_id": "0x3b05c935f6a2b103:0",
+    "name": "Hotel Mookambika Plaza, Vithura",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": "+91 70122 33153",
+    "website": null,
+    "discovered_at": "2026-12-26 00:40:45.556090"
+  },
+  {
     "place_id": "0x3b05bbb392fe3f0d:0",
     "name": "NAS CAFE",
     "address": "Trivandrum",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-08 17:14:13.930506"
-  },
-  {
-    "place_id": "0x3b05b100023300bb:0",
-    "name": "K S Bread House",
-    "address": "G329+VWP, Thiruvananthapuram - Kattakada Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 17:07:16.869346"
-  },
-  {
-    "place_id": "0x3b05b812133d608f:0",
-    "name": "SreeKrishna Stationery and Bakery",
-    "address": "JX2R+GPC, Vattappara Valikode Rd",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 16:51:42.923300"
   }
 ]
