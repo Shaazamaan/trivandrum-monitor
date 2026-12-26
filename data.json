@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05ab25125a9d07:0",
+    "name": "Annna milma parlour",
+    "address": "58/A, kodavilagam",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 07:33:19.026250"
+  },
+  {
+    "place_id": "0x3b05abd9b0b46d41:0",
+    "name": "SUN OPTICALS",
+    "address": "XX/77, HOSPITAL, GOVERNMENT HOSPITAL, SUN OPTICALS, NEAR, ROAD",
+    "category": "Optician",
+    "phone": "+91 82812 45421",
+    "website": null,
+    "discovered_at": "2026-12-26 07:33:17.846607"
+  },
+  {
     "place_id": "0x3b05bf9da0478217:0",
     "name": "The Tech Square by Favourite Homes",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-09 00:31:17.115809"
-  },
-  {
-    "place_id": "0x3b05bb8474ed8b27:0",
-    "name": "Max - Mall Of Travancore",
-    "address": "",
-    "category": "Clothing store",
-    "phone": "+91 75111 91916",
-    "website": null,
-    "discovered_at": "2026-12-08 23:38:41.287473"
-  },
-  {
-    "place_id": "0x3b05bbdbaa390d2f:0",
-    "name": "The Arya Vaidya Pharmacy",
-    "address": "YMR, Charachira Road",
-    "category": "Pharmacy",
-    "phone": "+91 99954 01329",
-    "website": null,
-    "discovered_at": "2026-12-08 23:15:04.040058"
   }
 ]
