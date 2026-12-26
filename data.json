@@ -1,5 +1,50 @@
 [
   {
+    "place_id": "0x3b05b89293f59483:0",
+    "name": "Ashraya Community Pharmacy",
+    "address": "HXR2+PM2",
+    "category": "Pharmacy",
+    "phone": "+91 97468 59835",
+    "website": null,
+    "discovered_at": "2026-12-26 03:12:47.347473"
+  },
+  {
+    "place_id": "0x3b05bbec0bd9cc21:0",
+    "name": "Family dental clinic",
+    "address": "FW5R+VGX, NH Bypass Service Rd",
+    "category": "Dental clinic",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 03:12:46.115715"
+  },
+  {
+    "place_id": "0x3b05b90071dbde71:0",
+    "name": "Sree Mahadeva House",
+    "address": "HW9W+X39, Kesavadasapuram - Venjaramoodu Rd",
+    "category": "Housing society",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 03:12:44.888498"
+  },
+  {
+    "place_id": "0x3b05c100128a6a9d:0",
+    "name": "Unnamkal Residents Association",
+    "address": "MVMX+6VJ",
+    "category": "Housing society",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 03:12:43.722635"
+  },
+  {
+    "place_id": "0x3b05c3583125dc85:0",
+    "name": "Mudra Makeover Studio",
+    "address": "Ayilam - Kalamachal Rd",
+    "category": "Beauty salon",
+    "phone": "+91 80895 42891",
+    "website": null,
+    "discovered_at": "2026-12-26 03:12:42.438653"
+  },
+  {
     "place_id": "0x3b05b77307159433:0",
     "name": "Manoj SG Chartered Accountant",
     "address": "Trivandrum",
@@ -8953,50 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-08 19:46:36.583381"
-  },
-  {
-    "place_id": "0x3b05b950b1223769:0",
-    "name": "JUICY VIBES",
-    "address": "GWJH+7F9, Medical College Ulloor Rd",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 19:08:06.620980"
-  },
-  {
-    "place_id": "0x3b05e7d5bd36eb3d:0",
-    "name": "S.S Coolbar And Fresh Juice",
-    "address": "QQHM+WF3",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 18:11:33.548106"
-  },
-  {
-    "place_id": "0x3b05e8edf4e2b403:0",
-    "name": "Manas JUICY WORLD",
-    "address": "QQ29+M6G, Varkala Kallambalam Rd",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 18:11:32.371603"
-  },
-  {
-    "place_id": "0x3b05c3273a171423:0",
-    "name": "HI TECH MOBILES",
-    "address": "QV8F+7HP, Kilimanoor Madavoor Rd",
-    "category": "Cell phone store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-08 17:54:46.186798"
-  },
-  {
-    "place_id": "0x3b05b9908ba73b25:0",
-    "name": "Zerah Store",
-    "address": "GXRG+5RM",
-    "category": "Grocery store",
-    "phone": "+91 85906 08520",
-    "website": null,
-    "discovered_at": "2026-12-08 17:28:54.389421"
   }
 ]
