@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b9003c30408b:0",
+    "name": "Special Tution Centre",
+    "address": "GXP9+X42, Peroorkada Manikanteswaram Nettayam Rd",
+    "category": "Education center",
+    "phone": "+91 96055 32699",
+    "website": null,
+    "discovered_at": "2026-12-26 07:47:42.381011"
+  },
+  {
+    "place_id": "0x3b05b98292d50add:0",
+    "name": "Karunya Community Pharmacy",
+    "address": "District Model Hospital, Hospital Rd",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-26 07:47:41.124420"
+  },
+  {
+    "place_id": "0x3b05b1159e213437:0",
+    "name": "Pidaram Vanitham Margin Free Supermarket",
+    "address": "Vanitham Margin Free Supermarket, Niyam Named Building, Thachottukavu Mangattukadavu Road, Ponguvila, Perukavu PO, Thiruvananthapuram",
+    "category": "Supermarket",
+    "phone": "+91 75930 06040",
+    "website": null,
+    "discovered_at": "2026-12-26 07:47:39.844315"
+  },
+  {
     "place_id": "0x3b05ab25125a9d07:0",
     "name": "Annna milma parlour",
     "address": "58/A, kodavilagam",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-09 02:05:10.547936"
-  },
-  {
-    "place_id": "0x3b05af2d6863ac55:0",
-    "name": "S N Pharma",
-    "address": "Vedivechankovil, Sasthamcoil Road",
-    "category": "Pharmacy",
-    "phone": "+91 93493 15989",
-    "website": null,
-    "discovered_at": "2026-12-09 01:36:44.318456"
-  },
-  {
-    "place_id": "0x3b05b8d1a2043d45:0",
-    "name": "Victory Institute for Higher Studies",
-    "address": "HWGG+C5W, Opposite Market",
-    "category": "Tutoring service",
-    "phone": "+91 92492 70164",
-    "website": null,
-    "discovered_at": "2026-12-09 00:38:23.066148"
-  },
-  {
-    "place_id": "0x3b05b900358d7303:0",
-    "name": "Bijus Kitchen",
-    "address": "GWPG+RGW",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-09 00:31:17.115809"
   }
 ]
