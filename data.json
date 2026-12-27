@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c17703244c01:0",
+    "name": "Dr Girijas Diagnostic Laboratory",
+    "address": "S K Towers, next to Zudio",
+    "category": "Medical diagnostic imaging center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 19:27:39.987001"
+  },
+  {
     "place_id": "0x3b05b16ace64922f:0",
     "name": "Thiruvonam Hair Style & Gents Beauty Parlour",
     "address": "G34H+JWH",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 06:38:25.535641"
-  },
-  {
-    "place_id": "0x3b05b96b2c635b11:0",
-    "name": "Mobiz",
-    "address": "",
-    "category": "Cell phone store",
-    "phone": "+91 96335 56786",
-    "website": null,
-    "discovered_at": "2026-12-10 06:38:24.148782"
   }
 ]
