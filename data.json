@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05efd8058a9661:0",
+    "name": "Family Store",
+    "address": "PPMG+GQ4, Varkala Fire-station Rd",
+    "category": "Grocery store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 18:43:38.255937"
+  },
+  {
     "place_id": "0x4423c13b14a1bb73:0",
     "name": "Carybon Realtors",
     "address": "+91 95671 31118",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 06:38:22.958156"
-  },
-  {
-    "place_id": "0x3b05bbfacf5f792d:0",
-    "name": "Anayara Dental Clinic",
-    "address": "Pettah - Venpalavattom Rd",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 04:03:26.624590"
   }
 ]
