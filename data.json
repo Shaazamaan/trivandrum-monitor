@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c11e825fa923:0",
+    "name": "Hungry Station",
+    "address": "Poolanthara Saaf Building",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 16:45:02.006462"
+  },
+  {
     "place_id": "0x3b05c35419c07e57:0",
     "name": "Sleepwell",
     "address": "QVCJ+246",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 03:05:13.642335"
-  },
-  {
-    "place_id": "0x3b05bf000422d9dd:0",
-    "name": "DD mess",
-    "address": "HV7H+JRF, Nila Nagar Rd",
-    "category": "Kerala restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 01:58:11.710533"
   }
 ]
