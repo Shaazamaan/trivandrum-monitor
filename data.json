@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bff9e78132a9:0",
+    "name": "Drinkin",
+    "address": "near Kinfra Park",
+    "category": "Juice shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 14:16:49.320226"
+  },
+  {
     "place_id": "0x3b05bb00257d1367:0",
     "name": "Rail Rolls Cloud kitchen",
     "address": "FXQ3+4PX, muttakkada road",
@@ -8989,14 +8998,5 @@
     "phone": "+91 90745 42530",
     "website": null,
     "discovered_at": "2026-12-10 00:58:58.146824"
-  },
-  {
-    "place_id": "0x3b05c0a3593bb817:0",
-    "name": "Mehra",
-    "address": "JW92+V73, Melemukku Pothencode",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 00:58:56.899276"
   }
 ]
