@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05efa1e2cf525f:0",
+    "name": "Bhoomi Cafe",
+    "address": "N Cliff Rd, near Blue Marine Resort",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 23:44:44.088938"
+  },
+  {
     "place_id": "0x3b05bbb0b9555555:0",
     "name": "Chaithanya Ayurveda Hospital",
     "address": "GPO Junction, South",
@@ -8989,14 +8998,5 @@
     "phone": "+91 95677 33098",
     "website": null,
     "discovered_at": "2026-12-10 07:14:50.896949"
-  },
-  {
-    "place_id": "0x3b05c77d80dfc799:0",
-    "name": "Santhwanam community pharmacy panavoor",
-    "address": "Kerala Nedumangad",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 07:14:49.678927"
   }
 ]
