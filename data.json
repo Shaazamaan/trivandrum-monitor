@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb007f4e8937:0",
+    "name": "VRN Interiors",
+    "address": "FWHV+2G7, 3rd Puthen St",
+    "category": "Interior Decorator",
+    "phone": "+91 79077 03343",
+    "website": null,
+    "discovered_at": "2026-12-27 17:06:36.320820"
+  },
+  {
+    "place_id": "0x3b05bb0038f21043:0",
+    "name": "Prasanth home",
+    "address": "MSNRA 21, behind Sree Dharma Shastha Temple",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 17:06:35.061390"
+  },
+  {
     "place_id": "0x3b05c11e825fa923:0",
     "name": "Hungry Station",
     "address": "Poolanthara Saaf Building",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 03:56:22.693168"
-  },
-  {
-    "place_id": "0x3b05bb09ba5f930d:0",
-    "name": "Capital Pharma",
-    "address": "",
-    "category": "Pharmaceutical products wholesaler",
-    "phone": "+91 98477 64558",
-    "website": null,
-    "discovered_at": "2026-12-10 03:56:21.405083"
-  },
-  {
-    "place_id": "0x3b05ef007d2a3d9b:0",
-    "name": "Jaipur Gems",
-    "address": "PPQ2+2RH",
-    "category": "Jewelry store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 03:05:13.642335"
   }
 ]
