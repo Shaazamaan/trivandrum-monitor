@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c1c5708c8d0d:0",
+    "name": "Metroflex Gym",
+    "address": "",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 09:43:57.541188"
+  },
+  {
+    "place_id": "0x3b05c7b4ed245647:0",
+    "name": "Kairali Jewellers",
+    "address": "Kanyakulangara - Thekkada Rd",
+    "category": "Jewelry store",
+    "phone": "+91 99467 50800",
+    "website": null,
+    "discovered_at": "2026-12-27 09:43:56.176372"
+  },
+  {
     "place_id": "0x3b04551717326cc1:0",
     "name": "Poorvika Mobiles Marthandam - Cochin Road",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-09 23:45:53.428476"
-  },
-  {
-    "place_id": "0x3b05bb20cf995b4f:0",
-    "name": "Krishna Boutique Designing studio",
-    "address": "Opens 10 AM",
-    "category": "Closed",
-    "phone": "+91 98956 66603",
-    "website": null,
-    "discovered_at": "2026-12-09 22:54:42.321780"
-  },
-  {
-    "place_id": "0x3b05ba6b8f601625:0",
-    "name": "Ruby salon",
-    "address": "",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-09 22:54:40.871699"
   }
 ]
