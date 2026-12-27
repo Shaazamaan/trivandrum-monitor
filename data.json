@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05af16e71a7d45:0",
+    "name": "Barakkallah Auto Taxi",
+    "address": "Maheen Manzil",
+    "category": "Taxi service",
+    "phone": "+91 73062 15011",
+    "website": null,
+    "discovered_at": "2026-12-27 08:45:30.797837"
+  },
+  {
+    "place_id": "0x3b05ad08e2e4e0d3:0",
+    "name": "Karthika holidays",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 08:45:29.529489"
+  },
+  {
+    "place_id": "0x3b05afc9b038bc6f:0",
+    "name": "My Kalyan Mini Store",
+    "address": "799, Ward No-4, Nambalikkaran Building, Punnakkadu - Neyyattinkara Rd",
+    "category": "Jewelry store",
+    "phone": "+91 92400 30884",
+    "website": null,
+    "discovered_at": "2026-12-27 08:45:28.267558"
+  },
+  {
     "place_id": "0x3b05ef56015e78cb:0",
     "name": "Backyard Cafe, Varkala - South Cliff",
     "address": "Hope hostels",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-09 22:18:47.094050"
-  },
-  {
-    "place_id": "0x3b05a583ffffffff:0",
-    "name": "Delmare marine services Pvt.Ltd.",
-    "address": "Thiruvonam, House no.8/451, Chowara P O, international sea port, near Vizhinjam",
-    "category": "Marine surveyor",
-    "phone": "+91 94469 80067",
-    "website": null,
-    "discovered_at": "2026-12-09 22:11:54.846038"
-  },
-  {
-    "place_id": "0x3b05a521707c5be5:0",
-    "name": "EDEN REFUAH SPA",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-09 22:11:53.560697"
-  },
-  {
-    "place_id": "0x3b05a5943ee6e2b3:0",
-    "name": "Sree Krishna Hospital",
-    "address": "",
-    "category": "Hospital",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-09 22:11:52.326249"
   }
 ]
