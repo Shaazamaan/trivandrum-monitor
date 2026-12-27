@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05af8c97e3db47:0",
+    "name": "The Traveltrek Holidays",
+    "address": "PK/11/789/F AS Tower Pulinkudi, Poovar - Vizhinjam Rd",
+    "category": "Travel agency",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 11:27:51.816734"
+  },
+  {
+    "place_id": "0x3b05af99e2edebc9:0",
+    "name": "SIP Abacus Vizhinjam",
+    "address": "office Upstairs, of federal bank, Thulasi Bai building, post, opposite Vizhinjam",
+    "category": "Education center",
+    "phone": "+91 94476 05900",
+    "website": null,
+    "discovered_at": "2026-12-27 11:27:50.428267"
+  },
+  {
     "place_id": "0x3b05cf46f2fb7c77:0",
     "name": "KALABHAM ENTERPRISES",
     "address": "kalabhampalode@gmail.com, gov.hospital jn. opposite palode police station, palode pacha p.o",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 00:58:55.702135"
-  },
-  {
-    "place_id": "0x3b05c0b16a594fef:0",
-    "name": "ADWAIT READYMADES & FANCY",
-    "address": "JWF6+WFV, Kanyakulangara - Pothencode Rd",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 00:58:54.082977"
-  },
-  {
-    "place_id": "0x3b05bf7c059efcf9:0",
-    "name": "Reji Textiles",
-    "address": "JV3H+M9H, Pothencode - Pallippuram Rd",
-    "category": "Clothing store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 00:58:52.789913"
   }
 ]
