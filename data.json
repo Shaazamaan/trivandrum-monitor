@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05ab3d061ffe2d:0",
+    "name": "Thankam Home Style",
+    "address": "Closes 9:30 PM",
+    "category": "Open",
+    "phone": "+91 75981 11982",
+    "website": null,
+    "discovered_at": "2026-12-27 06:32:59.840781"
+  },
+  {
+    "place_id": "0x3b05adc6be1ca0db:0",
+    "name": "AMERICAN KOIL MATTRESS STORE",
+    "address": "Mayoori Building",
+    "category": "Mattress store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 06:32:58.715460"
+  },
+  {
+    "place_id": "0x3b05abaff47c18a5:0",
+    "name": "SMART FURNITURE",
+    "address": "84HQ+383, Chenkavila",
+    "category": "Furniture store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 06:32:57.536912"
+  },
+  {
+    "place_id": "0x3b05ab3217141931:0",
+    "name": "MB Furnitures land",
+    "address": "85HG+3HR, Trivandrum - Nagercoil Hwy",
+    "category": "Furniture store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-27 06:32:56.347252"
+  },
+  {
     "place_id": "0x3b05c90054586787:0",
     "name": "Rehoboth Villa",
     "address": "M38M+G5G, opposite velankanni matha church",
@@ -8962,41 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-09 20:44:43.516151"
-  },
-  {
-    "place_id": "0x3b05b551adc5ef59:0",
-    "name": "KTDC RESTAURANT",
-    "address": "G4PX+25X",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-09 19:36:45.418053"
-  },
-  {
-    "place_id": "0x3b05c16f51d9db27:0",
-    "name": "Medhacab tour travels",
-    "address": "Medhacab tour &travels",
-    "category": "Taxi service",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-09 19:06:37.790075"
-  },
-  {
-    "place_id": "0x3b05b9cc4aab6685:0",
-    "name": "LOYAL HOLIDAYS",
-    "address": "LOYAL ENTERPRISES, Sreyas Building",
-    "category": "Travel agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-09 18:39:33.001483"
-  },
-  {
-    "place_id": "0x3b05bdd51d29904d:0",
-    "name": "Phone Pro",
-    "address": "Opens 10 AM",
-    "category": "Closed",
-    "phone": "+91 77363 83835",
-    "website": null,
-    "discovered_at": "2026-12-09 18:39:31.698851"
   }
 ]
