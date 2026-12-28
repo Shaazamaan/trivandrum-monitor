@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b90006466abd:0",
+    "name": "KonathuVeedu",
+    "address": "Omgiri,NLRA, near Sivodayam NLRA 42, 31A, Neerazhi Ln",
+    "category": "Housing complex",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-28 12:31:16.129568"
+  },
+  {
     "place_id": "0x3b05e900402148db:0",
     "name": "Kallambalam",
     "address": "QQ7F+PF3",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 21:07:01.135852"
-  },
-  {
-    "place_id": "0x3b05bba8751eeac5:0",
-    "name": "AFC Palayam",
-    "address": "G-42, Near SBI ATM Saphalyam shopping complex",
-    "category": "Hamburger restaurant",
-    "phone": "+91 77367 43444",
-    "website": null,
-    "discovered_at": "2026-12-10 21:06:59.707847"
   }
 ]
