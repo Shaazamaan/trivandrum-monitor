@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9e7a5a745dd:0",
+    "name": "Iron House Fitness centre",
+    "address": "near SRKST school",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-28 23:59:20.123848"
+  },
+  {
     "place_id": "0x3b05e900137c4db1:0",
     "name": "SATIKA FASHION STORE",
     "address": "Sree Padmanabha Amc, Xix 48 3, Palace Rd, near Government Town Upper Primary School",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 23:11:11.118125"
-  },
-  {
-    "place_id": "0x3b05b158163992f9:0",
-    "name": "The phoenix gym for ladies",
-    "address": "Opens 5:30 AM",
-    "category": "Closed",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 22:56:35.021011"
   }
 ]
