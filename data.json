@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b9a7e6dccc21:0",
+    "name": "Max Health - Bone and Joint Clinic & Women Wellness",
+    "address": "Government Medical College, Thiruvananthapuram, Kumaran Asan Nagar, Ulloor - Akkulam Rd",
+    "category": "Orthopedic clinic",
+    "phone": "+91 81299 71288",
+    "website": null,
+    "discovered_at": "2026-12-28 20:23:52.037818"
+  },
+  {
+    "place_id": "0x3b05bba2176faa05:0",
+    "name": "Butter Rounds",
+    "address": "Butter Rounds",
+    "category": "Food manufacturer",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-28 20:23:50.749357"
+  },
+  {
     "place_id": "0x3b05c91318486943:0",
     "name": "LEKSHMI COFFEE CAFE",
     "address": "SHOP NO, LEKSHMI COFFEE CAFE, NEDUMANGAD MADATHARA THENKASI ROAD KURUPUZHA, 356",
@@ -8980,23 +8998,5 @@
     "phone": "+91 75580 45584",
     "website": null,
     "discovered_at": "2026-12-10 22:41:35.131982"
-  },
-  {
-    "place_id": "0x3b05eb0037e24ea1:0",
-    "name": "Puravoor",
-    "address": "Puravoor Bridge",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 22:41:33.824886"
-  },
-  {
-    "place_id": "0x3b05ba2012216147:0",
-    "name": "Padippura Catering Services",
-    "address": "Pulimoodu Ln",
-    "category": "Caterer",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 22:12:43.334525"
   }
 ]
