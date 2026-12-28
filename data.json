@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b10057aa721d:0",
+    "name": "M R Tech mobile shop",
+    "address": "Kattakkada Road",
+    "category": "Mobile phone repair shop",
+    "phone": "+91 95262 79455",
+    "website": null,
+    "discovered_at": "2026-12-28 02:50:06.220532"
+  },
+  {
     "place_id": "0x3b05a58940d57685:0",
     "name": "Afra mobiles",
     "address": "92M4+G74, Mukkola",
@@ -8989,14 +8998,5 @@
     "phone": "+91 92078 85760",
     "website": null,
     "discovered_at": "2026-12-10 12:35:46.391017"
-  },
-  {
-    "place_id": "0x3b05b118eb69e49f:0",
-    "name": "NEOMART",
-    "address": "",
-    "category": "Hypermarket",
-    "phone": "+91 96050 00524",
-    "website": null,
-    "discovered_at": "2026-12-10 11:50:41.261470"
   }
 ]
