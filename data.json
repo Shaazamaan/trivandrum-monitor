@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b0455349cf379e9:0",
+    "name": "Nikila Women's Boutique",
+    "address": "First floor, KKN Building, next to Babu Store",
+    "category": "Boutique",
+    "phone": "+91 93621 31862",
+    "website": null,
+    "discovered_at": "2026-12-28 13:16:14.609319"
+  },
+  {
+    "place_id": "0x3b05ad064fec5a07:0",
+    "name": "Aswas Diagnostics Karakonam",
+    "address": "7-98C/3",
+    "category": "Diagnostic center",
+    "phone": "+91 96331 28123",
+    "website": null,
+    "discovered_at": "2026-12-28 13:16:13.306177"
+  },
+  {
     "place_id": "0x3b05b90006466abd:0",
     "name": "KonathuVeedu",
     "address": "Omgiri,NLRA, near Sivodayam NLRA 42, 31A, Neerazhi Ln",
@@ -8980,23 +8998,5 @@
     "phone": "+91 82819 16674",
     "website": null,
     "discovered_at": "2026-12-10 21:28:53.384307"
-  },
-  {
-    "place_id": "0x3b05bb9fca6c42b5:0",
-    "name": "Treebo West Fort Divine",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 93228 00100",
-    "website": null,
-    "discovered_at": "2026-12-10 21:14:12.365802"
-  },
-  {
-    "place_id": "0x3b05bb0a45ea0085:0",
-    "name": "Anantha Padmanabha Tea Stall",
-    "address": "FWJV+5WF",
-    "category": "Eatery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 21:07:01.135852"
   }
 ]
