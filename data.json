@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05bb638a139db1:0",
+    "name": "VARIETY DRUGS",
+    "address": "Closes 5:30 PM",
+    "category": "Open",
+    "phone": "+91 98475 45134",
+    "website": null,
+    "discovered_at": "2026-12-28 09:30:08.841624"
+  },
+  {
+    "place_id": "0x3b05bbef67a36dd9:0",
+    "name": "Jacob's Dental Care",
+    "address": "GX83+6MJ",
+    "category": "Dental clinic",
+    "phone": "+91 90374 37118",
+    "website": null,
+    "discovered_at": "2026-12-28 09:30:07.673214"
+  },
+  {
+    "place_id": "0x3b05bb007396172d:0",
+    "name": "Palm View",
+    "address": "261, Kulangara Ln",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-28 09:30:06.464917"
+  },
+  {
     "place_id": "0x3b05cfc42495aabf:0",
     "name": "City Centre Services & Travel Agency",
     "address": "1st Floor, RUTRONIX Authorised Digital Hub, City Centre, Tenkasi Road",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 17:00:35.323601"
-  },
-  {
-    "place_id": "0x3b05b9a5c13f58b7:0",
-    "name": "SK Medical Centre, Vattiyoorkavu",
-    "address": "",
-    "category": "Medical clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 17:00:32.951731"
-  },
-  {
-    "place_id": "0x3b05b98d3d663ec1:0",
-    "name": "Gokulam Eventz",
-    "address": "Tharatta Rd",
-    "category": "Event management company",
-    "phone": "+91 70125 24564",
-    "website": null,
-    "discovered_at": "2026-12-10 16:30:43.118037"
-  },
-  {
-    "place_id": "0x3b05bbbb49378149:0",
-    "name": "Chothys Builders Villas in Trivandrum",
-    "address": "T.C. 39/1495(2), Near Kalyan Hospital",
-    "category": "Construction company",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 16:23:48.399955"
   }
 ]
