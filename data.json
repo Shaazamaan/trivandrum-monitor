@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05cfc42495aabf:0",
+    "name": "City Centre Services & Travel Agency",
+    "address": "1st Floor, RUTRONIX Authorised Digital Hub, City Centre, Tenkasi Road",
+    "category": "Consultant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-28 09:00:03.433978"
+  },
+  {
     "place_id": "0x3b05bbbcd0ef5fc3:0",
     "name": "Beauty Nest by Queens",
     "address": "New Bridge",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 16:23:48.399955"
-  },
-  {
-    "place_id": "0x3b05b17002e76f9d:0",
-    "name": "Sarangi Builders and Developers",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 16:23:46.959341"
   }
 ]
