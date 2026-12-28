@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9cedd29b129:0",
+    "name": "Leo Bakery and Stores",
+    "address": "Pappadu, Vattiyoorkavu - Kulasekharam Rd",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-28 03:04:53.972572"
+  },
+  {
     "place_id": "0x3b05b10057aa721d:0",
     "name": "M R Tech mobile shop",
     "address": "Kattakkada Road",
@@ -8989,14 +8998,5 @@
     "phone": "+91 70129 41696",
     "website": null,
     "discovered_at": "2026-12-10 12:57:31.873709"
-  },
-  {
-    "place_id": "0x3b05be931df882a7:0",
-    "name": "Janata Clinic",
-    "address": "GVVP+7JM",
-    "category": "Medical clinic",
-    "phone": "+91 92078 85760",
-    "website": null,
-    "discovered_at": "2026-12-10 12:35:46.391017"
   }
 ]
