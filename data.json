@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c50065358315:0",
+    "name": "Nangeli Botique",
+    "address": "QW3Q+QQH",
+    "category": "Clothing store",
+    "phone": "+91 96458 85577",
+    "website": null,
+    "discovered_at": "2026-12-28 06:31:13.803718"
+  },
+  {
     "place_id": "0x3b05b1bbdf5a4a6f:0",
     "name": "S S Medicals",
     "address": "F3CC+7Q3, Neyyattinkara Kattakkada Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 15:38:21.428987"
-  },
-  {
-    "place_id": "0x3b05bb2d459059dd:0",
-    "name": "Spanish Unisex Salon",
-    "address": "Market jn:Manacaud",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 14:29:01.792168"
   }
 ]
