@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b059516f7274efd:0",
+    "name": "PEREIRA'S RESTAURANT",
+    "address": "Trivandrum",
+    "category": "Unknown",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-29 09:34:49.434420"
+  },
+  {
+    "place_id": "0x3b05bfa485a30987:0",
+    "name": "Angler's cafe",
+    "address": "HV32+W2P Thumba Arattuvazhi beach Golden beach thumba",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-29 09:34:48.032793"
+  },
+  {
     "place_id": "0x3b05e986cc541b05:0",
     "name": "sreepadmam builders attingal",
     "address": "near girls school",
@@ -8980,23 +8998,5 @@
     "phone": "+91 96456 78524",
     "website": null,
     "discovered_at": "2026-12-11 03:22:10.183157"
-  },
-  {
-    "place_id": "0x3b05b036a1c35a6f:0",
-    "name": "DOGS PAKKUS PAVITHRA KENNELLS Trivandrum",
-    "address": "F26W+WQG, AYILLIAM; GOVINDAMANGALAM",
-    "category": "Dog day care center",
-    "phone": "+91 98957 04601",
-    "website": null,
-    "discovered_at": "2026-12-11 02:59:52.847928"
-  },
-  {
-    "place_id": "0x3b05bb6391771cb3:0",
-    "name": "Prakasan and Vimal Chartered Accountants",
-    "address": "B block, 19/1",
-    "category": "Association / Organization",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 02:59:51.575049"
   }
 ]
