@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb264a33a265:0",
+    "name": "IFTHAR FAMILY RESTAURANT",
+    "address": "Ifthar Family Restaurant, near Ramachandran",
+    "category": "Indian Muslim restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-29 04:45:16.394100"
+  },
+  {
     "place_id": "0x3b05bb015953b559:0",
     "name": "Zerene Decor",
     "address": "TVASTI, RRA, E93A",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-11 01:38:00.246326"
-  },
-  {
-    "place_id": "0x3b05c4931d9d60ad:0",
-    "name": "Zaya de Boutique",
-    "address": "opposite ARS junction",
-    "category": "Boutique",
-    "phone": "+91 62384 76020",
-    "website": null,
-    "discovered_at": "2026-12-11 01:30:30.328304"
   }
 ]
