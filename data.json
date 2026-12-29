@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05b942c0cb446d:0",
+    "name": "Golden Community Pharmacy",
+    "address": "+91 91888 72483",
+    "category": "Temporarily closed",
+    "phone": "+91 91888 72483",
+    "website": null,
+    "discovered_at": "2026-12-29 13:49:47.339954"
+  },
+  {
+    "place_id": "0x3b05b92b344e6b7d:0",
+    "name": "Daylife medicines",
+    "address": "Valicode",
+    "category": "Pharmacy",
+    "phone": "+91 79079 76701",
+    "website": null,
+    "discovered_at": "2026-12-29 13:49:46.056245"
+  },
+  {
     "place_id": "0x2a3460d7eed3fb55:0",
     "name": "Saffron Premium Family Salon",
     "address": "Closes 9 PM",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-11 03:51:43.995231"
-  },
-  {
-    "place_id": "0x3b05c1f9fdf64557:0",
-    "name": "Rose beautyparlour",
-    "address": "",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 03:44:01.825244"
-  },
-  {
-    "place_id": "0x3b05bb007d7ca1a3:0",
-    "name": "Break Time Restro Cafe-Thirumala",
-    "address": "",
-    "category": "Arab restaurant",
-    "phone": "+91 70122 22143",
-    "website": null,
-    "discovered_at": "2026-12-11 03:44:00.636301"
   }
 ]
