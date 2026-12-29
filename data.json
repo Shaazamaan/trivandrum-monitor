@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb0045732bcf:0",
+    "name": "Jana Nanma Pharmacy",
+    "address": "karumom.p.o, 1st Street",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-29 02:45:45.232877"
+  },
+  {
     "place_id": "0x3b05bf81b5d34c81:0",
     "name": "Devananda Tours & Travels",
     "address": "near Medical College",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-11 01:07:43.419398"
-  },
-  {
-    "place_id": "0x3b05bba827eda003:0",
-    "name": "Thampanoor Railway Station",
-    "address": "",
-    "category": "Railway services",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 23:18:08.033313"
   }
 ]
