@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05ac1606e5d31d:0",
+    "name": "Anu Air Travels",
+    "address": "94J9+5V4",
+    "category": "Travel agency",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-29 19:03:31.783269"
+  },
+  {
     "place_id": "0x3b05b7f3373d87ff:0",
     "name": "Trivandrum Cabs & Travels",
     "address": "Plavilaputhen veedu ,mithranikethan, po",
@@ -8989,14 +8998,5 @@
     "phone": "+91 87144 17538",
     "website": null,
     "discovered_at": "2026-12-11 04:36:18.072642"
-  },
-  {
-    "place_id": "0x3b05bbb0d6aa0da5:0",
-    "name": "Keltron Knowledge Centre",
-    "address": "",
-    "category": "Education center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 04:36:16.920569"
   }
 ]
