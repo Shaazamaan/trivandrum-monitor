@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05af8288765495:0",
+    "name": "DEVAS BEAUTY PARLOUR",
+    "address": "92X9+VMJ, Sisilipuram Rd",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-29 19:17:40.467399"
+  },
+  {
     "place_id": "0x3b05ac1606e5d31d:0",
     "name": "Anu Air Travels",
     "address": "94J9+5V4",
@@ -8989,14 +8998,5 @@
     "phone": "+91 88914 38834",
     "website": null,
     "discovered_at": "2026-12-11 05:14:39.261334"
-  },
-  {
-    "place_id": "0x3b05bb5e05e814e1:0",
-    "name": "Stepford Learning Solutions",
-    "address": "Sheelatha Building, Women's College Ln",
-    "category": "Education center",
-    "phone": "+91 87144 17538",
-    "website": null,
-    "discovered_at": "2026-12-11 04:36:18.072642"
   }
 ]
