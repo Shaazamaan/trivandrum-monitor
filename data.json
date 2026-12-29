@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bf81b5d34c81:0",
+    "name": "Devananda Tours & Travels",
+    "address": "near Medical College",
+    "category": "Tour agency",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-29 01:47:28.912304"
+  },
+  {
     "place_id": "0x3b05b90075306419:0",
     "name": "Broun Resto Cafe",
     "address": "Broun Resto Cafe",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 23:18:08.033313"
-  },
-  {
-    "place_id": "0x3b05bbd4396e4b0d:0",
-    "name": "The Terrace Business Hotel",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 23:18:06.817650"
   }
 ]
