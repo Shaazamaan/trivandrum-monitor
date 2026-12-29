@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05a56d8c443bdf:0",
+    "name": "time",
+    "address": "Opens 9 AM Wed",
+    "category": "Closed",
+    "phone": "+91 70251 87088",
+    "website": null,
+    "discovered_at": "2026-12-29 16:44:13.159291"
+  },
+  {
+    "place_id": "0x3b05af6833a63f1f:0",
+    "name": "Us Men's And Kids Wear",
+    "address": "near Petrol pump and Model school",
+    "category": "Men's clothing store",
+    "phone": "+91 96264 31584",
+    "website": null,
+    "discovered_at": "2026-12-29 16:44:11.017849"
+  },
+  {
     "place_id": "0x3b05c1005b8a7c21:0",
     "name": "Arun Raj",
     "address": "Udaya Bhavan, Venjaramoodu - Aaliyadu Rd, near Aliyadu Post Office",
@@ -8980,23 +8998,5 @@
     "phone": "+91 94970 81881",
     "website": null,
     "discovered_at": "2026-12-11 04:36:15.346661"
-  },
-  {
-    "place_id": "0x3b05bbd4daaaaaab:0",
-    "name": "Gangothri",
-    "address": "B-12",
-    "category": "Corporate office",
-    "phone": "+91 85939 73000",
-    "website": null,
-    "discovered_at": "2026-12-11 04:36:13.976193"
-  },
-  {
-    "place_id": "0x3b05e90060092b99:0",
-    "name": "Magic momos kallambalam",
-    "address": "Kaduvapalli-Karavaram Rd",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 04:07:23.226219"
   }
 ]
