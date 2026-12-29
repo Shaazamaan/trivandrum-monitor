@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b90075306419:0",
+    "name": "Broun Resto Cafe",
+    "address": "Broun Resto Cafe",
+    "category": "Cafe",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-29 00:06:53.149487"
+  },
+  {
     "place_id": "0x3b05b9e7a5a745dd:0",
     "name": "Iron House Fitness centre",
     "address": "near SRKST school",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-10 23:18:06.817650"
-  },
-  {
-    "place_id": "0x3b05bfd2ab1416f1:0",
-    "name": "Pancake Stories",
-    "address": "opp. Technopark phase 1",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-10 23:11:11.118125"
   }
 ]
