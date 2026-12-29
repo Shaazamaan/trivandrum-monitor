@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bef96e7e58f1:0",
+    "name": "Techno Mall",
+    "address": "",
+    "category": "Shopping mall",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-29 07:32:04.834625"
+  },
+  {
     "place_id": "0x3b05ba1f7fd05129:0",
     "name": "Smart Care Mobiles",
     "address": "Trivandrum",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-11 02:14:44.042100"
-  },
-  {
-    "place_id": "0x3b05bb0bce95fb3d:0",
-    "name": "Nanthika",
-    "address": "FLAT DOOR NUMBER 4, PLAMOOTHIL BUILDINGS, Krishna Vilasam Rd",
-    "category": "Boutique",
-    "phone": "+91 98954 03037",
-    "website": null,
-    "discovered_at": "2026-12-11 01:59:43.317480"
   }
 ]
