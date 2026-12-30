@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05ba305000e91f:0",
+    "name": "Paramount Diagnostic And Research Centre",
+    "address": "43, Sasthmangalam Maruthankuzhi Rd",
+    "category": "Medical diagnostic imaging center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-30 00:51:54.104881"
+  },
+  {
+    "place_id": "0x3b05b9001186f409:0",
+    "name": "Rajiv Gandhi Centre For Biotechnology (RGCB) - Sample Collection Centre - ESIH Peroorkada",
+    "address": "GXM8+HXW, Sasthamangalam - Peroorkada Rd",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-30 00:51:52.826349"
+  },
+  {
+    "place_id": "0x3b05b999a9848481:0",
+    "name": "Aswas Diagnostics Karakulam",
+    "address": "KP 14/403 A, opposite DPMS Hospital",
+    "category": "Diagnostic center",
+    "phone": "+91 87143 23226",
+    "website": null,
+    "discovered_at": "2026-12-30 00:51:51.436461"
+  },
+  {
     "place_id": "0x3b05af8288765495:0",
     "name": "DEVAS BEAUTY PARLOUR",
     "address": "92X9+VMJ, Sisilipuram Rd",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-11 07:04:09.014761"
-  },
-  {
-    "place_id": "0x3b05b9d03f273e9f:0",
-    "name": "SUN CITY CENTRE",
-    "address": "Third Floor, Kairali Tower, Surya Rd, near Hotel Surya",
-    "category": "Educational institution",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 05:21:44.758890"
-  },
-  {
-    "place_id": "0x3b05e95595cb6d3f:0",
-    "name": "TECH ZONE (T-like Group)",
-    "address": "Building No 200, Tech Zone, near Govt HSS",
-    "category": "Technology park",
-    "phone": "+91 81293 94224",
-    "website": null,
-    "discovered_at": "2026-12-11 05:14:40.516947"
-  },
-  {
-    "place_id": "0x3b05bb8f82fe8447:0",
-    "name": "Rani's Kitchen",
-    "address": "PRA 132A, Opposite KSEB substation, Punnaykamugal, PO",
-    "category": "Indian takeaway",
-    "phone": "+91 88914 38834",
-    "website": null,
-    "discovered_at": "2026-12-11 05:14:39.261334"
   }
 ]
