@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c1b03cb05b9f:0",
+    "name": "Al Bait Restaurant",
+    "address": "near MT Cineplex",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-30 06:08:58.611470"
+  },
+  {
     "place_id": "0x3b05e9acb3da3fa9:0",
     "name": "Bakers Corner",
     "address": "Closes 10:30 PM",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-11 08:04:32.936427"
-  },
-  {
-    "place_id": "0x3b05bb06f153e26f:0",
-    "name": "Tomato's Bakes and Grills",
-    "address": "",
-    "category": "Eclectic restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 07:18:56.055444"
   }
 ]
