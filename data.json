@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b9d60c48c959:0",
+    "name": "Luna beauty spa",
+    "address": "Cheruvilayil complex, kurishadi junction, near Federal atm",
+    "category": "Massage spa",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-30 21:06:47.786923"
+  },
+  {
+    "place_id": "0x3b05b9b8c613f8f9:0",
+    "name": "Facets Gem and Gemmological center",
+    "address": "Upstair muthoot finance, kesuram Building pongumoodu",
+    "category": "Gemologist",
+    "phone": "+91 86061 40565",
+    "website": null,
+    "discovered_at": "2026-12-30 21:06:46.411744"
+  },
+  {
+    "place_id": "0x3b05bbff5b2b2657:0",
+    "name": "Bee you jewels",
+    "address": "Post Office, Medical College Kumarapuram Rd",
+    "category": "Jewelry store",
+    "phone": "+91 85475 20612",
+    "website": null,
+    "discovered_at": "2026-12-30 21:06:45.021407"
+  },
+  {
     "place_id": "0x3b05c90029a7f2df:0",
     "name": "Sreekuttan's house",
     "address": "M4G2+VQF, Vithura - Bonacaud Rd",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-11 18:31:45.743398"
-  },
-  {
-    "place_id": "0x3b05bbdadcedd6b3:0",
-    "name": "Tooth Fairy DENTAL CLINIC",
-    "address": "+91 471 231 5701",
-    "category": "Temporarily closed",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 17:54:53.181249"
-  },
-  {
-    "place_id": "0x3b05af002aa8bc8f:0",
-    "name": "KALLUMALA Beauty plus Health Centre and Health club (ladies and kids)",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 17:26:06.077964"
-  },
-  {
-    "place_id": "0x3b05e9afa3a45bef:0",
-    "name": "Fil Fil Cafe & Restaurant",
-    "address": "Varkala Kallambalam Rd, near Vadasserikonam",
-    "category": "Arab restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 17:18:30.389551"
   }
 ]
