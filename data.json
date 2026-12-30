@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9ecf2a7fe01:0",
+    "name": "Boom Beauty Parlour, Nettayam",
+    "address": "JK Buildings",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-30 00:59:20.774939"
+  },
+  {
     "place_id": "0x3b05ba305000e91f:0",
     "name": "Paramount Diagnostic And Research Centre",
     "address": "43, Sasthmangalam Maruthankuzhi Rd",
@@ -8989,14 +8998,5 @@
     "phone": "+91 88486 60257",
     "website": null,
     "discovered_at": "2026-12-11 07:04:10.788857"
-  },
-  {
-    "place_id": "0x3b05b96b23e92d9b:0",
-    "name": "METRO MULTISPECIALITY",
-    "address": "Kurisadi Junction",
-    "category": "Dental clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 07:04:09.014761"
   }
 ]
