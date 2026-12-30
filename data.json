@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c7aec9eec5eb:0",
+    "name": "perfect interiors",
+    "address": "near petrol pump",
+    "category": "Interior designer",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-30 14:38:06.315538"
+  },
+  {
     "place_id": "0x3b05e9003b6dda93:0",
     "name": "True Travel Consultancy",
     "address": "Sree Narayan Medical Mission hospital, near Sivagiri Road",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-11 16:18:45.833923"
-  },
-  {
-    "place_id": "0x3b05eed4d4c27f4d:0",
-    "name": "SSNMM Hospital Scanning Centre",
-    "address": "",
-    "category": "Medical diagnostic imaging center",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 15:48:43.700099"
   }
 ]
