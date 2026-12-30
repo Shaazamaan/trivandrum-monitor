@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05e9acb3da3fa9:0",
+    "name": "Bakers Corner",
+    "address": "Closes 10:30 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-30 04:24:02.098336"
+  },
+  {
     "place_id": "0x3b05b9ecf2a7fe01:0",
     "name": "Boom Beauty Parlour, Nettayam",
     "address": "JK Buildings",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-11 07:18:56.055444"
-  },
-  {
-    "place_id": "0x3b05b90013dfb0c7:0",
-    "name": "Oushadhi Ayurveda Outlet",
-    "address": "HX55+9XM",
-    "category": "Pharmacy",
-    "phone": "+91 88486 60257",
-    "website": null,
-    "discovered_at": "2026-12-11 07:04:10.788857"
   }
 ]
