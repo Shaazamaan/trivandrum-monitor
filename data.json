@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05bb2f4bafeae7:0",
+    "name": "Logic School of Management, Trivandrum",
+    "address": "6th floor, opposite Govt Hospital",
+    "category": "Coaching center",
+    "phone": "+91 96054 40004",
+    "website": null,
+    "discovered_at": "2026-12-30 07:18:47.153850"
+  },
+  {
+    "place_id": "0x3b05bb9e1c37a421:0",
+    "name": "AKCDA TRIVANDRUM",
+    "address": "SS Kovil Rd",
+    "category": "Drug store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-30 07:18:45.843184"
+  },
+  {
     "place_id": "0x3b05c1b03cb05b9f:0",
     "name": "Al Bait Restaurant",
     "address": "near MT Cineplex",
@@ -8980,23 +8998,5 @@
     "phone": "+91 94478 62724",
     "website": null,
     "discovered_at": "2026-12-11 09:01:57.787709"
-  },
-  {
-    "place_id": "0x3b05ab2debebfaf3:0",
-    "name": "Adonai Holidays",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 08:18:56.350316"
-  },
-  {
-    "place_id": "0x3b05bb337f3c31d5:0",
-    "name": "Karimbu & Co",
-    "address": "Closes 11 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-11 08:04:32.936427"
   }
 ]
