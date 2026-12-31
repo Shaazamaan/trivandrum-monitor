@@ -1,5 +1,32 @@
 [
   {
+    "place_id": "0x3b05b9fbc5b49e4b:0",
+    "name": "Dr. V. Suresh Kumar, Breeze enclave",
+    "address": "TC 7/53(11, Souparnika, BE 17, Breeze Enclave Rd",
+    "category": "Apartment building",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-31 17:48:50.896494"
+  },
+  {
+    "place_id": "0x3b05b9372a0fe7d5:0",
+    "name": "Ayur spa",
+    "address": "GWJH+82H",
+    "category": "Spa and health club",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-31 17:48:49.582156"
+  },
+  {
+    "place_id": "0x3b05b950b6d18e6b:0",
+    "name": "Kumar Time Centre",
+    "address": "",
+    "category": "Watch store",
+    "phone": "+91 85474 73975",
+    "website": null,
+    "discovered_at": "2026-12-31 17:48:48.231357"
+  },
+  {
     "place_id": "0x3b05e9c4bfcbff3f:0",
     "name": "Janatha Hotel",
     "address": "",
@@ -8971,32 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-13 08:28:24.640060"
-  },
-  {
-    "place_id": "0x3b05b99b821758bb:0",
-    "name": "Skintara Clinic",
-    "address": "Krishanjali",
-    "category": "Skin care clinic",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 08:19:10.745477"
-  },
-  {
-    "place_id": "0x3b05c49286668bb5:0",
-    "name": "minargold",
-    "address": "QW2Q+JFV, Vamanapuram - Chittar Rd",
-    "category": "Jewelry store",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 07:20:23.546235"
-  },
-  {
-    "place_id": "0x3b05bb1184499617:0",
-    "name": "MY NAME BAKERY",
-    "address": "Juma Masjid, junction, near central",
-    "category": "Bakery",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 06:52:11.147424"
   }
 ]
