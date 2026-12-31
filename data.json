@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c3003f2e12d9:0",
+    "name": "Rahath Supermarket",
+    "address": "kallara road",
+    "category": "Supermarket",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-31 01:20:51.229001"
+  },
+  {
     "place_id": "0x3b05eff524371707:0",
     "name": "therakulam,kurakkanni,varkala",
     "address": "PPV6+M8W",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-12 03:28:33.542735"
-  },
-  {
-    "place_id": "0x3b05bb17c8c2c137:0",
-    "name": "Haneef Ikka's Sarbath Kada",
-    "address": "kairali, Infornt if ford",
-    "category": "Juice shop",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-12 03:05:58.779372"
   }
 ]
