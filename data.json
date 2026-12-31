@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05a9c75c827b81:0",
+    "name": "Poovar Toddy Shop",
+    "address": "Closes 8 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-31 02:51:26.655112"
+  },
+  {
+    "place_id": "0x3b05a5941e53e883:0",
+    "name": "LUBABA Mobiles",
+    "address": "9XJR+QP7 Lubaba Mobiles, near KSRTC Bus Stand",
+    "category": "Cell phone store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-31 02:51:25.205864"
+  },
+  {
     "place_id": "0x3b05c3003f2e12d9:0",
     "name": "Rahath Supermarket",
     "address": "kallara road",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-12 03:43:57.287896"
-  },
-  {
-    "place_id": "0x3b05c7dfa96d8547:0",
-    "name": "Blue Lotus Collections",
-    "address": "Closes 11 PM",
-    "category": "Open",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-12 03:28:34.766496"
-  },
-  {
-    "place_id": "0x3b05c30014b68f31:0",
-    "name": "Palavila Medicals",
-    "address": "PVCX+W83",
-    "category": "Pharmacy",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-12 03:28:33.542735"
   }
 ]
