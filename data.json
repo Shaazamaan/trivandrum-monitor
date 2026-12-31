@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b5000873642b:0",
+    "name": "BeeJay’s Health Physio Centre",
+    "address": "BeeJay’s Health Physio Centre, opposite GeeCee Hospital",
+    "category": "Physical therapist",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-31 05:29:38.144557"
+  },
+  {
     "place_id": "0x3b05b1dd446e58a3:0",
     "name": "Varsha's makeover studio",
     "address": "F2XJ+C4M",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-12 04:27:03.988682"
-  },
-  {
-    "place_id": "0x3b05bb0989fd718b:0",
-    "name": "She & Me",
-    "address": "Fathima Building, near Bank of Baroda",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-12 04:27:02.722424"
   }
 ]
