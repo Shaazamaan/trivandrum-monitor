@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb3138c8f455:0",
+    "name": "Manju Bakery",
+    "address": "opposit Bu stop, jn",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-31 11:01:41.324194"
+  },
+  {
     "place_id": "0x3b05a5007dd5acdb:0",
     "name": "Zam zam Bakery",
     "address": "9XPP+569, Vizhinjam Harbour Rd",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-12 09:11:03.927650"
-  },
-  {
-    "place_id": "0x3b05bbe074b98405:0",
-    "name": "Sree Agasthya Clinical Laboratory And Research Centre",
-    "address": "",
-    "category": "Medical clinic",
-    "phone": "+91 94001 17535",
-    "website": null,
-    "discovered_at": "2026-12-12 09:04:04.306907"
   }
 ]
