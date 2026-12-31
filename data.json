@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05a5448c0f5419:0",
+    "name": "Akhilam bakery",
+    "address": "CX4G+X75",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-31 18:21:02.130577"
+  },
+  {
+    "place_id": "0x3b05b9006bcc397b:0",
+    "name": "Surplus by A her",
+    "address": "JX2W+HC5",
+    "category": "Women's clothing store",
+    "phone": "+91 62824 91557",
+    "website": null,
+    "discovered_at": "2026-12-31 18:21:00.551235"
+  },
+  {
     "place_id": "0x3b05b9fbc5b49e4b:0",
     "name": "Dr. V. Suresh Kumar, Breeze enclave",
     "address": "TC 7/53(11, Souparnika, BE 17, Breeze Enclave Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-13 09:18:53.619011"
-  },
-  {
-    "place_id": "0x3b05bb4fda10c407:0",
-    "name": "Dr Arshad's Centre for Cardiology and Dermatology",
-    "address": "Tc 22, 1993, Sasthamangalam Rd",
-    "category": "Dermatologist",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 09:04:58.682353"
-  },
-  {
-    "place_id": "0x3b05eb00575a8fbf:0",
-    "name": "J K Nivas Attingal",
-    "address": "MRP9+XMM",
-    "category": "Housing society",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 08:28:24.640060"
   }
 ]
