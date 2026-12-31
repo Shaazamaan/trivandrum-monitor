@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bb0ab7a86875:0",
+    "name": "DEEPA MEDICALS",
+    "address": "Opens 10 AM",
+    "category": "Closed",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2026-12-31 22:43:17.637086"
+  },
+  {
     "place_id": "0x3b05bb83906eeb21:0",
     "name": "MILMA CASAMIA CAFE",
     "address": "1ST FLOOR, MILMA BHAVAN, MILMA CASAMIA CAFE, 17/2906",
@@ -8989,14 +8998,5 @@
     "phone": "+91 92495 52116",
     "website": null,
     "discovered_at": "2026-12-13 10:24:35.726990"
-  },
-  {
-    "place_id": "0x3b05bb006440c8fd:0",
-    "name": "Kowdiar Manor.. Jawahar nagar road. Kowiar",
-    "address": "GX87+RXR, Jawahar Nagar Rd",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 10:24:34.428992"
   }
 ]
