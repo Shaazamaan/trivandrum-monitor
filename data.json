@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9e08ea8773f:0",
+    "name": "DAD FOOD FACTORY",
+    "address": "TC 21/1225, Vattiyoorkavu Circle, NCC Rd",
+    "category": "Restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-01 22:49:20.389986"
+  },
+  {
     "place_id": "0x3b05c9003a323df9:0",
     "name": "Maya's Kitchen",
     "address": "J2JJ+WC8",
@@ -8989,14 +8998,5 @@
     "phone": "+91 94956 89958",
     "website": null,
     "discovered_at": "2026-12-14 00:27:18.760625"
-  },
-  {
-    "place_id": "0x3b05b9001443c4bb:0",
-    "name": "Rubicon Mansions",
-    "address": "Rubicon Mansions, Medical College Ulloor Rd",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 23:29:07.393557"
   }
 ]
