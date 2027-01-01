@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05bf5af7c03575:0",
+    "name": "M S Fancy World",
+    "address": "3599",
+    "category": "General store",
+    "phone": "+91 98958 29458",
+    "website": null,
+    "discovered_at": "2027-01-01 16:08:35.406327"
+  },
+  {
     "place_id": "0x3b05bf33304c465d:0",
     "name": "Sibi Bakery",
     "address": "Kattaikonam - Chengottukonam",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-13 16:40:40.963990"
-  },
-  {
-    "place_id": "0x3b05bb0056520239:0",
-    "name": "priyamantra Hair Skin Makeup Studio",
-    "address": "FWXG+585, Anayara Rd",
-    "category": "Beauty salon",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 16:40:39.614839"
   }
 ]
