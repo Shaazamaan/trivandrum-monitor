@@ -1,5 +1,41 @@
 [
   {
+    "place_id": "0x3b05bb496b9eb771:0",
+    "name": "White House Restaurant",
+    "address": "FWVX+XJW, Press Rd",
+    "category": "Hotel",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-01 21:37:00.787301"
+  },
+  {
+    "place_id": "0x3b05bb0681ef7fb9:0",
+    "name": "Hamlyn Bio Pharmacy",
+    "address": "FWXV+QMF, Palayam Airport Rd",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-01 21:36:59.540442"
+  },
+  {
+    "place_id": "0x3b05bbb9efb4f525:0",
+    "name": "Ananthapuri city clinic Pharmacy&Lab",
+    "address": "TC 14/2071, Punnen Rd",
+    "category": "Laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-01 21:36:58.083315"
+  },
+  {
+    "place_id": "0x3b05bbbbfc1fcf2b:0",
+    "name": "Kripa's Clinical Laboratory",
+    "address": "FWXW+8XJ, Tutors Ln",
+    "category": "Medical laboratory",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-01 21:36:56.778183"
+  },
+  {
     "place_id": "0x3b05c17b86bd5e01:0",
     "name": "K krishnakumar Vaisakham cp Laine venjaramoodu",
     "address": "MWF5+VG7",
@@ -8962,41 +8998,5 @@
     "phone": "+91 85899 08585",
     "website": null,
     "discovered_at": "2026-12-13 22:52:25.471040"
-  },
-  {
-    "place_id": "0x3b05c571dff24e13:0",
-    "name": "TRIVENI MEDICAL SUPPLIES",
-    "address": "No 1 Junction Line, Kallara Muthuvila Road, opposite Gvt UP School",
-    "category": "Pharmacy",
-    "phone": "+91 77362 62690",
-    "website": null,
-    "discovered_at": "2026-12-13 22:37:40.346647"
-  },
-  {
-    "place_id": "0x3b05bb4f6f200c63:0",
-    "name": "Shankar Krishna Builders And Developers",
-    "address": "2 nd Floor, Aquaz Arcade, Junction",
-    "category": "Construction company",
-    "phone": "+91 96565 28980",
-    "website": null,
-    "discovered_at": "2026-12-13 22:15:16.613282"
-  },
-  {
-    "place_id": "0x3b05c17edd2ae531:0",
-    "name": "Star Supermarket",
-    "address": "JRXR+HV2",
-    "category": "Grocery store",
-    "phone": "+91 95399 82738",
-    "website": null,
-    "discovered_at": "2026-12-13 19:49:45.336394"
-  },
-  {
-    "place_id": "0x3b05b900385b5587:0",
-    "name": "Gopakumar S",
-    "address": "KGRA E15, chempuvila veedu, kodunganoor, po, Vattiyoorkavu - Kulasekharam Rd",
-    "category": "Apartment building",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 19:21:19.357619"
   }
 ]
