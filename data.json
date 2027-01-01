@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9f36277555f:0",
+    "name": "Bethel Bakes",
+    "address": "Medical College P.O, Bethel house, NLRA 357, Neerazhi Ln",
+    "category": "Cake shop",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-01 09:01:48.120356"
+  },
+  {
     "place_id": "0x3b05c9007390ce6b:0",
     "name": "Revi Store",
     "address": "M36V+CJF",
@@ -8989,14 +8998,5 @@
     "phone": "+91 89213 45557",
     "website": null,
     "discovered_at": "2026-12-13 15:19:37.703040"
-  },
-  {
-    "place_id": "0x3b05bbdc22c10b5f:0",
-    "name": "Score Academy",
-    "address": "1st Floor, TC 4/2260, Bhagat Singh Nagar Rd, near College of Engineering CET",
-    "category": "Educational institution",
-    "phone": "+91 98959 75777",
-    "website": null,
-    "discovered_at": "2026-12-13 15:19:36.459770"
   }
 ]
