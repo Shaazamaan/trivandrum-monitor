@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b6b3c19a5d3d:0",
+    "name": "NANMA MEDICALS",
+    "address": "G3MP+RP3",
+    "category": "Pharmacy",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-01 17:28:27.084647"
+  },
+  {
     "place_id": "0x3b05bd1c981e7ca9:0",
     "name": "JP MAX GROUP",
     "address": "GX28+JC5, ESWARAVILASAM LINE , ERA 409",
@@ -8989,14 +8998,5 @@
     "phone": "+91 99463 13512",
     "website": null,
     "discovered_at": "2026-12-13 17:08:55.911739"
-  },
-  {
-    "place_id": "0x3b05bb03a7a88817:0",
-    "name": "SQUADS GYM",
-    "address": "opp. GG HOSPITAL",
-    "category": "Gym",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 16:40:42.273339"
   }
 ]
