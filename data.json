@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05c9003a323df9:0",
+    "name": "Maya's Kitchen",
+    "address": "J2JJ+WC8",
+    "category": "Biryani restaurant",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-01 22:13:29.960175"
+  },
+  {
     "place_id": "0x3b05ac15e287cff5:0",
     "name": "Mummy & Me Textiles And Readymades",
     "address": "Trivandrum - Nagercoil Hwy",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-13 23:29:07.393557"
-  },
-  {
-    "place_id": "0x3b05bbce0a3f70bb:0",
-    "name": "Third Wave Coffee - Terminal 2 Departure Trivandrum Airport",
-    "address": "",
-    "category": "Cafe",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-13 23:21:43.171207"
   }
 ]
