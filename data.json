@@ -1,5 +1,50 @@
 [
   {
+    "place_id": "0x3b05b1005daecdf9:0",
+    "name": "IronVolt Fitness Studio",
+    "address": "F2QR+9MM",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 01:00:14.145257"
+  },
+  {
+    "place_id": "0x3b05b10000685fd3:0",
+    "name": "Royal Unisex Fitness Centre",
+    "address": "opposite KSEB Office",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 01:00:12.878477"
+  },
+  {
+    "place_id": "0x3b05b139fa519a81:0",
+    "name": "Hyde Gym",
+    "address": "Prakrithi gardens Road, Ezhacode Thachottukavu",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 01:00:10.938325"
+  },
+  {
+    "place_id": "0x3b05b10059e7ad35:0",
+    "name": "Power life fitness",
+    "address": "Anappad, Bus Stop, Malayinkeezhu - Ooruttambalam Rd",
+    "category": "Gym",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 01:00:09.682532"
+  },
+  {
+    "place_id": "0x3b05b100630a8ed5:0",
+    "name": "JK FITNESS",
+    "address": "Closes 11 PM",
+    "category": "Open",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 01:00:08.370059"
+  },
+  {
     "place_id": "0x3b05a5bab4de8fe9:0",
     "name": "Swiss Cafe",
     "address": "9XPG+QR8, Light House Beach Rd",
@@ -8953,50 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-14 03:16:09.100269"
-  },
-  {
-    "place_id": "0x3b05bba7cb9ed1c7:0",
-    "name": "Hotel Neyyattinkara",
-    "address": "Power House Rd, Near CP Sons",
-    "category": "Seafood restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-14 02:18:31.747915"
-  },
-  {
-    "place_id": "0x3b05b9188f145fab:0",
-    "name": "S&S ACCOUNT TAX CONSULTANT",
-    "address": "Trivandrum",
-    "category": "Unknown",
-    "phone": "+91 99611 92074",
-    "website": null,
-    "discovered_at": "2026-12-14 02:09:34.087906"
-  },
-  {
-    "place_id": "0x3b05becb21db8359:0",
-    "name": "He 'n' She Dress Makers",
-    "address": "Junction View Complex",
-    "category": "Tailor",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-14 02:02:31.192920"
-  },
-  {
-    "place_id": "0x3b05bbd223beb305:0",
-    "name": "JCJR Partnership",
-    "address": "",
-    "category": "Architect",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-14 01:40:19.582122"
-  },
-  {
-    "place_id": "0x3b05b9b97921361f:0",
-    "name": "4 A Solution Patanjali Muralya Store",
-    "address": "",
-    "category": "Indian grocery store",
-    "phone": "+91 98951 75118",
-    "website": null,
-    "discovered_at": "2026-12-14 01:40:18.335516"
   }
 ]
