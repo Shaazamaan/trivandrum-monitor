@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0x3b05c1b3b2069b27:0",
+    "name": "Nivi Travels",
+    "address": "Nivedyam, Medical College Road",
+    "category": "Taxi service",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 17:04:51.478589"
+  },
+  {
+    "place_id": "0x3b05c10017e7ab8d:0",
+    "name": "Retro Fade",
+    "address": "MWP4+FQP",
+    "category": "Beauty salon",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 17:04:50.215487"
+  },
+  {
     "place_id": "0x3b05b9c2245949d5:0",
     "name": "Jo Mart HyperMarket",
     "address": "",
@@ -8980,23 +8998,5 @@
     "phone": "+91 82815 32650",
     "website": null,
     "discovered_at": "2026-12-14 15:34:19.227092"
-  },
-  {
-    "place_id": "0x3b05bb751b771cf3:0",
-    "name": "GBS TUITION CENTRE",
-    "address": "opp. Mullakkal scans",
-    "category": "Tutoring service",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-14 14:41:14.982214"
-  },
-  {
-    "place_id": "0x3b05baffd6dab37f:0",
-    "name": "SREE KRISHNA CLINIC & LABORATORY",
-    "address": "",
-    "category": "Medical laboratory",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-14 13:56:50.185162"
   }
 ]
