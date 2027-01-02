@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05b9c2245949d5:0",
+    "name": "Jo Mart HyperMarket",
+    "address": "",
+    "category": "Market",
+    "phone": "+91 91889 22520",
+    "website": null,
+    "discovered_at": "2027-01-02 16:36:02.160179"
+  },
+  {
     "place_id": "0x3b05b94f483bfa2b:0",
     "name": "Skin And Allergy Clinic",
     "address": "GXM7+FCR",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-14 13:56:50.185162"
-  },
-  {
-    "place_id": "0x3b05cfa98238c4a3:0",
-    "name": "Kottakkal Arya Vaidya Sala Palode",
-    "address": "College Road, near KSFE",
-    "category": "Health consultant",
-    "phone": "+91 94978 41000",
-    "website": null,
-    "discovered_at": "2026-12-14 13:56:48.862784"
   }
 ]
