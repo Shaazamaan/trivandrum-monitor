@@ -1,5 +1,23 @@
 [
   {
+    "place_id": "0xa8292e6d8276311f:0",
+    "name": "LIT Abacus Academy & Skill Development Centre",
+    "address": "II Floor, Shopping Complex Building, near KSRTC Stand",
+    "category": "Education center",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 19:34:39.588861"
+  },
+  {
+    "place_id": "0x3b05c1494e9d4c4d:0",
+    "name": "Thrissurkaran Jewellery",
+    "address": "MWH6+VM6",
+    "category": "Jewelry store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 19:34:38.308932"
+  },
+  {
     "place_id": "0x3b05af004fd47087:0",
     "name": "Tejas Supermarket",
     "address": "93FJ+GVX, Poovar Rd",
@@ -8980,23 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-14 16:28:53.963404"
-  },
-  {
-    "place_id": "0x3b05b8ed2049b7d1:0",
-    "name": "Aasco Supermarket",
-    "address": "",
-    "category": "Discount supermarket",
-    "phone": "+91 95670 69595",
-    "website": null,
-    "discovered_at": "2026-12-14 16:28:52.755444"
-  },
-  {
-    "place_id": "0x3b05bf7c14c91bd7:0",
-    "name": "Home Land Real Estate",
-    "address": "JV3H+WPJ, Pothencode - Pallippuram Rd",
-    "category": "Real estate agency",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-14 15:41:46.848964"
   }
 ]
