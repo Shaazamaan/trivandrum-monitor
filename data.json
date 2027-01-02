@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05af004fd47087:0",
+    "name": "Tejas Supermarket",
+    "address": "93FJ+GVX, Poovar Rd",
+    "category": "Grocery store",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 18:52:09.493025"
+  },
+  {
     "place_id": "0x3b05c1b3b2069b27:0",
     "name": "Nivi Travels",
     "address": "Nivedyam, Medical College Road",
@@ -8989,14 +8998,5 @@
     "phone": null,
     "website": null,
     "discovered_at": "2026-12-14 15:41:46.848964"
-  },
-  {
-    "place_id": "0x3b05ab002d1766b1:0",
-    "name": "parassala",
-    "address": "85V8+X84",
-    "category": "Clothing store",
-    "phone": "+91 82815 32650",
-    "website": null,
-    "discovered_at": "2026-12-14 15:34:19.227092"
   }
 ]
