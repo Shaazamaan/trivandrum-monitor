@@ -1,5 +1,14 @@
 [
   {
+    "place_id": "0x3b05a5bab4de8fe9:0",
+    "name": "Swiss Cafe",
+    "address": "9XPG+QR8, Light House Beach Rd",
+    "category": "Bakery",
+    "phone": null,
+    "website": null,
+    "discovered_at": "2027-01-02 00:45:30.206524"
+  },
+  {
     "place_id": "0x3b05bb0b08ab44bd:0",
     "name": "Saravana Traders,South Fort",
     "address": "Closes 11 PM",
@@ -8989,14 +8998,5 @@
     "phone": "+91 98951 75118",
     "website": null,
     "discovered_at": "2026-12-14 01:40:18.335516"
-  },
-  {
-    "place_id": "0x3b05eb351f9ea757:0",
-    "name": "burger lounge chirayinkeezhu",
-    "address": "opposite palavila up school chakku vilakom jn",
-    "category": "Restaurant",
-    "phone": null,
-    "website": null,
-    "discovered_at": "2026-12-14 00:48:29.646287"
   }
 ]
